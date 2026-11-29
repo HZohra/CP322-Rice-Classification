@@ -1,0 +1,35 @@
+{
+  "sklearn_version": "1.8.0",
+  "seed": 42,
+  "cv_folds": 5,
+  "positive_class": "Osmancik",
+  "selection_metric": "accuracy",
+  "n_train": 3048,
+  "n_test": 762,
+  "settings": {
+    "Unregularized LR": {
+      "C": "inf",
+      "solver": "lbfgs"
+    },
+    "Ridge LR": {
+      "C": "100.0",
+      "solver": "lbfgs"
+    },
+    "Lasso LR": {
+      "C": "1.0",
+      "solver": "saga"
+    },
+    "Random Forest": {
+      "max_depth": 10,
+      "min_samples_leaf": 5,
+      "n_estimators": 100
+    },
+    "RBF SVM": {
+      "model__C": 10,
+      "model__gamma": "scale"
+    }
+  },
+  "max_abs_lr_coefficient_difference_from_member2": 2.0805899225706526e-09,
+  "all_models_wrong": 48,
+  "any_model_wrong": 76
+}
