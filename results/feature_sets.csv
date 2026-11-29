@@ -1,0 +1,5 @@
+feature_set,features_kept,removed
+All 7 features,"Area, Perimeter, Major_Axis_Length, Minor_Axis_Length, Eccentricity, Convex_Area, Extent",-
+|r| <= 0.95,"Area, Major_Axis_Length, Minor_Axis_Length, Eccentricity, Extent","Perimeter, Convex_Area"
+|r| <= 0.90,"Area, Minor_Axis_Length, Eccentricity, Extent","Perimeter, Major_Axis_Length, Convex_Area"
+|r| <= 0.80,"Area, Minor_Axis_Length, Eccentricity, Extent","Perimeter, Major_Axis_Length, Convex_Area"
