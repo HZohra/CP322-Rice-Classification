@@ -1,0 +1,144 @@
+{
+  "feature_names": [
+    "Area",
+    "Perimeter",
+    "Major_Axis_Length",
+    "Minor_Axis_Length",
+    "Eccentricity",
+    "Convex_Area",
+    "Extent"
+  ],
+  "class_encoding": {
+    "Cammeo": 0,
+    "Osmancik": 1
+  },
+  "scaling": "StandardScaler inside sklearn Pipeline, fit on training folds only",
+  "cv": {
+    "type": "StratifiedKFold",
+    "n_splits": 5,
+    "shuffle": true,
+    "random_state": 42
+  },
+  "data_quality": {
+    "n_rows": 3810,
+    "n_features": 7,
+    "missing_values_total": 0,
+    "duplicate_rows": 0,
+    "class_counts": {
+      "Osmancik": 2180,
+      "Cammeo": 1630
+    },
+    "class_proportions": {
+      "Osmancik": 0.5722,
+      "Cammeo": 0.4278
+    },
+    "dtypes": {
+      "Area": "float64",
+      "Perimeter": "float64",
+      "Major_Axis_Length": "float64",
+      "Minor_Axis_Length": "float64",
+      "Eccentricity": "float64",
+      "Convex_Area": "float64",
+      "Extent": "float64"
+    },
+    "iqr_outliers_per_feature": {
+      "Area": 4,
+      "Perimeter": 0,
+      "Major_Axis_Length": 0,
+      "Minor_Axis_Length": 65,
+      "Eccentricity": 21,
+      "Convex_Area": 3,
+      "Extent": 0
+    }
+  },
+  "split": {
+    "test_size": 0.2,
+    "random_state": 42,
+    "stratified": true,
+    "n_train": 3048,
+    "n_test": 762,
+    "train_class_proportions": {
+      "1": 0.5722,
+      "0": 0.4278
+    },
+    "test_class_proportions": {
+      "1": 0.5722,
+      "0": 0.4278
+    }
+  },
+  "multicollinearity": {
+    "pairs_abs_r_ge_0.90": [
+      {
+        "Feature_1": "Area",
+        "Feature_2": "Convex_Area",
+        "Pearson_r": 0.9989
+      },
+      {
+        "Feature_1": "Perimeter",
+        "Feature_2": "Major_Axis_Length",
+        "Pearson_r": 0.972
+      },
+      {
+        "Feature_1": "Perimeter",
+        "Feature_2": "Convex_Area",
+        "Pearson_r": 0.9701
+      },
+      {
+        "Feature_1": "Area",
+        "Feature_2": "Perimeter",
+        "Pearson_r": 0.9667
+      },
+      {
+        "Feature_1": "Major_Axis_Length",
+        "Feature_2": "Convex_Area",
+        "Pearson_r": 0.9033
+      },
+      {
+        "Feature_1": "Area",
+        "Feature_2": "Major_Axis_Length",
+        "Pearson_r": 0.9031
+      }
+    ],
+    "pairs_abs_r_ge_0.80_count": 6,
+    "vif": [
+      {
+        "Feature": "Area",
+        "VIF": 1151.87
+      },
+      {
+        "Feature": "Convex_Area",
+        "VIF": 1034.39
+      },
+      {
+        "Feature": "Major_Axis_Length",
+        "VIF": 373.16
+      },
+      {
+        "Feature": "Perimeter",
+        "VIF": 239.93
+      },
+      {
+        "Feature": "Minor_Axis_Length",
+        "VIF": 177.15
+      },
+      {
+        "Feature": "Eccentricity",
+        "VIF": 50.2
+      },
+      {
+        "Feature": "Extent",
+        "VIF": 1.15
+      }
+    ],
+    "condition_number_standardized_train": 102.51,
+    "correlation_matrix_eigenvalues": [
+      0.000436,
+      0.002063,
+      0.006163,
+      0.011862,
+      0.894371,
+      1.505189,
+      4.579916
+    ]
+  }
+}
