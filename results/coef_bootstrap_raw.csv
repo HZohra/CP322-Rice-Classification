@@ -1,0 +1,4201 @@
+boot,model,feature,coef
+0,Unregularized,Area,11.616492877814366
+0,Unregularized,Perimeter,3.916352545210845
+0,Unregularized,Major_Axis_Length,-1.7584802242126762
+0,Unregularized,Minor_Axis_Length,2.2373938219322
+0,Unregularized,Eccentricity,-0.8135105444661129
+0,Unregularized,Convex_Area,-19.537371464191974
+0,Unregularized,Extent,0.1680909018488949
+0,L2 (Ridge),Area,9.51013531097516
+0,L2 (Ridge),Perimeter,3.1051581880778905
+0,L2 (Ridge),Major_Axis_Length,-1.0908030966280555
+0,L2 (Ridge),Minor_Axis_Length,2.3098716034428217
+0,L2 (Ridge),Eccentricity,-0.8739604939967702
+0,L2 (Ridge),Convex_Area,-17.26394443750558
+0,L2 (Ridge),Extent,0.15299034559429392
+0,L1 (Lasso),Area,0.32903623916617014
+0,L1 (Lasso),Perimeter,0.0
+0,L1 (Lasso),Major_Axis_Length,0.0
+0,L1 (Lasso),Minor_Axis_Length,2.2190034906852976
+0,L1 (Lasso),Eccentricity,-0.6619569677188256
+0,L1 (Lasso),Convex_Area,-5.992845581555986
+0,L1 (Lasso),Extent,0.09199945279965797
+1,Unregularized,Area,11.493747468935283
+1,Unregularized,Perimeter,2.024149622071594
+1,Unregularized,Major_Axis_Length,-3.5817202134150876
+1,Unregularized,Minor_Axis_Length,0.6771930099199758
+1,Unregularized,Eccentricity,-0.6319027298147417
+1,Unregularized,Convex_Area,-14.997518553123085
+1,Unregularized,Extent,0.08892140392906141
+1,L2 (Ridge),Area,9.53685321246034
+1,L2 (Ridge),Perimeter,1.3420816015890653
+1,L2 (Ridge),Major_Axis_Length,-2.8911031441899318
+1,L2 (Ridge),Minor_Axis_Length,0.890013754996106
+1,L2 (Ridge),Eccentricity,-0.6448054602286135
+1,L2 (Ridge),Convex_Area,-13.152192426115906
+1,L2 (Ridge),Extent,0.08032939961180562
+1,L1 (Lasso),Area,0.0
+1,L1 (Lasso),Perimeter,-1.541474111526051
+1,L1 (Lasso),Major_Axis_Length,0.0
+1,L1 (Lasso),Minor_Axis_Length,0.9938385611862702
+1,L1 (Lasso),Eccentricity,-1.2368407065500866
+1,L1 (Lasso),Convex_Area,-3.287963757179987
+1,L1 (Lasso),Extent,0.04086714007313597
+2,Unregularized,Area,14.07046095853408
+2,Unregularized,Perimeter,2.560369550907094
+2,Unregularized,Major_Axis_Length,-5.231092417084659
+2,Unregularized,Minor_Axis_Length,-0.021517185034775378
+2,Unregularized,Eccentricity,-0.42821561435067995
+2,Unregularized,Convex_Area,-16.191352348795384
+2,Unregularized,Extent,0.06901533936029448
+2,L2 (Ridge),Area,11.944109804793559
+2,L2 (Ridge),Perimeter,1.80613903266368
+2,L2 (Ridge),Major_Axis_Length,-4.39938576693148
+2,L2 (Ridge),Minor_Axis_Length,0.21579347339050023
+2,L2 (Ridge),Eccentricity,-0.4641343278181019
+2,L2 (Ridge),Convex_Area,-14.236812525019499
+2,L2 (Ridge),Extent,0.05839914398178855
+2,L1 (Lasso),Area,1.1974255622886212
+2,L1 (Lasso),Perimeter,-1.474157806313
+2,L1 (Lasso),Major_Axis_Length,0.0
+2,L1 (Lasso),Minor_Axis_Length,0.8446231446823232
+2,L1 (Lasso),Eccentricity,-1.2967812519948025
+2,L1 (Lasso),Convex_Area,-4.410071991530442
+2,L1 (Lasso),Extent,0.011741182812546496
+3,Unregularized,Area,7.769026126766904
+3,Unregularized,Perimeter,3.904253681810226
+3,Unregularized,Major_Axis_Length,-3.065689419547422
+3,Unregularized,Minor_Axis_Length,1.6719234376368606
+3,Unregularized,Eccentricity,-0.6592360503396172
+3,Unregularized,Convex_Area,-14.256229936796435
+3,Unregularized,Extent,-0.03968351410703641
+3,L2 (Ridge),Area,6.197917863429501
+3,L2 (Ridge),Perimeter,3.3170762671948104
+3,L2 (Ridge),Major_Axis_Length,-2.5049704276729563
+3,L2 (Ridge),Minor_Axis_Length,1.7774587586944963
+3,L2 (Ridge),Eccentricity,-0.7019427801367255
+3,L2 (Ridge),Convex_Area,-12.678511152079235
+3,L2 (Ridge),Extent,-0.04607438166555984
+3,L1 (Lasso),Area,0.0
+3,L1 (Lasso),Perimeter,0.0
+3,L1 (Lasso),Major_Axis_Length,0.0
+3,L1 (Lasso),Minor_Axis_Length,0.7661795013854268
+3,L1 (Lasso),Eccentricity,-1.7996507747660173
+3,L1 (Lasso),Convex_Area,-4.29779352989022
+3,L1 (Lasso),Extent,-0.08398863045817938
+4,Unregularized,Area,7.606914536784811
+4,Unregularized,Perimeter,3.0953219701433508
+4,Unregularized,Major_Axis_Length,-0.9502383433315641
+4,Unregularized,Minor_Axis_Length,3.403406802310668
+4,Unregularized,Eccentricity,-0.2883799310313936
+4,Unregularized,Convex_Area,-16.963762151933377
+4,Unregularized,Extent,0.08618832620220146
+4,L2 (Ridge),Area,5.945146571768054
+4,L2 (Ridge),Perimeter,2.456621835235587
+4,L2 (Ridge),Major_Axis_Length,-0.476993617669363
+4,L2 (Ridge),Minor_Axis_Length,3.3612795894147016
+4,L2 (Ridge),Eccentricity,-0.3827641378849147
+4,L2 (Ridge),Convex_Area,-15.030384000690683
+4,L2 (Ridge),Extent,0.07663004244092636
+4,L1 (Lasso),Area,0.0
+4,L1 (Lasso),Perimeter,0.0
+4,L1 (Lasso),Major_Axis_Length,0.0
+4,L1 (Lasso),Minor_Axis_Length,2.075201148668061
+4,L1 (Lasso),Eccentricity,-0.8601183256995336
+4,L1 (Lasso),Convex_Area,-5.926322378403662
+4,L1 (Lasso),Extent,0.03444330500556227
+5,Unregularized,Area,17.337991642244052
+5,Unregularized,Perimeter,7.329528839175348
+5,Unregularized,Major_Axis_Length,-6.7484411777418964
+5,Unregularized,Minor_Axis_Length,-0.577776145051603
+5,Unregularized,Eccentricity,-1.3292282672679647
+5,Unregularized,Convex_Area,-21.881152458198365
+5,Unregularized,Extent,0.22129344782342614
+5,L2 (Ridge),Area,14.190357323876167
+5,L2 (Ridge),Perimeter,6.124217177372925
+5,L2 (Ridge),Major_Axis_Length,-5.512467593111374
+5,L2 (Ridge),Minor_Axis_Length,-0.2735847191529187
+5,L2 (Ridge),Eccentricity,-1.4036328799042332
+5,L2 (Ridge),Convex_Area,-18.862415647285612
+5,L2 (Ridge),Extent,0.20054196174423694
+5,L1 (Lasso),Area,0.25737877707621143
+5,L1 (Lasso),Perimeter,0.6067083428645117
+5,L1 (Lasso),Major_Axis_Length,0.0
+5,L1 (Lasso),Minor_Axis_Length,0.7772564780045301
+5,L1 (Lasso),Eccentricity,-1.9697348855335208
+5,L1 (Lasso),Convex_Area,-5.155242196831243
+5,L1 (Lasso),Extent,0.09786534863264264
+6,Unregularized,Area,10.400718845870243
+6,Unregularized,Perimeter,1.4864282326045692
+6,Unregularized,Major_Axis_Length,-3.644643088005673
+6,Unregularized,Minor_Axis_Length,3.489968832293802
+6,Unregularized,Eccentricity,1.6243454838365803
+6,Unregularized,Convex_Area,-16.595466133884763
+6,Unregularized,Extent,-0.11870679675586968
+6,L2 (Ridge),Area,8.466101529001389
+6,L2 (Ridge),Perimeter,0.7594832898508843
+6,L2 (Ridge),Major_Axis_Length,-2.9679606345451472
+6,L2 (Ridge),Minor_Axis_Length,3.505284059882865
+6,L2 (Ridge),Eccentricity,1.4962802162385156
+6,L2 (Ridge),Convex_Area,-14.516537086482144
+6,L2 (Ridge),Extent,-0.12737325269293295
+6,L1 (Lasso),Area,0.0
+6,L1 (Lasso),Perimeter,-1.896383353816256
+6,L1 (Lasso),Major_Axis_Length,0.0
+6,L1 (Lasso),Minor_Axis_Length,2.4562903805751515
+6,L1 (Lasso),Eccentricity,0.0
+6,L1 (Lasso),Convex_Area,-4.730056235224745
+6,L1 (Lasso),Extent,-0.14312899911575236
+7,Unregularized,Area,12.212034142341366
+7,Unregularized,Perimeter,4.708569041855953
+7,Unregularized,Major_Axis_Length,-6.1593606480881995
+7,Unregularized,Minor_Axis_Length,0.3084265552393438
+7,Unregularized,Eccentricity,-0.07032161893388544
+7,Unregularized,Convex_Area,-15.892101359181458
+7,Unregularized,Extent,0.00784216481808271
+7,L2 (Ridge),Area,10.11703739146936
+7,L2 (Ridge),Perimeter,3.943692048099377
+7,L2 (Ridge),Major_Axis_Length,-5.344602959498243
+7,L2 (Ridge),Minor_Axis_Length,0.5608286886356108
+7,L2 (Ridge),Eccentricity,-0.0916914053830931
+7,L2 (Ridge),Convex_Area,-13.967055144398461
+7,L2 (Ridge),Extent,-0.003921922543758332
+7,L1 (Lasso),Area,0.0
+7,L1 (Lasso),Perimeter,0.0
+7,L1 (Lasso),Major_Axis_Length,-1.1621783785468949
+7,L1 (Lasso),Minor_Axis_Length,0.9932822016856964
+7,L1 (Lasso),Eccentricity,-0.8087320241509159
+7,L1 (Lasso),Convex_Area,-3.8572050952817447
+7,L1 (Lasso),Extent,-0.05713514361826057
+8,Unregularized,Area,12.800921828431498
+8,Unregularized,Perimeter,3.8249930009342976
+8,Unregularized,Major_Axis_Length,-5.318581424939309
+8,Unregularized,Minor_Axis_Length,-1.0131307926862299
+8,Unregularized,Eccentricity,-1.1510540258814057
+8,Unregularized,Convex_Area,-14.748587413434713
+8,Unregularized,Extent,-0.010508263094442147
+8,L2 (Ridge),Area,10.777802762134321
+8,L2 (Ridge),Perimeter,3.0870220439075524
+8,L2 (Ridge),Major_Axis_Length,-4.4837001652539055
+8,L2 (Ridge),Minor_Axis_Length,-0.693113128257273
+8,L2 (Ridge),Eccentricity,-1.1392736781489532
+8,L2 (Ridge),Convex_Area,-13.002366811146736
+8,L2 (Ridge),Extent,-0.01762519529332472
+8,L1 (Lasso),Area,0.0
+8,L1 (Lasso),Perimeter,-0.3120835435974272
+8,L1 (Lasso),Major_Axis_Length,-0.1774303195111253
+8,L1 (Lasso),Minor_Axis_Length,0.2913732009934508
+8,L1 (Lasso),Eccentricity,-1.6699267975583993
+8,L1 (Lasso),Convex_Area,-3.3716647440831182
+8,L1 (Lasso),Extent,-0.03657007252502755
+9,Unregularized,Area,14.657598700434992
+9,Unregularized,Perimeter,5.0766511163574055
+9,Unregularized,Major_Axis_Length,-4.284606791046417
+9,Unregularized,Minor_Axis_Length,-2.2128922138977516
+9,Unregularized,Eccentricity,-3.1655557139087716
+9,Unregularized,Convex_Area,-17.249031409019864
+9,Unregularized,Extent,0.02662267544726887
+9,L2 (Ridge),Area,12.144725804794858
+9,L2 (Ridge),Perimeter,4.14272678107731
+9,L2 (Ridge),Major_Axis_Length,-3.3203465243266064
+9,L2 (Ridge),Minor_Axis_Length,-1.7710056149457813
+9,L2 (Ridge),Eccentricity,-3.0773152771895593
+9,L2 (Ridge),Convex_Area,-15.059365663304058
+9,L2 (Ridge),Extent,0.013800795599476374
+9,L1 (Lasso),Area,0.3179497917530545
+9,L1 (Lasso),Perimeter,0.0
+9,L1 (Lasso),Major_Axis_Length,0.0
+9,L1 (Lasso),Minor_Axis_Length,0.0
+9,L1 (Lasso),Eccentricity,-2.3775089173689636
+9,L1 (Lasso),Convex_Area,-3.8341911021816126
+9,L1 (Lasso),Extent,-0.03845618156822772
+10,Unregularized,Area,7.229932865407791
+10,Unregularized,Perimeter,1.9464922466097858
+10,Unregularized,Major_Axis_Length,1.450415647021238
+10,Unregularized,Minor_Axis_Length,3.439293289699492
+10,Unregularized,Eccentricity,-1.1389756817477896
+10,Unregularized,Convex_Area,-17.0547130241354
+10,Unregularized,Extent,0.09546266115698121
+10,L2 (Ridge),Area,5.896031017276081
+10,L2 (Ridge),Perimeter,1.4121441978369313
+10,L2 (Ridge),Major_Axis_Length,1.7037081449458715
+10,L2 (Ridge),Minor_Axis_Length,3.3799476725668622
+10,L2 (Ridge),Eccentricity,-1.1613683871516862
+10,L2 (Ridge),Convex_Area,-15.370035823605544
+10,L2 (Ridge),Extent,0.08628136888253321
+10,L1 (Lasso),Area,0.0
+10,L1 (Lasso),Perimeter,-0.2590086354495106
+10,L1 (Lasso),Major_Axis_Length,0.0
+10,L1 (Lasso),Minor_Axis_Length,2.724403134915195
+10,L1 (Lasso),Eccentricity,-0.31237662825371515
+10,L1 (Lasso),Convex_Area,-6.095819232999675
+10,L1 (Lasso),Extent,0.05486555025223749
+11,Unregularized,Area,12.951918067447556
+11,Unregularized,Perimeter,3.4823266264204222
+11,Unregularized,Major_Axis_Length,-3.7667577087684285
+11,Unregularized,Minor_Axis_Length,2.306503129675239
+11,Unregularized,Eccentricity,0.28298872797772306
+11,Unregularized,Convex_Area,-19.30671435073536
+11,Unregularized,Extent,0.14999231836257151
+11,L2 (Ridge),Area,10.738464133417494
+11,L2 (Ridge),Perimeter,2.706345540598342
+11,L2 (Ridge),Major_Axis_Length,-3.023066363318647
+11,L2 (Ridge),Minor_Axis_Length,2.434172847245076
+11,L2 (Ridge),Eccentricity,0.22107563992389123
+11,L2 (Ridge),Convex_Area,-17.072924568791414
+11,L2 (Ridge),Extent,0.13844633151938107
+11,L1 (Lasso),Area,0.5654356067289985
+11,L1 (Lasso),Perimeter,-0.05117462296562822
+11,L1 (Lasso),Major_Axis_Length,0.0
+11,L1 (Lasso),Minor_Axis_Length,2.9617972450725607
+11,L1 (Lasso),Eccentricity,-0.1336261561836959
+11,L1 (Lasso),Convex_Area,-7.211499854258243
+11,L1 (Lasso),Extent,0.09721900577196908
+12,Unregularized,Area,7.011554635345002
+12,Unregularized,Perimeter,3.0336225319942653
+12,Unregularized,Major_Axis_Length,-0.055882028251273294
+12,Unregularized,Minor_Axis_Length,2.747147395417078
+12,Unregularized,Eccentricity,-1.0925428476020367
+12,Unregularized,Convex_Area,-16.00823710114518
+12,Unregularized,Extent,0.12644642263119965
+12,L2 (Ridge),Area,5.575320738958327
+12,L2 (Ridge),Perimeter,2.450881434430935
+12,L2 (Ridge),Major_Axis_Length,0.3122243571446033
+12,L2 (Ridge),Minor_Axis_Length,2.7663749793490178
+12,L2 (Ridge),Eccentricity,-1.104000086731358
+12,L2 (Ridge),Convex_Area,-14.342932024279145
+12,L2 (Ridge),Extent,0.11506934842959284
+12,L1 (Lasso),Area,0.0
+12,L1 (Lasso),Perimeter,0.0
+12,L1 (Lasso),Major_Axis_Length,0.0
+12,L1 (Lasso),Minor_Axis_Length,1.7933993511611135
+12,L1 (Lasso),Eccentricity,-0.9766862083344924
+12,L1 (Lasso),Convex_Area,-5.356537704396636
+12,L1 (Lasso),Extent,0.05643288763303039
+13,Unregularized,Area,11.383905668953235
+13,Unregularized,Perimeter,3.9705036403631846
+13,Unregularized,Major_Axis_Length,-3.5657581864393326
+13,Unregularized,Minor_Axis_Length,1.6238386964378304
+13,Unregularized,Eccentricity,-0.19740397307388433
+13,Unregularized,Convex_Area,-17.578467644119257
+13,Unregularized,Extent,0.16381169438864832
+13,L2 (Ridge),Area,9.526997031378345
+13,L2 (Ridge),Perimeter,3.2580635140053174
+13,L2 (Ridge),Major_Axis_Length,-2.959212639205704
+13,L2 (Ridge),Minor_Axis_Length,1.7225606033651393
+13,L2 (Ridge),Eccentricity,-0.2378378034571253
+13,L2 (Ridge),Convex_Area,-15.62627631397673
+13,L2 (Ridge),Extent,0.15502635158591588
+13,L1 (Lasso),Area,0.0
+13,L1 (Lasso),Perimeter,0.0
+13,L1 (Lasso),Major_Axis_Length,0.0
+13,L1 (Lasso),Minor_Axis_Length,2.101554460684193
+13,L1 (Lasso),Eccentricity,-0.5791589477269505
+13,L1 (Lasso),Convex_Area,-5.7605167092310126
+13,L1 (Lasso),Extent,0.11331580662616081
+14,Unregularized,Area,7.509861624804343
+14,Unregularized,Perimeter,2.68218075617889
+14,Unregularized,Major_Axis_Length,-2.624073944975272
+14,Unregularized,Minor_Axis_Length,4.01727581417361
+14,Unregularized,Eccentricity,1.1414747413209525
+14,Unregularized,Convex_Area,-15.557671066757536
+14,Unregularized,Extent,0.16983438924810726
+14,L2 (Ridge),Area,6.26506374213741
+14,L2 (Ridge),Perimeter,2.1407061309853566
+14,L2 (Ridge),Major_Axis_Length,-2.1707564600137292
+14,L2 (Ridge),Minor_Axis_Length,3.976559593778404
+14,L2 (Ridge),Eccentricity,1.036703246652518
+14,L2 (Ridge),Convex_Area,-14.117173632188795
+14,L2 (Ridge),Extent,0.16048614415964108
+14,L1 (Lasso),Area,0.0
+14,L1 (Lasso),Perimeter,0.0
+14,L1 (Lasso),Major_Axis_Length,0.0
+14,L1 (Lasso),Minor_Axis_Length,3.1783858503360127
+14,L1 (Lasso),Eccentricity,0.0
+14,L1 (Lasso),Convex_Area,-6.695867259841134
+14,L1 (Lasso),Extent,0.12271832281833334
+15,Unregularized,Area,22.745577673968615
+15,Unregularized,Perimeter,5.654145811748627
+15,Unregularized,Major_Axis_Length,-8.825840788240221
+15,Unregularized,Minor_Axis_Length,-1.9975479321837986
+15,Unregularized,Eccentricity,-0.9062307601840975
+15,Unregularized,Convex_Area,-22.91147260837345
+15,Unregularized,Extent,0.08707194545434811
+15,L2 (Ridge),Area,18.806871871008887
+15,L2 (Ridge),Perimeter,4.304564260953751
+15,L2 (Ridge),Major_Axis_Length,-7.275621295195212
+15,L2 (Ridge),Minor_Axis_Length,-1.3801797171678756
+15,L2 (Ridge),Eccentricity,-0.8539409062437963
+15,L2 (Ridge),Convex_Area,-19.511639434391448
+15,L2 (Ridge),Extent,0.06530543254688771
+15,L1 (Lasso),Area,5.838530424156489
+15,L1 (Lasso),Perimeter,0.0
+15,L1 (Lasso),Major_Axis_Length,-1.7944117475120438
+15,L1 (Lasso),Minor_Axis_Length,0.0
+15,L1 (Lasso),Eccentricity,-1.4002094283772892
+15,L1 (Lasso),Convex_Area,-8.096204453388259
+15,L1 (Lasso),Extent,0.0
+16,Unregularized,Area,9.915803410237423
+16,Unregularized,Perimeter,2.532198466762861
+16,Unregularized,Major_Axis_Length,-0.7485234824424202
+16,Unregularized,Minor_Axis_Length,2.873403240325132
+16,Unregularized,Eccentricity,-0.33778888101315524
+16,Unregularized,Convex_Area,-18.164682708517866
+16,Unregularized,Extent,0.06130666839605308
+16,L2 (Ridge),Area,8.295230669102443
+16,L2 (Ridge),Perimeter,1.94247757506686
+16,L2 (Ridge),Major_Axis_Length,-0.3300233232543493
+16,L2 (Ridge),Minor_Axis_Length,2.8491880445784674
+16,L2 (Ridge),Eccentricity,-0.3983111445800791
+16,L2 (Ridge),Convex_Area,-16.295782074645135
+16,L2 (Ridge),Extent,0.05215316744527243
+16,L1 (Lasso),Area,0.7547680002977022
+16,L1 (Lasso),Perimeter,-0.04011557901275408
+16,L1 (Lasso),Major_Axis_Length,0.0
+16,L1 (Lasso),Minor_Axis_Length,2.4931703681826227
+16,L1 (Lasso),Eccentricity,-0.26566636092012125
+16,L1 (Lasso),Convex_Area,-6.865219298539747
+16,L1 (Lasso),Extent,0.020673592582788208
+17,Unregularized,Area,13.09034325358096
+17,Unregularized,Perimeter,4.600360481356401
+17,Unregularized,Major_Axis_Length,-7.358159289228841
+17,Unregularized,Minor_Axis_Length,-0.5115427005228562
+17,Unregularized,Eccentricity,-0.31353359194410724
+17,Unregularized,Convex_Area,-15.095347553810578
+17,Unregularized,Extent,0.08786985763673774
+17,L2 (Ridge),Area,10.771804947100915
+17,L2 (Ridge),Perimeter,3.724273458993289
+17,L2 (Ridge),Major_Axis_Length,-6.275103086656656
+17,L2 (Ridge),Minor_Axis_Length,-0.12682563053692336
+17,L2 (Ridge),Eccentricity,-0.352059558341032
+17,L2 (Ridge),Convex_Area,-13.173607038694579
+17,L2 (Ridge),Extent,0.0769731490073716
+17,L1 (Lasso),Area,0.0
+17,L1 (Lasso),Perimeter,0.0
+17,L1 (Lasso),Major_Axis_Length,-1.390972491460947
+17,L1 (Lasso),Minor_Axis_Length,0.5197140931438919
+17,L1 (Lasso),Eccentricity,-1.3424393353727317
+17,L1 (Lasso),Convex_Area,-3.3468368863840054
+17,L1 (Lasso),Extent,0.030551084342422284
+18,Unregularized,Area,18.412065742550848
+18,Unregularized,Perimeter,4.267077141704622
+18,Unregularized,Major_Axis_Length,-7.456529519482369
+18,Unregularized,Minor_Axis_Length,-2.189459727266333
+18,Unregularized,Eccentricity,-1.348829748961902
+18,Unregularized,Convex_Area,-18.520776058422463
+18,Unregularized,Extent,0.18955567873495385
+18,L2 (Ridge),Area,15.30643595733462
+18,L2 (Ridge),Perimeter,3.1575049179837333
+18,L2 (Ridge),Major_Axis_Length,-6.183937179060002
+18,L2 (Ridge),Minor_Axis_Length,-1.538810303601366
+18,L2 (Ridge),Eccentricity,-1.227982758974125
+18,L2 (Ridge),Convex_Area,-15.997554987320617
+18,L2 (Ridge),Extent,0.16884405809026481
+18,L1 (Lasso),Area,3.5904144224395256
+18,L1 (Lasso),Perimeter,-0.4278329709080493
+18,L1 (Lasso),Major_Axis_Length,-1.4248136921724208
+18,L1 (Lasso),Minor_Axis_Length,0.0
+18,L1 (Lasso),Eccentricity,-1.5513801786590296
+18,L1 (Lasso),Convex_Area,-6.094857276957465
+18,L1 (Lasso),Extent,0.09973515599979979
+19,Unregularized,Area,16.449369658185653
+19,Unregularized,Perimeter,5.043505086441109
+19,Unregularized,Major_Axis_Length,-5.048151282297836
+19,Unregularized,Minor_Axis_Length,-0.6103987907440486
+19,Unregularized,Eccentricity,-1.2721426168082117
+19,Unregularized,Convex_Area,-19.90097885356195
+19,Unregularized,Extent,0.23849331491435394
+19,L2 (Ridge),Area,14.116790680415109
+19,L2 (Ridge),Perimeter,4.220804134541128
+19,L2 (Ridge),Major_Axis_Length,-4.207065323365463
+19,L2 (Ridge),Minor_Axis_Length,-0.3480564696989856
+19,L2 (Ridge),Eccentricity,-1.2841371309844727
+19,L2 (Ridge),Convex_Area,-17.71027276746602
+19,L2 (Ridge),Extent,0.22653225907411217
+19,L1 (Lasso),Area,2.852423323929989
+19,L1 (Lasso),Perimeter,0.0
+19,L1 (Lasso),Major_Axis_Length,0.0
+19,L1 (Lasso),Minor_Axis_Length,0.5782382610745678
+19,L1 (Lasso),Eccentricity,-1.6121800446799266
+19,L1 (Lasso),Convex_Area,-6.727776038227943
+19,L1 (Lasso),Extent,0.15636134439981303
+20,Unregularized,Area,14.008949968196188
+20,Unregularized,Perimeter,4.172515864905133
+20,Unregularized,Major_Axis_Length,-5.193572569943211
+20,Unregularized,Minor_Axis_Length,-0.36880339607661633
+20,Unregularized,Eccentricity,-0.8566674934716615
+20,Unregularized,Convex_Area,-17.122971056580084
+20,Unregularized,Extent,0.051031676140626106
+20,L2 (Ridge),Area,11.864215465174643
+20,L2 (Ridge),Perimeter,3.3819439430427973
+20,L2 (Ridge),Major_Axis_Length,-4.396933435678932
+20,L2 (Ridge),Minor_Axis_Length,-0.10616617375700818
+20,L2 (Ridge),Eccentricity,-0.8497563529171042
+20,L2 (Ridge),Convex_Area,-15.121147131507566
+20,L2 (Ridge),Extent,0.039435448715178505
+20,L1 (Lasso),Area,1.2006441857445551
+20,L1 (Lasso),Perimeter,0.0
+20,L1 (Lasso),Major_Axis_Length,-0.06178573684029657
+20,L1 (Lasso),Minor_Axis_Length,0.8537523014130034
+20,L1 (Lasso),Eccentricity,-1.3915294866251393
+20,L1 (Lasso),Convex_Area,-5.611876067294326
+20,L1 (Lasso),Extent,0.0
+21,Unregularized,Area,13.279639517674784
+21,Unregularized,Perimeter,3.277871934693278
+21,Unregularized,Major_Axis_Length,-3.4564084879284183
+21,Unregularized,Minor_Axis_Length,2.7824361421027595
+21,Unregularized,Eccentricity,0.2545524911134469
+21,Unregularized,Convex_Area,-20.365085967835245
+21,Unregularized,Extent,0.16036358554741992
+21,L2 (Ridge),Area,10.814408889349801
+21,L2 (Ridge),Perimeter,2.378578908733137
+21,L2 (Ridge),Major_Axis_Length,-2.791056275438589
+21,L2 (Ridge),Minor_Axis_Length,2.8395611302394426
+21,L2 (Ridge),Eccentricity,0.20884961185233214
+21,L2 (Ridge),Convex_Area,-17.635362353089416
+21,L2 (Ridge),Extent,0.14882715725694062
+21,L1 (Lasso),Area,0.0
+21,L1 (Lasso),Perimeter,-0.7775020212725835
+21,L1 (Lasso),Major_Axis_Length,0.0
+21,L1 (Lasso),Minor_Axis_Length,3.0341061267769036
+21,L1 (Lasso),Eccentricity,-0.19182517636333263
+21,L1 (Lasso),Convex_Area,-6.255186767013863
+21,L1 (Lasso),Extent,0.1082286373205699
+22,Unregularized,Area,13.535403912513585
+22,Unregularized,Perimeter,3.3414524346544257
+22,Unregularized,Major_Axis_Length,-4.341136840760089
+22,Unregularized,Minor_Axis_Length,-2.708479381395642
+22,Unregularized,Eccentricity,-2.7913637211490867
+22,Unregularized,Convex_Area,-14.215376571193595
+22,Unregularized,Extent,0.1963523919938827
+22,L2 (Ridge),Area,11.518274820208974
+22,L2 (Ridge),Perimeter,2.6646440272542318
+22,L2 (Ridge),Major_Axis_Length,-3.6417827060388737
+22,L2 (Ridge),Minor_Axis_Length,-2.3209854768832807
+22,L2 (Ridge),Eccentricity,-2.684888992797765
+22,L2 (Ridge),Convex_Area,-12.494705523466859
+22,L2 (Ridge),Extent,0.18735742216006515
+22,L1 (Lasso),Area,0.2405014981219214
+22,L1 (Lasso),Perimeter,-0.4219519845808854
+22,L1 (Lasso),Major_Axis_Length,0.0
+22,L1 (Lasso),Minor_Axis_Length,0.0
+22,L1 (Lasso),Eccentricity,-2.0517043309505185
+22,L1 (Lasso),Convex_Area,-3.5024072375277706
+22,L1 (Lasso),Extent,0.1536677108426866
+23,Unregularized,Area,11.52919818533597
+23,Unregularized,Perimeter,4.120729182935013
+23,Unregularized,Major_Axis_Length,-6.061484942920649
+23,Unregularized,Minor_Axis_Length,-0.024976120759408117
+23,Unregularized,Eccentricity,-0.40342131855725316
+23,Unregularized,Convex_Area,-14.244782299233885
+23,Unregularized,Extent,0.16911307413395643
+23,L2 (Ridge),Area,9.454099672659453
+23,L2 (Ridge),Perimeter,3.345838698672015
+23,L2 (Ridge),Major_Axis_Length,-5.142566227942007
+23,L2 (Ridge),Minor_Axis_Length,0.2958549940623681
+23,L2 (Ridge),Eccentricity,-0.42214649700289136
+23,L2 (Ridge),Convex_Area,-12.482189348075233
+23,L2 (Ridge),Extent,0.15590452491610565
+23,L1 (Lasso),Area,0.0
+23,L1 (Lasso),Perimeter,0.0
+23,L1 (Lasso),Major_Axis_Length,-0.8423659025460202
+23,L1 (Lasso),Minor_Axis_Length,0.7365399336426227
+23,L1 (Lasso),Eccentricity,-1.346887001730005
+23,L1 (Lasso),Convex_Area,-3.6683716743223935
+23,L1 (Lasso),Extent,0.09200540228890988
+24,Unregularized,Area,10.412885307233086
+24,Unregularized,Perimeter,3.9471621581330583
+24,Unregularized,Major_Axis_Length,-5.189772843014558
+24,Unregularized,Minor_Axis_Length,0.51043023534852
+24,Unregularized,Eccentricity,-0.19691061174892716
+24,Unregularized,Convex_Area,-14.263092794985441
+24,Unregularized,Extent,0.22854142096948687
+24,L2 (Ridge),Area,8.627865130773491
+24,L2 (Ridge),Perimeter,3.282137329013121
+24,L2 (Ridge),Major_Axis_Length,-4.486203645437215
+24,L2 (Ridge),Minor_Axis_Length,0.7365612916189662
+24,L2 (Ridge),Eccentricity,-0.2163412999138625
+24,L2 (Ridge),Convex_Area,-12.628573634294288
+24,L2 (Ridge),Extent,0.21667038919083362
+24,L1 (Lasso),Area,0.0
+24,L1 (Lasso),Perimeter,0.0
+24,L1 (Lasso),Major_Axis_Length,-0.989467518699122
+24,L1 (Lasso),Minor_Axis_Length,0.7750875294004375
+24,L1 (Lasso),Eccentricity,-1.0556636707504683
+24,L1 (Lasso),Convex_Area,-3.7012815169359965
+24,L1 (Lasso),Extent,0.15353932393824044
+25,Unregularized,Area,15.97877438039412
+25,Unregularized,Perimeter,3.344978378498667
+25,Unregularized,Major_Axis_Length,-3.5931656784841537
+25,Unregularized,Minor_Axis_Length,0.3434354647315452
+25,Unregularized,Eccentricity,-1.0910862261663181
+25,Unregularized,Convex_Area,-20.207312957677136
+25,Unregularized,Extent,0.052010802411334524
+25,L2 (Ridge),Area,13.283305981281304
+25,L2 (Ridge),Perimeter,2.3211512850243956
+25,L2 (Ridge),Major_Axis_Length,-2.673604588387656
+25,L2 (Ridge),Minor_Axis_Length,0.6081653402650042
+25,L2 (Ridge),Eccentricity,-1.0767776871919903
+25,L2 (Ridge),Convex_Area,-17.54325742894524
+25,L2 (Ridge),Extent,0.039544160974495104
+25,L1 (Lasso),Area,3.148395427272986
+25,L1 (Lasso),Perimeter,-0.9518459503798756
+25,L1 (Lasso),Major_Axis_Length,0.0
+25,L1 (Lasso),Minor_Axis_Length,0.9488702916334437
+25,L1 (Lasso),Eccentricity,-1.27166192470317
+25,L1 (Lasso),Convex_Area,-6.806317504818672
+25,L1 (Lasso),Extent,0.004019560288941616
+26,Unregularized,Area,17.28117631943551
+26,Unregularized,Perimeter,5.307859906938489
+26,Unregularized,Major_Axis_Length,-5.7711003882503
+26,Unregularized,Minor_Axis_Length,-2.0992007604170877
+26,Unregularized,Eccentricity,-2.504631559394443
+26,Unregularized,Convex_Area,-19.31136134319804
+26,Unregularized,Extent,0.2507340089210738
+26,L2 (Ridge),Area,14.568011282035522
+26,L2 (Ridge),Perimeter,4.331414405906168
+26,L2 (Ridge),Major_Axis_Length,-4.730041773717128
+26,L2 (Ridge),Minor_Axis_Length,-1.719375494793477
+26,L2 (Ridge),Eccentricity,-2.4830531074130016
+26,L2 (Ridge),Convex_Area,-16.87180378999166
+26,L2 (Ridge),Extent,0.23571848320413635
+26,L1 (Lasso),Area,2.0737309575621645
+26,L1 (Lasso),Perimeter,0.0
+26,L1 (Lasso),Major_Axis_Length,0.0
+26,L1 (Lasso),Minor_Axis_Length,0.0
+26,L1 (Lasso),Eccentricity,-2.4510759305781518
+26,L1 (Lasso),Convex_Area,-5.769098134095051
+26,L1 (Lasso),Extent,0.16492189185914738
+27,Unregularized,Area,9.848207840685424
+27,Unregularized,Perimeter,3.2163568790834494
+27,Unregularized,Major_Axis_Length,-3.1330302680301894
+27,Unregularized,Minor_Axis_Length,-0.09689118617341677
+27,Unregularized,Eccentricity,-1.4833989532760163
+27,Unregularized,Convex_Area,-13.962072695266656
+27,Unregularized,Extent,0.15600580222378937
+27,L2 (Ridge),Area,8.30652046411822
+27,L2 (Ridge),Perimeter,2.6224300959752447
+27,L2 (Ridge),Major_Axis_Length,-2.5793450546292584
+27,L2 (Ridge),Minor_Axis_Length,0.08655999665901452
+27,L2 (Ridge),Eccentricity,-1.4729649855802287
+27,L2 (Ridge),Convex_Area,-12.483844618633814
+27,L2 (Ridge),Extent,0.1475654268865192
+27,L1 (Lasso),Area,0.0
+27,L1 (Lasso),Perimeter,0.0
+27,L1 (Lasso),Major_Axis_Length,0.0
+27,L1 (Lasso),Minor_Axis_Length,0.13427805962178754
+27,L1 (Lasso),Eccentricity,-2.014019870846451
+27,L1 (Lasso),Convex_Area,-3.8106624586851905
+27,L1 (Lasso),Extent,0.11460034754819187
+28,Unregularized,Area,12.744122244544876
+28,Unregularized,Perimeter,1.8968157098397986
+28,Unregularized,Major_Axis_Length,-4.774104815584352
+28,Unregularized,Minor_Axis_Length,0.39506024682909285
+28,Unregularized,Eccentricity,-0.21685895385674844
+28,Unregularized,Convex_Area,-14.88341797714649
+28,Unregularized,Extent,-0.14151568771850617
+28,L2 (Ridge),Area,11.089664498270295
+28,L2 (Ridge),Perimeter,1.3418838920388387
+28,L2 (Ridge),Major_Axis_Length,-4.17184702026741
+28,L2 (Ridge),Minor_Axis_Length,0.5451477024292674
+28,L2 (Ridge),Eccentricity,-0.25908583467495216
+28,L2 (Ridge),Convex_Area,-13.322671487038233
+28,L2 (Ridge),Extent,-0.14748389861457661
+28,L1 (Lasso),Area,1.4205731871139462
+28,L1 (Lasso),Perimeter,-1.4392821742895907
+28,L1 (Lasso),Major_Axis_Length,-0.29373780225550006
+28,L1 (Lasso),Minor_Axis_Length,0.9517945685197011
+28,L1 (Lasso),Eccentricity,-1.1335433106590924
+28,L1 (Lasso),Convex_Area,-4.410816893126933
+28,L1 (Lasso),Extent,-0.1637117444659586
+29,Unregularized,Area,12.246068834706653
+29,Unregularized,Perimeter,3.5922715896366553
+29,Unregularized,Major_Axis_Length,-2.21923515835771
+29,Unregularized,Minor_Axis_Length,-0.4083227785042255
+29,Unregularized,Eccentricity,-2.339117104822177
+29,Unregularized,Convex_Area,-17.077211613739816
+29,Unregularized,Extent,0.15135186578076681
+29,L2 (Ridge),Area,10.02473616684001
+29,L2 (Ridge),Perimeter,2.79967231477385
+29,L2 (Ridge),Major_Axis_Length,-1.5521329653745337
+29,L2 (Ridge),Minor_Axis_Length,-0.1392268444857747
+29,L2 (Ridge),Eccentricity,-2.2700186851960877
+29,L2 (Ridge),Convex_Area,-14.906709182773838
+29,L2 (Ridge),Extent,0.13984263733997163
+29,L1 (Lasso),Area,0.12806823165372763
+29,L1 (Lasso),Perimeter,-0.04795047196370291
+29,L1 (Lasso),Major_Axis_Length,0.0
+29,L1 (Lasso),Minor_Axis_Length,0.0
+29,L1 (Lasso),Eccentricity,-2.170757242523217
+29,L1 (Lasso),Convex_Area,-3.7582723585394646
+29,L1 (Lasso),Extent,0.10207940241026571
+30,Unregularized,Area,13.579518902632831
+30,Unregularized,Perimeter,5.494727612909063
+30,Unregularized,Major_Axis_Length,-4.125033193742745
+30,Unregularized,Minor_Axis_Length,0.23930206888723615
+30,Unregularized,Eccentricity,-1.3573443186554506
+30,Unregularized,Convex_Area,-19.456300347495755
+30,Unregularized,Extent,0.1448009300676566
+30,L2 (Ridge),Area,11.048858522132743
+30,L2 (Ridge),Perimeter,4.528788907959834
+30,L2 (Ridge),Major_Axis_Length,-3.2339131879232608
+30,L2 (Ridge),Minor_Axis_Length,0.4517512489230014
+30,L2 (Ridge),Eccentricity,-1.389538790039559
+30,L2 (Ridge),Convex_Area,-16.93313491223636
+30,L2 (Ridge),Extent,0.1270381044671221
+30,L1 (Lasso),Area,0.0
+30,L1 (Lasso),Perimeter,0.0
+30,L1 (Lasso),Major_Axis_Length,0.0
+30,L1 (Lasso),Minor_Axis_Length,0.5105142174883203
+30,L1 (Lasso),Eccentricity,-1.7686497238849452
+30,L1 (Lasso),Convex_Area,-4.329823363249481
+30,L1 (Lasso),Extent,0.03972817349096647
+31,Unregularized,Area,12.559274353804051
+31,Unregularized,Perimeter,5.235920290301943
+31,Unregularized,Major_Axis_Length,-3.388182212831653
+31,Unregularized,Minor_Axis_Length,2.206953532472002
+31,Unregularized,Eccentricity,-0.15930446338760107
+31,Unregularized,Convex_Area,-20.563059783615422
+31,Unregularized,Extent,0.03571185882120947
+31,L2 (Ridge),Area,10.412549600443114
+31,L2 (Ridge),Perimeter,4.392314814244708
+31,L2 (Ridge),Major_Axis_Length,-2.6948878362878794
+31,L2 (Ridge),Minor_Axis_Length,2.259620546044349
+31,L2 (Ridge),Eccentricity,-0.23876747896525258
+31,L2 (Ridge),Convex_Area,-18.216637449657924
+31,L2 (Ridge),Extent,0.022988550335902108
+31,L1 (Lasso),Area,0.0
+31,L1 (Lasso),Perimeter,0.0
+31,L1 (Lasso),Major_Axis_Length,0.0
+31,L1 (Lasso),Minor_Axis_Length,2.4331155166862724
+31,L1 (Lasso),Eccentricity,-0.3091113079998797
+31,L1 (Lasso),Convex_Area,-6.061241344016075
+31,L1 (Lasso),Extent,-0.03566864791034675
+32,Unregularized,Area,18.326495191142683
+32,Unregularized,Perimeter,4.909651173325412
+32,Unregularized,Major_Axis_Length,-7.666515681309171
+32,Unregularized,Minor_Axis_Length,-0.7760133052657923
+32,Unregularized,Eccentricity,-0.3777117687765437
+32,Unregularized,Convex_Area,-19.851520535208447
+32,Unregularized,Extent,0.14430653150702938
+32,L2 (Ridge),Area,15.178561644362924
+32,L2 (Ridge),Perimeter,3.788939048526632
+32,L2 (Ridge),Major_Axis_Length,-6.4718620820679655
+32,L2 (Ridge),Minor_Axis_Length,-0.3879440490291704
+32,L2 (Ridge),Eccentricity,-0.3834301345754742
+32,L2 (Ridge),Convex_Area,-16.962999841260054
+32,L2 (Ridge),Extent,0.1278470598573336
+32,L1 (Lasso),Area,3.1199247658731415
+32,L1 (Lasso),Perimeter,0.0
+32,L1 (Lasso),Major_Axis_Length,-1.8708186941401919
+32,L1 (Lasso),Minor_Axis_Length,0.5212643024684341
+32,L1 (Lasso),Eccentricity,-0.9831956696391377
+32,L1 (Lasso),Convex_Area,-5.811636228562566
+32,L1 (Lasso),Extent,0.0725818221073613
+33,Unregularized,Area,10.040607984187568
+33,Unregularized,Perimeter,3.5110291927392074
+33,Unregularized,Major_Axis_Length,-0.6998624799172215
+33,Unregularized,Minor_Axis_Length,4.243103789881117
+33,Unregularized,Eccentricity,0.17380340515365683
+33,Unregularized,Convex_Area,-20.82038109910375
+33,Unregularized,Extent,0.027821862849783902
+33,L2 (Ridge),Area,8.033439064309764
+33,L2 (Ridge),Perimeter,2.747714959545685
+33,L2 (Ridge),Major_Axis_Length,-0.2589097835343124
+33,L2 (Ridge),Minor_Axis_Length,4.158351746961691
+33,L2 (Ridge),Eccentricity,0.10363186243097826
+33,L2 (Ridge),Convex_Area,-18.35599116038946
+33,L2 (Ridge),Extent,0.017924862395060092
+33,L1 (Lasso),Area,0.0
+33,L1 (Lasso),Perimeter,0.0
+33,L1 (Lasso),Major_Axis_Length,0.0
+33,L1 (Lasso),Minor_Axis_Length,3.1378691281535733
+33,L1 (Lasso),Eccentricity,0.0
+33,L1 (Lasso),Convex_Area,-6.997549821190263
+33,L1 (Lasso),Extent,-0.00039292172706921583
+34,Unregularized,Area,14.323224531266423
+34,Unregularized,Perimeter,4.11652444337271
+34,Unregularized,Major_Axis_Length,-4.096238343542559
+34,Unregularized,Minor_Axis_Length,2.4304257899073853
+34,Unregularized,Eccentricity,0.3426948983234652
+34,Unregularized,Convex_Area,-21.26411212339742
+34,Unregularized,Extent,0.0329521783594975
+34,L2 (Ridge),Area,11.789090834974722
+34,L2 (Ridge),Perimeter,3.1896481338253606
+34,L2 (Ridge),Major_Axis_Length,-3.3298949818037817
+34,L2 (Ridge),Minor_Axis_Length,2.5651341299854304
+34,L2 (Ridge),Eccentricity,0.3115237385791724
+34,L2 (Ridge),Convex_Area,-18.58892848258057
+34,L2 (Ridge),Extent,0.021561692443273463
+34,L1 (Lasso),Area,0.8651331827505568
+34,L1 (Lasso),Perimeter,0.0
+34,L1 (Lasso),Major_Axis_Length,0.0
+34,L1 (Lasso),Minor_Axis_Length,3.2225112223722645
+34,L1 (Lasso),Eccentricity,0.0
+34,L1 (Lasso),Convex_Area,-7.924429844941338
+34,L1 (Lasso),Extent,0.0
+35,Unregularized,Area,11.42058022406949
+35,Unregularized,Perimeter,3.5724352485194104
+35,Unregularized,Major_Axis_Length,-3.2303092433426794
+35,Unregularized,Minor_Axis_Length,2.076892811918557
+35,Unregularized,Eccentricity,-0.21971959415828135
+35,Unregularized,Convex_Area,-17.775834355081425
+35,Unregularized,Extent,0.057578102883639175
+35,L2 (Ridge),Area,9.443942979547039
+35,L2 (Ridge),Perimeter,2.8795439990403575
+35,L2 (Ridge),Major_Axis_Length,-2.643436719440675
+35,L2 (Ridge),Minor_Axis_Length,2.228504671979411
+35,L2 (Ridge),Eccentricity,-0.214549454723864
+35,L2 (Ridge),Convex_Area,-15.763014353899067
+35,L2 (Ridge),Extent,0.04807966087391879
+35,L1 (Lasso),Area,0.0
+35,L1 (Lasso),Perimeter,0.0
+35,L1 (Lasso),Major_Axis_Length,0.0
+35,L1 (Lasso),Minor_Axis_Length,2.6081483086141892
+35,L1 (Lasso),Eccentricity,-0.47853124438543926
+35,L1 (Lasso),Convex_Area,-6.089051486027555
+35,L1 (Lasso),Extent,0.007648972578912681
+36,Unregularized,Area,12.780038113706185
+36,Unregularized,Perimeter,4.733270577619523
+36,Unregularized,Major_Axis_Length,-3.5625074774240493
+36,Unregularized,Minor_Axis_Length,2.8250954427279273
+36,Unregularized,Eccentricity,0.2549744250622221
+36,Unregularized,Convex_Area,-20.75691864917647
+36,Unregularized,Extent,0.10336367950857278
+36,L2 (Ridge),Area,10.613307662033815
+36,L2 (Ridge),Perimeter,3.8724865818191434
+36,L2 (Ridge),Major_Axis_Length,-2.884791753264679
+36,L2 (Ridge),Minor_Axis_Length,2.8762688062791217
+36,L2 (Ridge),Eccentricity,0.18926445607098524
+36,L2 (Ridge),Convex_Area,-18.362549638099047
+36,L2 (Ridge),Extent,0.09031604025801683
+36,L1 (Lasso),Area,0.13283560909741046
+36,L1 (Lasso),Perimeter,0.0
+36,L1 (Lasso),Major_Axis_Length,0.0
+36,L1 (Lasso),Minor_Axis_Length,3.187154539351666
+36,L1 (Lasso),Eccentricity,0.0
+36,L1 (Lasso),Convex_Area,-6.879132925056169
+36,L1 (Lasso),Extent,0.028939320973382785
+37,Unregularized,Area,10.4500701370603
+37,Unregularized,Perimeter,2.4824618155848794
+37,Unregularized,Major_Axis_Length,-3.571804900802193
+37,Unregularized,Minor_Axis_Length,1.0860383480781446
+37,Unregularized,Eccentricity,-0.22548248849396454
+37,Unregularized,Convex_Area,-14.663113691010503
+37,Unregularized,Extent,0.0021653401165520466
+37,L2 (Ridge),Area,8.972143711751068
+37,L2 (Ridge),Perimeter,1.936282877799217
+37,L2 (Ridge),Major_Axis_Length,-3.0124806311263983
+37,L2 (Ridge),Minor_Axis_Length,1.2338301071355648
+37,L2 (Ridge),Eccentricity,-0.24903360472191707
+37,L2 (Ridge),Convex_Area,-13.252522327399207
+37,L2 (Ridge),Extent,-0.00577691692976964
+37,L1 (Lasso),Area,0.03840462418410046
+37,L1 (Lasso),Perimeter,-0.7230690082306529
+37,L1 (Lasso),Major_Axis_Length,0.0
+37,L1 (Lasso),Minor_Axis_Length,1.9967799408954117
+37,L1 (Lasso),Eccentricity,-0.4737624032258925
+37,L1 (Lasso),Convex_Area,-4.921436091295849
+37,L1 (Lasso),Extent,-0.0318520256191407
+38,Unregularized,Area,5.258117037174183
+38,Unregularized,Perimeter,2.3798636345459223
+38,Unregularized,Major_Axis_Length,-2.5155007741102713
+38,Unregularized,Minor_Axis_Length,2.6063008956215072
+38,Unregularized,Eccentricity,0.15821553211976727
+38,Unregularized,Convex_Area,-11.750328127031251
+38,Unregularized,Extent,0.006120406984022057
+38,L2 (Ridge),Area,4.211540403773995
+38,L2 (Ridge),Perimeter,1.9713878141352765
+38,L2 (Ridge),Major_Axis_Length,-2.144448640435072
+38,L2 (Ridge),Minor_Axis_Length,2.605146549765134
+38,L2 (Ridge),Eccentricity,0.0844958620415868
+38,L2 (Ridge),Convex_Area,-10.611268347177296
+38,L2 (Ridge),Extent,-0.00012866718886220946
+38,L1 (Lasso),Area,0.0
+38,L1 (Lasso),Perimeter,0.0
+38,L1 (Lasso),Major_Axis_Length,-0.37525939312440215
+38,L1 (Lasso),Minor_Axis_Length,1.2930812851616378
+38,L1 (Lasso),Eccentricity,-1.1692895794716656
+38,L1 (Lasso),Convex_Area,-4.592880086226003
+38,L1 (Lasso),Extent,-0.02211592756151898
+39,Unregularized,Area,7.6580640433741705
+39,Unregularized,Perimeter,1.8816597098183063
+39,Unregularized,Major_Axis_Length,0.33366353447202035
+39,Unregularized,Minor_Axis_Length,3.3383793688197367
+39,Unregularized,Eccentricity,-0.4922385171620127
+39,Unregularized,Convex_Area,-16.831156158740775
+39,Unregularized,Extent,0.2429107583096328
+39,L2 (Ridge),Area,6.402855402796018
+39,L2 (Ridge),Perimeter,1.4154558095454273
+39,L2 (Ridge),Major_Axis_Length,0.5597974660578008
+39,L2 (Ridge),Minor_Axis_Length,3.1948139253279244
+39,L2 (Ridge),Eccentricity,-0.574954264505136
+39,L2 (Ridge),Convex_Area,-15.170082603950563
+39,L2 (Ridge),Extent,0.23531320963311042
+39,L1 (Lasso),Area,0.0
+39,L1 (Lasso),Perimeter,-0.24357009921663803
+39,L1 (Lasso),Major_Axis_Length,0.0
+39,L1 (Lasso),Minor_Axis_Length,2.116520467870749
+39,L1 (Lasso),Eccentricity,-0.5935436483234787
+39,L1 (Lasso),Convex_Area,-5.733333066786588
+39,L1 (Lasso),Extent,0.21065314446252123
+40,Unregularized,Area,11.478582698752076
+40,Unregularized,Perimeter,3.7524843759311888
+40,Unregularized,Major_Axis_Length,-3.81913887448878
+40,Unregularized,Minor_Axis_Length,0.9851385137815394
+40,Unregularized,Eccentricity,-0.6339315859909568
+40,Unregularized,Convex_Area,-16.619898318488328
+40,Unregularized,Extent,-0.10536263892945485
+40,L2 (Ridge),Area,9.654871625489694
+40,L2 (Ridge),Perimeter,3.030294621746423
+40,L2 (Ridge),Major_Axis_Length,-3.139778421448455
+40,L2 (Ridge),Minor_Axis_Length,1.1208235730445408
+40,L2 (Ridge),Eccentricity,-0.6793505794888762
+40,L2 (Ridge),Convex_Area,-14.785825221051407
+40,L2 (Ridge),Extent,-0.1152214507780536
+40,L1 (Lasso),Area,0.16903873304616082
+40,L1 (Lasso),Perimeter,0.0
+40,L1 (Lasso),Major_Axis_Length,0.0
+40,L1 (Lasso),Minor_Axis_Length,1.425103638598996
+40,L1 (Lasso),Eccentricity,-1.2054968764063176
+40,L1 (Lasso),Convex_Area,-5.225398620434381
+40,L1 (Lasso),Extent,-0.1474752237764614
+41,Unregularized,Area,16.79390027842378
+41,Unregularized,Perimeter,3.749959121292125
+41,Unregularized,Major_Axis_Length,-3.9573593198851746
+41,Unregularized,Minor_Axis_Length,-0.6991322470264354
+41,Unregularized,Eccentricity,-1.7078548479133981
+41,Unregularized,Convex_Area,-20.4029155159489
+41,Unregularized,Extent,0.1641866407963464
+41,L2 (Ridge),Area,14.042227388973869
+41,L2 (Ridge),Perimeter,2.7773078014900165
+41,L2 (Ridge),Major_Axis_Length,-2.9820777191993906
+41,L2 (Ridge),Minor_Axis_Length,-0.3322827795295569
+41,L2 (Ridge),Eccentricity,-1.6723316399895622
+41,L2 (Ridge),Convex_Area,-17.848799992039865
+41,L2 (Ridge),Extent,0.14691671612586427
+41,L1 (Lasso),Area,4.215781999180213
+41,L1 (Lasso),Perimeter,-0.11898629875442662
+41,L1 (Lasso),Major_Axis_Length,0.0
+41,L1 (Lasso),Minor_Axis_Length,0.010302074987287455
+41,L1 (Lasso),Eccentricity,-2.1188403579298116
+41,L1 (Lasso),Convex_Area,-7.924652534925601
+41,L1 (Lasso),Extent,0.09576271218408323
+42,Unregularized,Area,7.097537019737262
+42,Unregularized,Perimeter,2.2515546740159316
+42,Unregularized,Major_Axis_Length,-0.5756195796493241
+42,Unregularized,Minor_Axis_Length,1.493249262271728
+42,Unregularized,Eccentricity,-1.420119893318647
+42,Unregularized,Convex_Area,-13.866940987464675
+42,Unregularized,Extent,0.07051013968604589
+42,L2 (Ridge),Area,5.864901163208947
+42,L2 (Ridge),Perimeter,1.7768546868192967
+42,L2 (Ridge),Major_Axis_Length,-0.24826450581431114
+42,L2 (Ridge),Minor_Axis_Length,1.5381799716075584
+42,L2 (Ridge),Eccentricity,-1.4257700477653485
+42,L2 (Ridge),Convex_Area,-12.493780128840964
+42,L2 (Ridge),Extent,0.06098357981519977
+42,L1 (Lasso),Area,0.0
+42,L1 (Lasso),Perimeter,0.0
+42,L1 (Lasso),Major_Axis_Length,0.0
+42,L1 (Lasso),Minor_Axis_Length,0.7987756075562652
+42,L1 (Lasso),Eccentricity,-1.597729307204672
+42,L1 (Lasso),Convex_Area,-4.4577506158625555
+42,L1 (Lasso),Extent,0.019460601099141644
+43,Unregularized,Area,7.26928629936846
+43,Unregularized,Perimeter,2.359924489938102
+43,Unregularized,Major_Axis_Length,-2.0245490291871304
+43,Unregularized,Minor_Axis_Length,3.3480026431652874
+43,Unregularized,Eccentricity,0.2562238441125121
+43,Unregularized,Convex_Area,-15.105738042573467
+43,Unregularized,Extent,-0.07320028914460992
+43,L2 (Ridge),Area,5.681758475265737
+43,L2 (Ridge),Perimeter,1.6958695134827861
+43,L2 (Ridge),Major_Axis_Length,-1.5468545887907383
+43,L2 (Ridge),Minor_Axis_Length,3.318260667630099
+43,L2 (Ridge),Eccentricity,0.17770576901741666
+43,L2 (Ridge),Convex_Area,-13.24289230443185
+43,L2 (Ridge),Extent,-0.08215746879666375
+43,L1 (Lasso),Area,0.0
+43,L1 (Lasso),Perimeter,-0.3897682368350347
+43,L1 (Lasso),Major_Axis_Length,0.0
+43,L1 (Lasso),Minor_Axis_Length,2.1609901684954345
+43,L1 (Lasso),Eccentricity,-0.8012130857262892
+43,L1 (Lasso),Convex_Area,-5.631360345025155
+43,L1 (Lasso),Extent,-0.09813177304480172
+44,Unregularized,Area,12.573126413843958
+44,Unregularized,Perimeter,4.475317719189568
+44,Unregularized,Major_Axis_Length,-2.2966226658354314
+44,Unregularized,Minor_Axis_Length,3.2069476815455666
+44,Unregularized,Eccentricity,-0.05253181694536246
+44,Unregularized,Convex_Area,-21.666768179727054
+44,Unregularized,Extent,0.10052052074638207
+44,L2 (Ridge),Area,10.220433214058977
+44,L2 (Ridge),Perimeter,3.5866549615287164
+44,L2 (Ridge),Major_Axis_Length,-1.5957322666316134
+44,L2 (Ridge),Minor_Axis_Length,3.2713614704992895
+44,L2 (Ridge),Eccentricity,-0.10858124200907647
+44,L2 (Ridge),Convex_Area,-19.089702449141235
+44,L2 (Ridge),Extent,0.08754598507301595
+44,L1 (Lasso),Area,0.17486206680677926
+44,L1 (Lasso),Perimeter,0.0
+44,L1 (Lasso),Major_Axis_Length,0.0
+44,L1 (Lasso),Minor_Axis_Length,3.1731560158772876
+44,L1 (Lasso),Eccentricity,0.0
+44,L1 (Lasso),Convex_Area,-6.9166649331101855
+44,L1 (Lasso),Extent,0.03371862163259948
+45,Unregularized,Area,10.839125066194022
+45,Unregularized,Perimeter,3.520118789807711
+45,Unregularized,Major_Axis_Length,-0.44635029552689
+45,Unregularized,Minor_Axis_Length,0.5276328440367191
+45,Unregularized,Eccentricity,-2.606008422334692
+45,Unregularized,Convex_Area,-17.74191609956394
+45,Unregularized,Extent,0.3474105515857266
+45,L2 (Ridge),Area,8.815001054359664
+45,L2 (Ridge),Perimeter,2.7326668652972312
+45,L2 (Ridge),Major_Axis_Length,0.11329701831074616
+45,L2 (Ridge),Minor_Axis_Length,0.6867404372974848
+45,L2 (Ridge),Eccentricity,-2.5563342427803506
+45,L2 (Ridge),Convex_Area,-15.58885979259772
+45,L2 (Ridge),Extent,0.3325182333660542
+45,L1 (Lasso),Area,0.5280463341153493
+45,L1 (Lasso),Perimeter,0.0
+45,L1 (Lasso),Major_Axis_Length,0.0
+45,L1 (Lasso),Minor_Axis_Length,0.33786713975173704
+45,L1 (Lasso),Eccentricity,-2.004982019192668
+45,L1 (Lasso),Convex_Area,-4.425743271617216
+45,L1 (Lasso),Extent,0.2801245928890123
+46,Unregularized,Area,16.557677556280925
+46,Unregularized,Perimeter,6.31741495115223
+46,Unregularized,Major_Axis_Length,-5.763660055757473
+46,Unregularized,Minor_Axis_Length,0.2996807022094685
+46,Unregularized,Eccentricity,-0.6649189937685862
+46,Unregularized,Convex_Area,-21.78931524258944
+46,Unregularized,Extent,0.16253989574591682
+46,L2 (Ridge),Area,13.533954379338876
+46,L2 (Ridge),Perimeter,5.175223515379014
+46,L2 (Ridge),Major_Axis_Length,-4.667568708060568
+46,L2 (Ridge),Minor_Axis_Length,0.6284232808471599
+46,L2 (Ridge),Eccentricity,-0.6716819123176754
+46,L2 (Ridge),Convex_Area,-18.869408923354534
+46,L2 (Ridge),Extent,0.14416579898353224
+46,L1 (Lasso),Area,0.037697718258518476
+46,L1 (Lasso),Perimeter,0.0
+46,L1 (Lasso),Major_Axis_Length,0.0
+46,L1 (Lasso),Minor_Axis_Length,1.8251368582019312
+46,L1 (Lasso),Eccentricity,-0.8082191726632785
+46,L1 (Lasso),Convex_Area,-5.420336844564236
+46,L1 (Lasso),Extent,0.05669929526930059
+47,Unregularized,Area,14.406157524208925
+47,Unregularized,Perimeter,4.8660132676123276
+47,Unregularized,Major_Axis_Length,-6.000967583394932
+47,Unregularized,Minor_Axis_Length,-0.45003957757848156
+47,Unregularized,Eccentricity,-0.63296258383233
+47,Unregularized,Convex_Area,-17.273422375734864
+47,Unregularized,Extent,-0.01617205693076326
+47,L2 (Ridge),Area,12.229506158529608
+47,L2 (Ridge),Perimeter,4.067824538400472
+47,L2 (Ridge),Major_Axis_Length,-5.1611389841751825
+47,L2 (Ridge),Minor_Axis_Length,-0.1335411398040647
+47,L2 (Ridge),Eccentricity,-0.6253613112158637
+47,L2 (Ridge),Convex_Area,-15.31575914279434
+47,L2 (Ridge),Extent,-0.02641661664679584
+47,L1 (Lasso),Area,0.6461878076310827
+47,L1 (Lasso),Perimeter,0.0
+47,L1 (Lasso),Major_Axis_Length,-0.3920475547745846
+47,L1 (Lasso),Minor_Axis_Length,1.1615444755869937
+47,L1 (Lasso),Eccentricity,-1.0661597519795867
+47,L1 (Lasso),Convex_Area,-4.949572135228084
+47,L1 (Lasso),Extent,-0.07009604196792452
+48,Unregularized,Area,13.790853081925194
+48,Unregularized,Perimeter,4.555994626773579
+48,Unregularized,Major_Axis_Length,-5.569686776111734
+48,Unregularized,Minor_Axis_Length,-0.5062575724625689
+48,Unregularized,Eccentricity,-1.0910400661099713
+48,Unregularized,Convex_Area,-16.96911986334919
+48,Unregularized,Extent,0.11592410133842859
+48,L2 (Ridge),Area,11.54591672573804
+48,L2 (Ridge),Perimeter,3.7360322789261042
+48,L2 (Ridge),Major_Axis_Length,-4.724752364554298
+48,L2 (Ridge),Minor_Axis_Length,-0.21335855723223401
+48,L2 (Ridge),Eccentricity,-1.0828327020914557
+48,L2 (Ridge),Convex_Area,-14.906085772157748
+48,L2 (Ridge),Extent,0.10305186399050095
+48,L1 (Lasso),Area,0.04941269978260368
+48,L1 (Lasso),Perimeter,0.0
+48,L1 (Lasso),Major_Axis_Length,0.0
+48,L1 (Lasso),Minor_Axis_Length,0.7001999522812082
+48,L1 (Lasso),Eccentricity,-1.7853206814524403
+48,L1 (Lasso),Convex_Area,-4.496833081904508
+48,L1 (Lasso),Extent,0.04204276486441755
+49,Unregularized,Area,12.047241269046276
+49,Unregularized,Perimeter,4.053766056132658
+49,Unregularized,Major_Axis_Length,-2.2497299626772786
+49,Unregularized,Minor_Axis_Length,2.6735704300911682
+49,Unregularized,Eccentricity,-0.31494407902243354
+49,Unregularized,Convex_Area,-20.408747055812583
+49,Unregularized,Extent,-0.0054570924898991536
+49,L2 (Ridge),Area,9.862521805670154
+49,L2 (Ridge),Perimeter,3.2226353752160652
+49,L2 (Ridge),Major_Axis_Length,-1.6185648964168071
+49,L2 (Ridge),Minor_Axis_Length,2.7155786295649396
+49,L2 (Ridge),Eccentricity,-0.3729831615274783
+49,L2 (Ridge),Convex_Area,-17.978520250443058
+49,L2 (Ridge),Extent,-0.017315831088007834
+49,L1 (Lasso),Area,0.052778284396854454
+49,L1 (Lasso),Perimeter,0.0
+49,L1 (Lasso),Major_Axis_Length,0.0
+49,L1 (Lasso),Minor_Axis_Length,2.8583178723989087
+49,L1 (Lasso),Eccentricity,-0.22582753999728594
+49,L1 (Lasso),Convex_Area,-6.629106392215954
+49,L1 (Lasso),Extent,-0.05388657977848319
+50,Unregularized,Area,7.071376538907159
+50,Unregularized,Perimeter,1.1737625035690664
+50,Unregularized,Major_Axis_Length,-1.260324827305931
+50,Unregularized,Minor_Axis_Length,2.3192182436634354
+50,Unregularized,Eccentricity,-0.2849996948515076
+50,Unregularized,Convex_Area,-13.386299772356454
+50,Unregularized,Extent,0.006720587530133639
+50,L2 (Ridge),Area,5.747100955666048
+50,L2 (Ridge),Perimeter,0.6681913624177539
+50,L2 (Ridge),Major_Axis_Length,-0.8683893860302955
+50,L2 (Ridge),Minor_Axis_Length,2.3346614158479326
+50,L2 (Ridge),Eccentricity,-0.3341490374529652
+50,L2 (Ridge),Convex_Area,-11.915308367281078
+50,L2 (Ridge),Extent,-0.00019013715615460633
+50,L1 (Lasso),Area,0.0
+50,L1 (Lasso),Perimeter,-1.1342646752074952
+50,L1 (Lasso),Major_Axis_Length,0.0
+50,L1 (Lasso),Minor_Axis_Length,1.419612715780058
+50,L1 (Lasso),Eccentricity,-0.9223060206779502
+50,L1 (Lasso),Convex_Area,-4.257530938481315
+50,L1 (Lasso),Extent,-0.008383027498302699
+51,Unregularized,Area,9.16920980634693
+51,Unregularized,Perimeter,2.6048146660228717
+51,Unregularized,Major_Axis_Length,-1.844416556237331
+51,Unregularized,Minor_Axis_Length,1.7691142855101598
+51,Unregularized,Eccentricity,-0.9320626987468962
+51,Unregularized,Convex_Area,-15.437049615978108
+51,Unregularized,Extent,0.02757005570029747
+51,L2 (Ridge),Area,7.6732854908621215
+51,L2 (Ridge),Perimeter,2.0580573908072433
+51,L2 (Ridge),Major_Axis_Length,-1.3994306409335109
+51,L2 (Ridge),Minor_Axis_Length,1.8215719462793813
+51,L2 (Ridge),Eccentricity,-0.9666900846504938
+51,L2 (Ridge),Convex_Area,-13.831500415401237
+51,L2 (Ridge),Extent,0.01987628690702643
+51,L1 (Lasso),Area,0.0
+51,L1 (Lasso),Perimeter,-0.17335778914167244
+51,L1 (Lasso),Major_Axis_Length,0.0
+51,L1 (Lasso),Minor_Axis_Length,1.6455484364054513
+51,L1 (Lasso),Eccentricity,-1.173458232534847
+51,L1 (Lasso),Convex_Area,-5.028445550943744
+51,L1 (Lasso),Extent,-0.0021896306026278904
+52,Unregularized,Area,10.513062226237516
+52,Unregularized,Perimeter,2.146146760514935
+52,Unregularized,Major_Axis_Length,0.4458166883500988
+52,Unregularized,Minor_Axis_Length,3.0838409090749206
+52,Unregularized,Eccentricity,-1.012539018233747
+52,Unregularized,Convex_Area,-19.63909912140698
+52,Unregularized,Extent,-0.10939332523299987
+52,L2 (Ridge),Area,8.621014517731298
+52,L2 (Ridge),Perimeter,1.460976526638384
+52,L2 (Ridge),Major_Axis_Length,0.8923513061916665
+52,L2 (Ridge),Minor_Axis_Length,3.065542777156663
+52,L2 (Ridge),Eccentricity,-1.0581407400298724
+52,L2 (Ridge),Convex_Area,-17.437039532259252
+52,L2 (Ridge),Extent,-0.11622596770752643
+52,L1 (Lasso),Area,1.5786253766863978
+52,L1 (Lasso),Perimeter,-0.3097598076058066
+52,L1 (Lasso),Major_Axis_Length,0.0
+52,L1 (Lasso),Minor_Axis_Length,2.4978963441402358
+52,L1 (Lasso),Eccentricity,-0.5220988687482486
+52,L1 (Lasso),Convex_Area,-7.5537631311078615
+52,L1 (Lasso),Extent,-0.11453664140673404
+53,Unregularized,Area,13.194449133588284
+53,Unregularized,Perimeter,4.744788252467927
+53,Unregularized,Major_Axis_Length,-3.1118356209519002
+53,Unregularized,Minor_Axis_Length,1.5204009907060336
+53,Unregularized,Eccentricity,-0.6748534978119245
+53,Unregularized,Convex_Area,-20.06536224234374
+53,Unregularized,Extent,0.07334988738026292
+53,L2 (Ridge),Area,10.996493172645769
+53,L2 (Ridge),Perimeter,3.9117275524843604
+53,L2 (Ridge),Major_Axis_Length,-2.3832736744234997
+53,L2 (Ridge),Minor_Axis_Length,1.672068678250627
+53,L2 (Ridge),Eccentricity,-0.698162335255387
+53,L2 (Ridge),Convex_Area,-17.808597948789497
+53,L2 (Ridge),Extent,0.06192838794058721
+53,L1 (Lasso),Area,0.565215200990248
+53,L1 (Lasso),Perimeter,0.0
+53,L1 (Lasso),Major_Axis_Length,0.0
+53,L1 (Lasso),Minor_Axis_Length,2.060161501948123
+53,L1 (Lasso),Eccentricity,-0.550505232825248
+53,L1 (Lasso),Convex_Area,-6.059956264489004
+53,L1 (Lasso),Extent,0.0029776533405233754
+54,Unregularized,Area,10.512827140452744
+54,Unregularized,Perimeter,4.176875681956658
+54,Unregularized,Major_Axis_Length,-1.4080341053308552
+54,Unregularized,Minor_Axis_Length,1.9985975003763718
+54,Unregularized,Eccentricity,-1.3389530930248614
+54,Unregularized,Convex_Area,-18.865464889766116
+54,Unregularized,Extent,0.0018131497812649497
+54,L2 (Ridge),Area,8.553403457953651
+54,L2 (Ridge),Perimeter,3.422473941588023
+54,L2 (Ridge),Major_Axis_Length,-0.7921610955242995
+54,L2 (Ridge),Minor_Axis_Length,2.0688321848509568
+54,L2 (Ridge),Eccentricity,-1.3896743365844464
+54,L2 (Ridge),Convex_Area,-16.75213274433261
+54,L2 (Ridge),Extent,-0.007814786426490626
+54,L1 (Lasso),Area,0.0
+54,L1 (Lasso),Perimeter,0.0
+54,L1 (Lasso),Major_Axis_Length,0.0
+54,L1 (Lasso),Minor_Axis_Length,1.693054717134417
+54,L1 (Lasso),Eccentricity,-1.1370191842830126
+54,L1 (Lasso),Convex_Area,-5.3338352649222145
+54,L1 (Lasso),Extent,-0.042363390859538316
+55,Unregularized,Area,15.335823006090235
+55,Unregularized,Perimeter,6.103480097692754
+55,Unregularized,Major_Axis_Length,-8.573514640918253
+55,Unregularized,Minor_Axis_Length,-0.8434570006901769
+55,Unregularized,Eccentricity,-0.16187664901698665
+55,Unregularized,Convex_Area,-17.23838563188798
+55,Unregularized,Extent,0.22343388888009616
+55,L2 (Ridge),Area,12.61062118017625
+55,L2 (Ridge),Perimeter,5.09991330858676
+55,L2 (Ridge),Major_Axis_Length,-7.364080669107532
+55,L2 (Ridge),Minor_Axis_Length,-0.4460982055367975
+55,L2 (Ridge),Eccentricity,-0.21881594229516094
+55,L2 (Ridge),Convex_Area,-14.901148863736426
+55,L2 (Ridge),Extent,0.20706344054515088
+55,L1 (Lasso),Area,0.0
+55,L1 (Lasso),Perimeter,0.0
+55,L1 (Lasso),Major_Axis_Length,-1.5845429227888592
+55,L1 (Lasso),Minor_Axis_Length,0.5393667382088585
+55,L1 (Lasso),Eccentricity,-1.0667053778602404
+55,L1 (Lasso),Convex_Area,-3.016959112892784
+55,L1 (Lasso),Extent,0.11952698167790145
+56,Unregularized,Area,13.14883322342564
+56,Unregularized,Perimeter,3.825562473960933
+56,Unregularized,Major_Axis_Length,-2.253620576283983
+56,Unregularized,Minor_Axis_Length,0.8895509031812472
+56,Unregularized,Eccentricity,-1.3979895138607392
+56,Unregularized,Convex_Area,-19.13620611972917
+56,Unregularized,Extent,0.10981998060097337
+56,L2 (Ridge),Area,11.09229326555509
+56,L2 (Ridge),Perimeter,3.106086278279297
+56,L2 (Ridge),Major_Axis_Length,-1.6816082391755889
+56,L2 (Ridge),Minor_Axis_Length,1.0369553240855107
+56,L2 (Ridge),Eccentricity,-1.381417032552794
+56,L2 (Ridge),Convex_Area,-16.998196098894844
+56,L2 (Ridge),Extent,0.10106363445353955
+56,L1 (Lasso),Area,1.619184462821849
+56,L1 (Lasso),Perimeter,0.0
+56,L1 (Lasso),Major_Axis_Length,0.0
+56,L1 (Lasso),Minor_Axis_Length,1.1464823984196169
+56,L1 (Lasso),Eccentricity,-1.3001847522956085
+56,L1 (Lasso),Convex_Area,-6.08686637338055
+56,L1 (Lasso),Extent,0.061638098313069496
+57,Unregularized,Area,7.684937484281953
+57,Unregularized,Perimeter,1.6383883083320285
+57,Unregularized,Major_Axis_Length,-2.3412195762082733
+57,Unregularized,Minor_Axis_Length,4.304961783021207
+57,Unregularized,Eccentricity,1.5228452958999703
+57,Unregularized,Convex_Area,-15.126893619782496
+57,Unregularized,Extent,0.0162168585553006
+57,L2 (Ridge),Area,6.588732154655263
+57,L2 (Ridge),Perimeter,1.232713549476394
+57,L2 (Ridge),Major_Axis_Length,-2.05327481959082
+57,L2 (Ridge),Minor_Axis_Length,4.22973625639819
+57,L2 (Ridge),Eccentricity,1.4407422009413222
+57,L2 (Ridge),Convex_Area,-13.800607352959213
+57,L2 (Ridge),Extent,0.012520309176640008
+57,L1 (Lasso),Area,0.0
+57,L1 (Lasso),Perimeter,-0.6192810669513509
+57,L1 (Lasso),Major_Axis_Length,0.0
+57,L1 (Lasso),Minor_Axis_Length,2.8509023266360396
+57,L1 (Lasso),Eccentricity,0.0
+57,L1 (Lasso),Convex_Area,-5.6585863173075985
+57,L1 (Lasso),Extent,0.0
+58,Unregularized,Area,13.419764918923345
+58,Unregularized,Perimeter,5.107956641206623
+58,Unregularized,Major_Axis_Length,-1.7911220421512226
+58,Unregularized,Minor_Axis_Length,1.1149350617304543
+58,Unregularized,Eccentricity,-1.9428748999335497
+58,Unregularized,Convex_Area,-21.67011365038882
+58,Unregularized,Extent,0.05990498028480146
+58,L2 (Ridge),Area,10.958499640535408
+58,L2 (Ridge),Perimeter,4.239259481435924
+58,L2 (Ridge),Major_Axis_Length,-1.095773688026364
+58,L2 (Ridge),Minor_Axis_Length,1.3278729478026414
+58,L2 (Ridge),Eccentricity,-1.9026658414414896
+58,L2 (Ridge),Convex_Area,-19.152323244618668
+58,L2 (Ridge),Extent,0.050955778015196934
+58,L1 (Lasso),Area,0.42281732374745096
+58,L1 (Lasso),Perimeter,0.3811990155992905
+58,L1 (Lasso),Major_Axis_Length,0.0
+58,L1 (Lasso),Minor_Axis_Length,1.7566395609922596
+58,L1 (Lasso),Eccentricity,-1.1358408168120453
+58,L1 (Lasso),Convex_Area,-6.44831230669027
+58,L1 (Lasso),Extent,0.0034893508445817518
+59,Unregularized,Area,11.628326508033785
+59,Unregularized,Perimeter,4.222272027759706
+59,Unregularized,Major_Axis_Length,-2.0753126435760243
+59,Unregularized,Minor_Axis_Length,3.307881557156336
+59,Unregularized,Eccentricity,-0.03527092816195743
+59,Unregularized,Convex_Area,-21.11354521677607
+59,Unregularized,Extent,0.2671226883416635
+59,L2 (Ridge),Area,9.294559720914345
+59,L2 (Ridge),Perimeter,3.2667302240485725
+59,L2 (Ridge),Major_Axis_Length,-1.4711571943907122
+59,L2 (Ridge),Minor_Axis_Length,3.3237023699276174
+59,L2 (Ridge),Eccentricity,-0.05940955540236287
+59,L2 (Ridge),Convex_Area,-18.375893217111493
+59,L2 (Ridge),Extent,0.25197725708674
+59,L1 (Lasso),Area,0.0
+59,L1 (Lasso),Perimeter,0.0
+59,L1 (Lasso),Major_Axis_Length,0.0
+59,L1 (Lasso),Minor_Axis_Length,3.193769984012023
+59,L1 (Lasso),Eccentricity,0.0
+59,L1 (Lasso),Convex_Area,-7.107935601073615
+59,L1 (Lasso),Extent,0.19801209182032936
+60,Unregularized,Area,11.474019501737803
+60,Unregularized,Perimeter,5.286136916187403
+60,Unregularized,Major_Axis_Length,-5.432199559196475
+60,Unregularized,Minor_Axis_Length,0.5663966563883149
+60,Unregularized,Eccentricity,-0.5036702346189029
+60,Unregularized,Convex_Area,-16.167822748140328
+60,Unregularized,Extent,0.1331932846500572
+60,L2 (Ridge),Area,9.597599193428843
+60,L2 (Ridge),Perimeter,4.579622825138397
+60,L2 (Ridge),Major_Axis_Length,-4.68975535304667
+60,L2 (Ridge),Minor_Axis_Length,0.7551459971901382
+60,L2 (Ridge),Eccentricity,-0.5489650385046121
+60,L2 (Ridge),Convex_Area,-14.393003689508918
+60,L2 (Ridge),Extent,0.12228280811330947
+60,L1 (Lasso),Area,0.0
+60,L1 (Lasso),Perimeter,0.4784269075478976
+60,L1 (Lasso),Major_Axis_Length,-0.17859014271584728
+60,L1 (Lasso),Minor_Axis_Length,1.0097850097173682
+60,L1 (Lasso),Eccentricity,-1.5321617986475284
+60,L1 (Lasso),Convex_Area,-4.714365459486032
+60,L1 (Lasso),Extent,0.0448362721918251
+61,Unregularized,Area,13.471556617815642
+61,Unregularized,Perimeter,4.358408933161605
+61,Unregularized,Major_Axis_Length,-9.309501939626283
+61,Unregularized,Minor_Axis_Length,-1.4818497137461657
+61,Unregularized,Eccentricity,0.203414343339527
+61,Unregularized,Convex_Area,-12.49076528949533
+61,Unregularized,Extent,0.05445232361967645
+61,L2 (Ridge),Area,11.456080105026334
+61,L2 (Ridge),Perimeter,3.648225466980919
+61,L2 (Ridge),Major_Axis_Length,-8.334171424697363
+61,L2 (Ridge),Minor_Axis_Length,-1.0653781121432797
+61,L2 (Ridge),Eccentricity,0.2063796803839472
+61,L2 (Ridge),Convex_Area,-10.974665810439733
+61,L2 (Ridge),Extent,0.04549238112031635
+61,L1 (Lasso),Area,0.354905968732409
+61,L1 (Lasso),Perimeter,0.0
+61,L1 (Lasso),Major_Axis_Length,-3.7578363158743433
+61,L1 (Lasso),Minor_Axis_Length,0.17074366267836627
+61,L1 (Lasso),Eccentricity,-0.2244684877785486
+61,L1 (Lasso),Convex_Area,-1.2578804000875532
+61,L1 (Lasso),Extent,0.0
+62,Unregularized,Area,12.907409054079238
+62,Unregularized,Perimeter,4.004443115819795
+62,Unregularized,Major_Axis_Length,-5.270727658351018
+62,Unregularized,Minor_Axis_Length,2.764756190287447
+62,Unregularized,Eccentricity,1.1599066264118747
+62,Unregularized,Convex_Area,-18.623791655171534
+62,Unregularized,Extent,0.21551041944599697
+62,L2 (Ridge),Area,11.023550101383051
+62,L2 (Ridge),Perimeter,3.274297561731027
+62,L2 (Ridge),Major_Axis_Length,-4.548253233726174
+62,L2 (Ridge),Minor_Axis_Length,2.847045830543178
+62,L2 (Ridge),Eccentricity,1.0595358374338777
+62,L2 (Ridge),Convex_Area,-16.69312866890079
+62,L2 (Ridge),Extent,0.19996955785525838
+62,L1 (Lasso),Area,1.1463567654340603
+62,L1 (Lasso),Perimeter,0.0
+62,L1 (Lasso),Major_Axis_Length,-0.0940125310594711
+62,L1 (Lasso),Minor_Axis_Length,3.2358193915336555
+62,L1 (Lasso),Eccentricity,0.0
+62,L1 (Lasso),Convex_Area,-7.5482260191928265
+62,L1 (Lasso),Extent,0.1276132448636862
+63,Unregularized,Area,17.05831653961496
+63,Unregularized,Perimeter,5.280861501517108
+63,Unregularized,Major_Axis_Length,-6.4553259619750465
+63,Unregularized,Minor_Axis_Length,0.22243034294704478
+63,Unregularized,Eccentricity,-0.38982594939416176
+63,Unregularized,Convex_Area,-20.615890029949234
+63,Unregularized,Extent,0.18362331201628238
+63,L2 (Ridge),Area,14.004974337874879
+63,L2 (Ridge),Perimeter,4.153647494487405
+63,L2 (Ridge),Major_Axis_Length,-5.3832845554899835
+63,L2 (Ridge),Minor_Axis_Length,0.5745589030333512
+63,L2 (Ridge),Eccentricity,-0.3596257090269931
+63,L2 (Ridge),Convex_Area,-17.69662382434194
+63,L2 (Ridge),Extent,0.1660660947540067
+63,L1 (Lasso),Area,1.4562807628078362
+63,L1 (Lasso),Perimeter,0.0
+63,L1 (Lasso),Major_Axis_Length,-0.5772946984452187
+63,L1 (Lasso),Minor_Axis_Length,1.6396497575261357
+63,L1 (Lasso),Eccentricity,-0.849537361685329
+63,L1 (Lasso),Convex_Area,-6.080630111121092
+63,L1 (Lasso),Extent,0.10104310133192311
+64,Unregularized,Area,11.029161528100706
+64,Unregularized,Perimeter,4.663332066364568
+64,Unregularized,Major_Axis_Length,-2.677641124760582
+64,Unregularized,Minor_Axis_Length,4.877184556194583
+64,Unregularized,Eccentricity,1.1623005630655154
+64,Unregularized,Convex_Area,-21.725916205653526
+64,Unregularized,Extent,0.10062013323737168
+64,L2 (Ridge),Area,9.05700509636364
+64,L2 (Ridge),Perimeter,3.918976698793531
+64,L2 (Ridge),Major_Axis_Length,-2.129604553267058
+64,L2 (Ridge),Minor_Axis_Length,4.798047895891501
+64,L2 (Ridge),Eccentricity,1.0478533652421373
+64,L2 (Ridge),Convex_Area,-19.395476931225826
+64,L2 (Ridge),Extent,0.09092340835880049
+64,L1 (Lasso),Area,0.0
+64,L1 (Lasso),Perimeter,0.1053873764676331
+64,L1 (Lasso),Major_Axis_Length,0.0
+64,L1 (Lasso),Minor_Axis_Length,3.2779308284794277
+64,L1 (Lasso),Eccentricity,0.0
+64,L1 (Lasso),Convex_Area,-6.928674075378283
+64,L1 (Lasso),Extent,0.034031963653734836
+65,Unregularized,Area,7.721900145301474
+65,Unregularized,Perimeter,2.6687432567738667
+65,Unregularized,Major_Axis_Length,-0.3566014124568229
+65,Unregularized,Minor_Axis_Length,1.7126091286067673
+65,Unregularized,Eccentricity,-1.6545981028236023
+65,Unregularized,Convex_Area,-15.346583228341892
+65,Unregularized,Extent,0.015851037148378225
+65,L2 (Ridge),Area,6.361547879330747
+65,L2 (Ridge),Perimeter,2.163140975714668
+65,L2 (Ridge),Major_Axis_Length,-0.01970797509980661
+65,L2 (Ridge),Minor_Axis_Length,1.7438384071775619
+65,L2 (Ridge),Eccentricity,-1.6648263719198775
+65,L2 (Ridge),Convex_Area,-13.812361482429031
+65,L2 (Ridge),Extent,0.011209199488754972
+65,L1 (Lasso),Area,0.0
+65,L1 (Lasso),Perimeter,0.0
+65,L1 (Lasso),Major_Axis_Length,0.0
+65,L1 (Lasso),Minor_Axis_Length,1.001855214609561
+65,L1 (Lasso),Eccentricity,-1.6221615597431271
+65,L1 (Lasso),Convex_Area,-4.780065591867584
+65,L1 (Lasso),Extent,0.0
+66,Unregularized,Area,4.490511919279328
+66,Unregularized,Perimeter,3.2697983356743294
+66,Unregularized,Major_Axis_Length,-1.534381248504784
+66,Unregularized,Minor_Axis_Length,4.989061593016484
+66,Unregularized,Eccentricity,1.1339607558322562
+66,Unregularized,Convex_Area,-15.006224030230982
+66,Unregularized,Extent,0.07382794502238978
+66,L2 (Ridge),Area,3.5188624698818733
+66,L2 (Ridge),Perimeter,2.8470256231717515
+66,L2 (Ridge),Major_Axis_Length,-1.290801931684269
+66,L2 (Ridge),Minor_Axis_Length,4.8162097698371875
+66,L2 (Ridge),Eccentricity,1.00819323256311
+66,L2 (Ridge),Convex_Area,-13.654340387363177
+66,L2 (Ridge),Extent,0.06965265868217788
+66,L1 (Lasso),Area,0.0
+66,L1 (Lasso),Perimeter,0.15681268747295282
+66,L1 (Lasso),Major_Axis_Length,0.0
+66,L1 (Lasso),Minor_Axis_Length,3.095453380678548
+66,L1 (Lasso),Eccentricity,-0.09978267278680888
+66,L1 (Lasso),Convex_Area,-6.8961442587496276
+66,L1 (Lasso),Extent,0.02512654910317165
+67,Unregularized,Area,10.631013157097966
+67,Unregularized,Perimeter,3.3280702040456345
+67,Unregularized,Major_Axis_Length,-2.844165732448255
+67,Unregularized,Minor_Axis_Length,1.8405369902167203
+67,Unregularized,Eccentricity,-0.40221559989427585
+67,Unregularized,Convex_Area,-17.083423439101235
+67,Unregularized,Extent,0.14326544073263414
+67,L2 (Ridge),Area,8.815435103342711
+67,L2 (Ridge),Perimeter,2.628108027985804
+67,L2 (Ridge),Major_Axis_Length,-2.231661863928056
+67,L2 (Ridge),Minor_Axis_Length,1.9170204917598703
+67,L2 (Ridge),Eccentricity,-0.459792098801927
+67,L2 (Ridge),Convex_Area,-15.170753103071705
+67,L2 (Ridge),Extent,0.13411340519881715
+67,L1 (Lasso),Area,0.0
+67,L1 (Lasso),Perimeter,-0.06649443065082325
+67,L1 (Lasso),Major_Axis_Length,0.0
+67,L1 (Lasso),Minor_Axis_Length,1.9575944694429783
+67,L1 (Lasso),Eccentricity,-0.7978222664384844
+67,L1 (Lasso),Convex_Area,-5.659009611956432
+67,L1 (Lasso),Extent,0.09998439114683638
+68,Unregularized,Area,10.021961363571153
+68,Unregularized,Perimeter,4.1810077784126785
+68,Unregularized,Major_Axis_Length,-3.639093121071553
+68,Unregularized,Minor_Axis_Length,1.201694612907741
+68,Unregularized,Eccentricity,-0.6480045489863967
+68,Unregularized,Convex_Area,-15.951103053252833
+68,Unregularized,Extent,0.08711543558638676
+68,L2 (Ridge),Area,8.273719313973963
+68,L2 (Ridge),Perimeter,3.5201569620135302
+68,L2 (Ridge),Major_Axis_Length,-3.0786968383916467
+68,L2 (Ridge),Minor_Axis_Length,1.3657076947503397
+68,L2 (Ridge),Eccentricity,-0.6329271950263435
+68,L2 (Ridge),Convex_Area,-14.19070306414509
+68,L2 (Ridge),Extent,0.0789094323490324
+68,L1 (Lasso),Area,0.0
+68,L1 (Lasso),Perimeter,0.0
+68,L1 (Lasso),Major_Axis_Length,0.0
+68,L1 (Lasso),Minor_Axis_Length,1.3465553852359913
+68,L1 (Lasso),Eccentricity,-1.250349385298171
+68,L1 (Lasso),Convex_Area,-5.042432046077229
+68,L1 (Lasso),Extent,0.030872673993304102
+69,Unregularized,Area,9.864387512495131
+69,Unregularized,Perimeter,4.242431338079216
+69,Unregularized,Major_Axis_Length,-3.6978824832050203
+69,Unregularized,Minor_Axis_Length,2.1759714859624233
+69,Unregularized,Eccentricity,0.29508559392199973
+69,Unregularized,Convex_Area,-16.58506222323857
+69,Unregularized,Extent,-0.0037246329393394364
+69,L2 (Ridge),Area,8.208446123506244
+69,L2 (Ridge),Perimeter,3.5887294468778523
+69,L2 (Ridge),Major_Axis_Length,-3.1034818226497367
+69,L2 (Ridge),Minor_Axis_Length,2.2717561934455732
+69,L2 (Ridge),Eccentricity,0.24493950575676715
+69,L2 (Ridge),Convex_Area,-14.878635265779248
+69,L2 (Ridge),Extent,-0.013268180174673875
+69,L1 (Lasso),Area,0.0
+69,L1 (Lasso),Perimeter,0.0
+69,L1 (Lasso),Major_Axis_Length,0.0
+69,L1 (Lasso),Minor_Axis_Length,2.380165937333759
+69,L1 (Lasso),Eccentricity,-0.26054025167913253
+69,L1 (Lasso),Convex_Area,-5.877898972058887
+69,L1 (Lasso),Extent,-0.06227928764178285
+70,Unregularized,Area,11.684036185299561
+70,Unregularized,Perimeter,4.602929079472074
+70,Unregularized,Major_Axis_Length,-4.327901095840733
+70,Unregularized,Minor_Axis_Length,0.5684459674095933
+70,Unregularized,Eccentricity,-0.7668103354390318
+70,Unregularized,Convex_Area,-16.826321275499485
+70,Unregularized,Extent,0.10476707093247757
+70,L2 (Ridge),Area,9.73514251826717
+70,L2 (Ridge),Perimeter,3.8788910090735764
+70,L2 (Ridge),Major_Axis_Length,-3.6502867846420295
+70,L2 (Ridge),Minor_Axis_Length,0.7896797213383656
+70,L2 (Ridge),Eccentricity,-0.7502158418005729
+70,L2 (Ridge),Convex_Area,-14.951867306370016
+70,L2 (Ridge),Extent,0.09329075387168262
+70,L1 (Lasso),Area,0.0
+70,L1 (Lasso),Perimeter,0.0
+70,L1 (Lasso),Major_Axis_Length,0.0
+70,L1 (Lasso),Minor_Axis_Length,1.3128368624612958
+70,L1 (Lasso),Eccentricity,-1.1542306514132061
+70,L1 (Lasso),Convex_Area,-4.998459481218521
+70,L1 (Lasso),Extent,0.024371369453440768
+71,Unregularized,Area,6.944416367840245
+71,Unregularized,Perimeter,2.6141967899617202
+71,Unregularized,Major_Axis_Length,-1.435381582545545
+71,Unregularized,Minor_Axis_Length,3.580712709772179
+71,Unregularized,Eccentricity,0.11162364790045969
+71,Unregularized,Convex_Area,-15.479572453521982
+71,Unregularized,Extent,0.20793730995443568
+71,L2 (Ridge),Area,5.507952186221775
+71,L2 (Ridge),Perimeter,2.035280962413493
+71,L2 (Ridge),Major_Axis_Length,-0.9824653958305604
+71,L2 (Ridge),Minor_Axis_Length,3.5442925734652753
+71,L2 (Ridge),Eccentricity,0.018090479260641664
+71,L2 (Ridge),Convex_Area,-13.822871612822986
+71,L2 (Ridge),Extent,0.1962367342723208
+71,L1 (Lasso),Area,0.0
+71,L1 (Lasso),Perimeter,0.0
+71,L1 (Lasso),Major_Axis_Length,0.0
+71,L1 (Lasso),Minor_Axis_Length,2.5005365869295604
+71,L1 (Lasso),Eccentricity,-0.6303860273210533
+71,L1 (Lasso),Convex_Area,-6.1679958639361505
+71,L1 (Lasso),Extent,0.15016100859896359
+72,Unregularized,Area,12.370852143419123
+72,Unregularized,Perimeter,2.7334609239129066
+72,Unregularized,Major_Axis_Length,-1.7171568322111064
+72,Unregularized,Minor_Axis_Length,0.7649733730371264
+72,Unregularized,Eccentricity,-1.5634415131018122
+72,Unregularized,Convex_Area,-18.16413860312501
+72,Unregularized,Extent,0.09594876574763371
+72,L2 (Ridge),Area,10.258364844791089
+72,L2 (Ridge),Perimeter,1.9893330564245857
+72,L2 (Ridge),Major_Axis_Length,-1.0445848231281352
+72,L2 (Ridge),Minor_Axis_Length,0.9520354996754785
+72,L2 (Ridge),Eccentricity,-1.56520803650219
+72,L2 (Ridge),Convex_Area,-16.061167561320342
+72,L2 (Ridge),Extent,0.08489230522562141
+72,L1 (Lasso),Area,1.6379342514258928
+72,L1 (Lasso),Perimeter,-0.29170345198157144
+72,L1 (Lasso),Major_Axis_Length,0.0
+72,L1 (Lasso),Minor_Axis_Length,0.9016701700082422
+72,L1 (Lasso),Eccentricity,-1.5004607843813542
+72,L1 (Lasso),Convex_Area,-6.082974006848004
+72,L1 (Lasso),Extent,0.04981352589542422
+73,Unregularized,Area,10.141226930292166
+73,Unregularized,Perimeter,2.6819341604669886
+73,Unregularized,Major_Axis_Length,-1.6685087925458941
+73,Unregularized,Minor_Axis_Length,2.4836910810593946
+73,Unregularized,Eccentricity,-0.5628570939414643
+73,Unregularized,Convex_Area,-17.712535076732905
+73,Unregularized,Extent,0.06088522884366211
+73,L2 (Ridge),Area,8.319756530883014
+73,L2 (Ridge),Perimeter,1.9758246605954006
+73,L2 (Ridge),Major_Axis_Length,-1.149176164135122
+73,L2 (Ridge),Minor_Axis_Length,2.539254793254645
+73,L2 (Ridge),Eccentricity,-0.5879076055327834
+73,L2 (Ridge),Convex_Area,-15.689850969655875
+73,L2 (Ridge),Extent,0.049285467289089106
+73,L1 (Lasso),Area,0.0
+73,L1 (Lasso),Perimeter,-0.5395566346743762
+73,L1 (Lasso),Major_Axis_Length,0.0
+73,L1 (Lasso),Minor_Axis_Length,2.410078478619663
+73,L1 (Lasso),Eccentricity,-0.5610438122840662
+73,L1 (Lasso),Convex_Area,-5.818994272987327
+73,L1 (Lasso),Extent,0.005363398080250573
+74,Unregularized,Area,12.831161598585053
+74,Unregularized,Perimeter,2.889214004424328
+74,Unregularized,Major_Axis_Length,-0.1185868915581922
+74,Unregularized,Minor_Axis_Length,2.2718906197871718
+74,Unregularized,Eccentricity,-1.2992224588220609
+74,Unregularized,Convex_Area,-21.14192623032562
+74,Unregularized,Extent,-0.028526798443355775
+74,L2 (Ridge),Area,10.77958083023649
+74,L2 (Ridge),Perimeter,2.1296004810325493
+74,L2 (Ridge),Major_Axis_Length,0.40305573676129763
+74,L2 (Ridge),Minor_Axis_Length,2.3133654463369195
+74,L2 (Ridge),Eccentricity,-1.3186052180623247
+74,L2 (Ridge),Convex_Area,-18.82909324909337
+74,L2 (Ridge),Extent,-0.0430941504857853
+74,L1 (Lasso),Area,3.7173369412667387
+74,L1 (Lasso),Perimeter,0.0
+74,L1 (Lasso),Major_Axis_Length,0.0
+74,L1 (Lasso),Minor_Axis_Length,1.8628090214221271
+74,L1 (Lasso),Eccentricity,-0.8419593601382851
+74,L1 (Lasso),Convex_Area,-9.088338859361505
+74,L1 (Lasso),Extent,-0.07668033142715477
+75,Unregularized,Area,5.153787692115793
+75,Unregularized,Perimeter,2.3176019736379607
+75,Unregularized,Major_Axis_Length,2.0333780663204957
+75,Unregularized,Minor_Axis_Length,4.773546024629449
+75,Unregularized,Eccentricity,-0.521191839445033
+75,Unregularized,Convex_Area,-17.15953818601784
+75,Unregularized,Extent,0.2089015824513777
+75,L2 (Ridge),Area,4.0482351227881255
+75,L2 (Ridge),Perimeter,1.9010970427944966
+75,L2 (Ridge),Major_Axis_Length,2.1366421169623995
+75,L2 (Ridge),Minor_Axis_Length,4.594632224855208
+75,L2 (Ridge),Eccentricity,-0.5815847530226961
+75,L2 (Ridge),Convex_Area,-15.570292944219231
+75,L2 (Ridge),Extent,0.20227724822307153
+75,L1 (Lasso),Area,0.0
+75,L1 (Lasso),Perimeter,0.0
+75,L1 (Lasso),Major_Axis_Length,0.0
+75,L1 (Lasso),Minor_Axis_Length,2.9362491238152106
+75,L1 (Lasso),Eccentricity,-0.1564350076222329
+75,L1 (Lasso),Convex_Area,-6.5641695757265826
+75,L1 (Lasso),Extent,0.1684092232466204
+76,Unregularized,Area,14.95556228162783
+76,Unregularized,Perimeter,4.665163970224203
+76,Unregularized,Major_Axis_Length,-7.429965517609141
+76,Unregularized,Minor_Axis_Length,-0.2214858082935845
+76,Unregularized,Eccentricity,0.04419244695280701
+76,Unregularized,Convex_Area,-16.888911573646403
+76,Unregularized,Extent,0.15020853785652719
+76,L2 (Ridge),Area,12.6118531575229
+76,L2 (Ridge),Perimeter,3.8200792327588324
+76,L2 (Ridge),Major_Axis_Length,-6.505717876527908
+76,L2 (Ridge),Minor_Axis_Length,0.05661770467063466
+76,L2 (Ridge),Eccentricity,0.008476259393942111
+76,L2 (Ridge),Convex_Area,-14.74668678518243
+76,L2 (Ridge),Extent,0.1397401207168825
+76,L1 (Lasso),Area,0.9109092971408174
+76,L1 (Lasso),Perimeter,0.0
+76,L1 (Lasso),Major_Axis_Length,-1.9428547966498915
+76,L1 (Lasso),Minor_Axis_Length,0.7705122833680624
+76,L1 (Lasso),Eccentricity,-0.7212603621327903
+76,L1 (Lasso),Convex_Area,-3.7320542126243006
+76,L1 (Lasso),Extent,0.0931635340483475
+77,Unregularized,Area,7.719726872609789
+77,Unregularized,Perimeter,2.659760017494575
+77,Unregularized,Major_Axis_Length,-3.829088124530451
+77,Unregularized,Minor_Axis_Length,1.266899656770993
+77,Unregularized,Eccentricity,-0.0034574340149202366
+77,Unregularized,Convex_Area,-11.956419329423927
+77,Unregularized,Extent,0.055547801597822
+77,L2 (Ridge),Area,6.657086528185216
+77,L2 (Ridge),Perimeter,2.2919450779760933
+77,L2 (Ridge),Major_Axis_Length,-3.443662395298639
+77,L2 (Ridge),Minor_Axis_Length,1.3413250035146982
+77,L2 (Ridge),Eccentricity,-0.0432136207719543
+77,L2 (Ridge),Convex_Area,-10.921745602604565
+77,L2 (Ridge),Extent,0.05032048237708649
+77,L1 (Lasso),Area,0.0
+77,L1 (Lasso),Perimeter,0.0
+77,L1 (Lasso),Major_Axis_Length,-0.8864700813175322
+77,L1 (Lasso),Minor_Axis_Length,1.1862113727300274
+77,L1 (Lasso),Eccentricity,-0.8057006391889777
+77,L1 (Lasso),Convex_Area,-3.937540997718679
+77,L1 (Lasso),Extent,0.015122284263284132
+78,Unregularized,Area,12.359185939862266
+78,Unregularized,Perimeter,4.052887322675653
+78,Unregularized,Major_Axis_Length,-5.775782630584774
+78,Unregularized,Minor_Axis_Length,-1.7950695150424887
+78,Unregularized,Eccentricity,-1.6493429061655465
+78,Unregularized,Convex_Area,-13.60206860201865
+78,Unregularized,Extent,-0.04915023071452738
+78,L2 (Ridge),Area,10.391521262821332
+78,L2 (Ridge),Perimeter,3.3458944248485407
+78,L2 (Ridge),Major_Axis_Length,-4.962481380529495
+78,L2 (Ridge),Minor_Axis_Length,-1.3971014581598613
+78,L2 (Ridge),Eccentricity,-1.5882131681060412
+78,L2 (Ridge),Convex_Area,-11.998922524137456
+78,L2 (Ridge),Extent,-0.057723233078227895
+78,L1 (Lasso),Area,0.0
+78,L1 (Lasso),Perimeter,0.0
+78,L1 (Lasso),Major_Axis_Length,-0.6490136889970795
+78,L1 (Lasso),Minor_Axis_Length,0.0
+78,L1 (Lasso),Eccentricity,-1.8690042285035622
+78,L1 (Lasso),Convex_Area,-3.217884431608748
+78,L1 (Lasso),Extent,-0.08654548044286237
+79,Unregularized,Area,10.430887864240523
+79,Unregularized,Perimeter,1.5176274475398301
+79,Unregularized,Major_Axis_Length,-1.0444944363262343
+79,Unregularized,Minor_Axis_Length,1.5785056793486947
+79,Unregularized,Eccentricity,-1.0179968813298763
+79,Unregularized,Convex_Area,-16.053465718526017
+79,Unregularized,Extent,0.23107337726319083
+79,L2 (Ridge),Area,8.826833485278655
+79,L2 (Ridge),Perimeter,0.9382614670401289
+79,L2 (Ridge),Major_Axis_Length,-0.5885806711297757
+79,L2 (Ridge),Minor_Axis_Length,1.6979092027484293
+79,L2 (Ridge),Eccentricity,-1.001398463716102
+79,L2 (Ridge),Convex_Area,-14.388624335594745
+79,L2 (Ridge),Extent,0.22293181476446208
+79,L1 (Lasso),Area,1.0393736527521507
+79,L1 (Lasso),Perimeter,-1.2255734895539274
+79,L1 (Lasso),Major_Axis_Length,0.0
+79,L1 (Lasso),Minor_Axis_Length,1.8764255851639184
+79,L1 (Lasso),Eccentricity,-0.5874949699495648
+79,L1 (Lasso),Convex_Area,-5.295912633178585
+79,L1 (Lasso),Extent,0.1955347245219765
+80,Unregularized,Area,11.680734283182387
+80,Unregularized,Perimeter,2.8754447439025523
+80,Unregularized,Major_Axis_Length,-0.4625894114525735
+80,Unregularized,Minor_Axis_Length,1.5997104003448048
+80,Unregularized,Eccentricity,-1.4502672830713836
+80,Unregularized,Convex_Area,-19.263132169993494
+80,Unregularized,Extent,0.04028870067141519
+80,L2 (Ridge),Area,9.551743872341211
+80,L2 (Ridge),Perimeter,2.125173086345607
+80,L2 (Ridge),Major_Axis_Length,0.050763070089838776
+80,L2 (Ridge),Minor_Axis_Length,1.6489949012804637
+80,L2 (Ridge),Eccentricity,-1.4658172599247314
+80,L2 (Ridge),Convex_Area,-16.884817863561295
+80,L2 (Ridge),Extent,0.03453224551066878
+80,L1 (Lasso),Area,1.1399193148469688
+80,L1 (Lasso),Perimeter,-0.12983841995900358
+80,L1 (Lasso),Major_Axis_Length,0.0
+80,L1 (Lasso),Minor_Axis_Length,0.9242290543877142
+80,L1 (Lasso),Eccentricity,-1.3494054011431271
+80,L1 (Lasso),Convex_Area,-5.6547278224629665
+80,L1 (Lasso),Extent,0.023617441312003253
+81,Unregularized,Area,9.77010220066796
+81,Unregularized,Perimeter,4.402187033841435
+81,Unregularized,Major_Axis_Length,-3.7556946940701015
+81,Unregularized,Minor_Axis_Length,1.4245067526306021
+81,Unregularized,Eccentricity,-0.35394417820977303
+81,Unregularized,Convex_Area,-15.735442312615836
+81,Unregularized,Extent,0.13803893817408333
+81,L2 (Ridge),Area,8.174727691641914
+81,L2 (Ridge),Perimeter,3.818478197689822
+81,L2 (Ridge),Major_Axis_Length,-3.1929538293674846
+81,L2 (Ridge),Minor_Axis_Length,1.5616420762123817
+81,L2 (Ridge),Eccentricity,-0.3781187957030164
+81,L2 (Ridge),Convex_Area,-14.170544660072308
+81,L2 (Ridge),Extent,0.1294211155578361
+81,L1 (Lasso),Area,0.0
+81,L1 (Lasso),Perimeter,0.26266595973883144
+81,L1 (Lasso),Major_Axis_Length,0.0
+81,L1 (Lasso),Minor_Axis_Length,1.6724441425209233
+81,L1 (Lasso),Eccentricity,-0.931524739621131
+81,L1 (Lasso),Convex_Area,-5.292683788981373
+81,L1 (Lasso),Extent,0.06441847758840372
+82,Unregularized,Area,16.876151425262126
+82,Unregularized,Perimeter,4.97872302682962
+82,Unregularized,Major_Axis_Length,-3.7243998653846013
+82,Unregularized,Minor_Axis_Length,-1.108874821766586
+82,Unregularized,Eccentricity,-2.1455693358810475
+82,Unregularized,Convex_Area,-20.901323800705665
+82,Unregularized,Extent,0.0840568368902713
+82,L2 (Ridge),Area,14.293106591503935
+82,L2 (Ridge),Perimeter,3.9778804489511
+82,L2 (Ridge),Major_Axis_Length,-2.816567792790268
+82,L2 (Ridge),Minor_Axis_Length,-0.7957805947190856
+82,L2 (Ridge),Eccentricity,-2.1092502990892115
+82,L2 (Ridge),Convex_Area,-18.3973367851439
+82,L2 (Ridge),Extent,0.07380742689360817
+82,L1 (Lasso),Area,3.960647214689344
+82,L1 (Lasso),Perimeter,0.0
+82,L1 (Lasso),Major_Axis_Length,0.0
+82,L1 (Lasso),Minor_Axis_Length,0.0
+82,L1 (Lasso),Eccentricity,-1.9087239056002179
+82,L1 (Lasso),Convex_Area,-7.396606164130996
+82,L1 (Lasso),Extent,0.03167324710461785
+83,Unregularized,Area,9.939414210114162
+83,Unregularized,Perimeter,3.916663765811762
+83,Unregularized,Major_Axis_Length,0.669068703859343
+83,Unregularized,Minor_Axis_Length,3.9904207326192753
+83,Unregularized,Eccentricity,-0.7028544678910081
+83,Unregularized,Convex_Area,-21.712819691875634
+83,Unregularized,Extent,0.2875510333557833
+83,L2 (Ridge),Area,8.040771073218693
+83,L2 (Ridge),Perimeter,3.1671636517760127
+83,L2 (Ridge),Major_Axis_Length,1.0810698058349746
+83,L2 (Ridge),Minor_Axis_Length,3.9402765828817445
+83,L2 (Ridge),Eccentricity,-0.7359658967251472
+83,L2 (Ridge),Convex_Area,-19.383562898593965
+83,L2 (Ridge),Extent,0.2741081756144906
+83,L1 (Lasso),Area,0.0
+83,L1 (Lasso),Perimeter,0.0
+83,L1 (Lasso),Major_Axis_Length,0.0
+83,L1 (Lasso),Minor_Axis_Length,3.0539463557419713
+83,L1 (Lasso),Eccentricity,0.0
+83,L1 (Lasso),Convex_Area,-6.796889066874717
+83,L1 (Lasso),Extent,0.21177686575503457
+84,Unregularized,Area,16.669835714719692
+84,Unregularized,Perimeter,3.616377146829398
+84,Unregularized,Major_Axis_Length,-7.574087410668795
+84,Unregularized,Minor_Axis_Length,1.6624279500464512
+84,Unregularized,Eccentricity,1.466206491941529
+84,Unregularized,Convex_Area,-20.035623780032637
+84,Unregularized,Extent,0.12085316969541525
+84,L2 (Ridge),Area,13.851456529175694
+84,L2 (Ridge),Perimeter,2.703763467310766
+84,L2 (Ridge),Major_Axis_Length,-6.47842590066498
+84,L2 (Ridge),Minor_Axis_Length,1.9923282313251565
+84,L2 (Ridge),Eccentricity,1.4116641853844503
+84,L2 (Ridge),Convex_Area,-17.531291428785057
+84,L2 (Ridge),Extent,0.10817211744149832
+84,L1 (Lasso),Area,2.8195856700809516
+84,L1 (Lasso),Perimeter,-0.1320270587019287
+84,L1 (Lasso),Major_Axis_Length,-1.5910047907281506
+84,L1 (Lasso),Minor_Axis_Length,2.262257316730511
+84,L1 (Lasso),Eccentricity,0.0
+84,L1 (Lasso),Convex_Area,-7.795143471787834
+84,L1 (Lasso),Extent,0.07087418310108734
+85,Unregularized,Area,10.389693047226439
+85,Unregularized,Perimeter,5.737450404760245
+85,Unregularized,Major_Axis_Length,-6.712441870350946
+85,Unregularized,Minor_Axis_Length,2.1504262876749287
+85,Unregularized,Eccentricity,1.2066483892221465
+85,Unregularized,Convex_Area,-16.18780420609469
+85,Unregularized,Extent,0.1780487917890966
+85,L2 (Ridge),Area,8.555442311628122
+85,L2 (Ridge),Perimeter,4.983557327519132
+85,L2 (Ridge),Major_Axis_Length,-5.9449657628320365
+85,L2 (Ridge),Minor_Axis_Length,2.284029061232829
+85,L2 (Ridge),Eccentricity,1.1231586758288512
+85,L2 (Ridge),Convex_Area,-14.373020880916764
+85,L2 (Ridge),Extent,0.16559849794343745
+85,L1 (Lasso),Area,0.0
+85,L1 (Lasso),Perimeter,0.7541217427223964
+85,L1 (Lasso),Major_Axis_Length,-1.750385487177607
+85,L1 (Lasso),Minor_Axis_Length,2.029527689972629
+85,L1 (Lasso),Eccentricity,0.0
+85,L1 (Lasso),Convex_Area,-4.852895474981527
+85,L1 (Lasso),Extent,0.0832658914312489
+86,Unregularized,Area,12.064314262083732
+86,Unregularized,Perimeter,4.574557390519736
+86,Unregularized,Major_Axis_Length,-6.201921250440358
+86,Unregularized,Minor_Axis_Length,0.6700907685140434
+86,Unregularized,Eccentricity,0.16217017605761952
+86,Unregularized,Convex_Area,-15.795441469238284
+86,Unregularized,Extent,0.006121407803100049
+86,L2 (Ridge),Area,10.054552079649051
+86,L2 (Ridge),Perimeter,3.813677531516354
+86,L2 (Ridge),Major_Axis_Length,-5.356456787208691
+86,L2 (Ridge),Minor_Axis_Length,0.914727270318432
+86,L2 (Ridge),Eccentricity,0.12077635036182914
+86,L2 (Ridge),Convex_Area,-13.97032974290163
+86,L2 (Ridge),Extent,-0.0016639519418411475
+86,L1 (Lasso),Area,0.0
+86,L1 (Lasso),Perimeter,0.0
+86,L1 (Lasso),Major_Axis_Length,-1.0343010340167405
+86,L1 (Lasso),Minor_Axis_Length,1.5087427009290453
+86,L1 (Lasso),Eccentricity,-0.586495428022368
+86,L1 (Lasso),Convex_Area,-4.292493443082026
+86,L1 (Lasso),Extent,-0.03365708506521664
+87,Unregularized,Area,11.435091747110897
+87,Unregularized,Perimeter,3.446487693484068
+87,Unregularized,Major_Axis_Length,-1.54189241154311
+87,Unregularized,Minor_Axis_Length,1.5103013617169934
+87,Unregularized,Eccentricity,-1.5984193758261447
+87,Unregularized,Convex_Area,-19.071508219417765
+87,Unregularized,Extent,0.12473610302824689
+87,L2 (Ridge),Area,9.008441538535779
+87,L2 (Ridge),Perimeter,2.4780264462094737
+87,L2 (Ridge),Major_Axis_Length,-0.7828694259008492
+87,L2 (Ridge),Minor_Axis_Length,1.6716625954381041
+87,L2 (Ridge),Eccentricity,-1.6014641943009933
+87,L2 (Ridge),Convex_Area,-16.49530343208658
+87,L2 (Ridge),Extent,0.11101125984495654
+87,L1 (Lasso),Area,0.0
+87,L1 (Lasso),Perimeter,-0.2662204631685667
+87,L1 (Lasso),Major_Axis_Length,0.0
+87,L1 (Lasso),Minor_Axis_Length,1.3812646922075837
+87,L1 (Lasso),Eccentricity,-1.4494038383682486
+87,L1 (Lasso),Convex_Area,-5.316061786614349
+87,L1 (Lasso),Extent,0.07452263045896289
+88,Unregularized,Area,12.251354897353464
+88,Unregularized,Perimeter,3.8226215566176402
+88,Unregularized,Major_Axis_Length,-6.205267369617277
+88,Unregularized,Minor_Axis_Length,0.5373200034096399
+88,Unregularized,Eccentricity,0.17222632026639606
+88,Unregularized,Convex_Area,-15.634012108639745
+88,Unregularized,Extent,0.10303698244435826
+88,L2 (Ridge),Area,9.966695005835382
+88,L2 (Ridge),Perimeter,2.9835464337552215
+88,L2 (Ridge),Major_Axis_Length,-5.248073683731987
+88,L2 (Ridge),Minor_Axis_Length,0.8329551957725542
+88,L2 (Ridge),Eccentricity,0.13077052523296262
+88,L2 (Ridge),Convex_Area,-13.595070329309774
+88,L2 (Ridge),Extent,0.08975188899594377
+88,L1 (Lasso),Area,0.0
+88,L1 (Lasso),Perimeter,-0.13355097432765609
+88,L1 (Lasso),Major_Axis_Length,-1.2591110959846976
+88,L1 (Lasso),Minor_Axis_Length,1.2418888058085222
+88,L1 (Lasso),Eccentricity,-0.7237556576386992
+88,L1 (Lasso),Convex_Area,-4.178763860301426
+88,L1 (Lasso),Extent,0.03523914822034673
+89,Unregularized,Area,13.472663306430395
+89,Unregularized,Perimeter,3.6165446871119005
+89,Unregularized,Major_Axis_Length,-4.448107292758838
+89,Unregularized,Minor_Axis_Length,-1.8718258608712914
+89,Unregularized,Eccentricity,-2.2587082287082345
+89,Unregularized,Convex_Area,-15.111357794085867
+89,Unregularized,Extent,-0.09997278477667472
+89,L2 (Ridge),Area,11.388974019283507
+89,L2 (Ridge),Perimeter,2.8363969737296126
+89,L2 (Ridge),Major_Axis_Length,-3.6349131391959753
+89,L2 (Ridge),Minor_Axis_Length,-1.5483857659099547
+89,L2 (Ridge),Eccentricity,-2.2232787371802556
+89,L2 (Ridge),Convex_Area,-13.254430703215288
+89,L2 (Ridge),Extent,-0.10655241255902378
+89,L1 (Lasso),Area,0.5696910932332938
+89,L1 (Lasso),Perimeter,-0.5463146711910531
+89,L1 (Lasso),Major_Axis_Length,0.0
+89,L1 (Lasso),Minor_Axis_Length,0.0
+89,L1 (Lasso),Eccentricity,-2.0314584489196443
+89,L1 (Lasso),Convex_Area,-3.679615324824812
+89,L1 (Lasso),Extent,-0.11860545084626509
+90,Unregularized,Area,12.937569786517264
+90,Unregularized,Perimeter,5.21226897623431
+90,Unregularized,Major_Axis_Length,-3.736693025733971
+90,Unregularized,Minor_Axis_Length,3.159600417159165
+90,Unregularized,Eccentricity,0.5257205884451983
+90,Unregularized,Convex_Area,-21.678187790403648
+90,Unregularized,Extent,0.16360701207667375
+90,L2 (Ridge),Area,10.5620373556594
+90,L2 (Ridge),Perimeter,4.253412694842816
+90,L2 (Ridge),Major_Axis_Length,-2.9453537492293593
+90,L2 (Ridge),Minor_Axis_Length,3.2333510106054395
+90,L2 (Ridge),Eccentricity,0.4489373445584864
+90,L2 (Ridge),Convex_Area,-19.09364594560995
+90,L2 (Ridge),Extent,0.15078473057624167
+90,L1 (Lasso),Area,0.0
+90,L1 (Lasso),Perimeter,0.0
+90,L1 (Lasso),Major_Axis_Length,0.0
+90,L1 (Lasso),Minor_Axis_Length,3.0435744198812613
+90,L1 (Lasso),Eccentricity,0.0
+90,L1 (Lasso),Convex_Area,-6.7254631419305735
+90,L1 (Lasso),Extent,0.09192896383375475
+91,Unregularized,Area,15.775723245608152
+91,Unregularized,Perimeter,4.312337582672127
+91,Unregularized,Major_Axis_Length,-7.319786021456339
+91,Unregularized,Minor_Axis_Length,-2.6922079939952335
+91,Unregularized,Eccentricity,-1.4745513267307986
+91,Unregularized,Convex_Area,-14.981483054813294
+91,Unregularized,Extent,0.19047932025556935
+91,L2 (Ridge),Area,13.243815688343881
+91,L2 (Ridge),Perimeter,3.370880417629518
+91,L2 (Ridge),Major_Axis_Length,-6.239471374244301
+91,L2 (Ridge),Minor_Axis_Length,-2.1980746606255095
+91,L2 (Ridge),Eccentricity,-1.4074102567686675
+91,L2 (Ridge),Convex_Area,-12.900452638200536
+91,L2 (Ridge),Extent,0.17912714062316057
+91,L1 (Lasso),Area,0.5936411363188419
+91,L1 (Lasso),Perimeter,-0.7345786011744934
+91,L1 (Lasso),Major_Axis_Length,-1.0096980898180004
+91,L1 (Lasso),Minor_Axis_Length,0.0
+91,L1 (Lasso),Eccentricity,-1.3553948377047074
+91,L1 (Lasso),Convex_Area,-2.6888453851519567
+91,L1 (Lasso),Extent,0.1326431044035778
+92,Unregularized,Area,17.671882746211278
+92,Unregularized,Perimeter,4.624612815327243
+92,Unregularized,Major_Axis_Length,-4.886032677936298
+92,Unregularized,Minor_Axis_Length,0.4954237434344548
+92,Unregularized,Eccentricity,-0.8352132364748067
+92,Unregularized,Convex_Area,-22.41151917141875
+92,Unregularized,Extent,0.1853840423741206
+92,L2 (Ridge),Area,14.741090996071925
+92,L2 (Ridge),Perimeter,3.530364335880727
+92,L2 (Ridge),Major_Axis_Length,-3.9436336446936058
+92,L2 (Ridge),Minor_Axis_Length,0.6843575847386304
+92,L2 (Ridge),Eccentricity,-0.8625112164831723
+92,L2 (Ridge),Convex_Area,-19.377750923146777
+92,L2 (Ridge),Extent,0.17150478435778788
+92,L1 (Lasso),Area,3.762366638827739
+92,L1 (Lasso),Perimeter,0.0
+92,L1 (Lasso),Major_Axis_Length,0.0
+92,L1 (Lasso),Minor_Axis_Length,1.1211887543368197
+92,L1 (Lasso),Eccentricity,-1.5349325127148334
+92,L1 (Lasso),Convex_Area,-8.574059875560042
+92,L1 (Lasso),Extent,0.12574530865796502
+93,Unregularized,Area,8.367278802328123
+93,Unregularized,Perimeter,3.048614878391413
+93,Unregularized,Major_Axis_Length,-3.4836526364745417
+93,Unregularized,Minor_Axis_Length,3.0505910479108276
+93,Unregularized,Eccentricity,0.6769119118967944
+93,Unregularized,Convex_Area,-15.228013173306271
+93,Unregularized,Extent,0.07938970466209354
+93,L2 (Ridge),Area,6.893955866691151
+93,L2 (Ridge),Perimeter,2.4898328836113564
+93,L2 (Ridge),Major_Axis_Length,-2.973286929678512
+93,L2 (Ridge),Minor_Axis_Length,3.0337340039390175
+93,L2 (Ridge),Eccentricity,0.5683197222316854
+93,L2 (Ridge),Convex_Area,-13.61171701475195
+93,L2 (Ridge),Extent,0.0726335850486448
+93,L1 (Lasso),Area,0.0
+93,L1 (Lasso),Perimeter,0.0
+93,L1 (Lasso),Major_Axis_Length,-0.13290184025186055
+93,L1 (Lasso),Minor_Axis_Length,2.4097454460067156
+93,L1 (Lasso),Eccentricity,-0.5702857125562029
+93,L1 (Lasso),Convex_Area,-5.9355006316428955
+93,L1 (Lasso),Extent,0.040240655583154296
+94,Unregularized,Area,9.394121118347035
+94,Unregularized,Perimeter,4.355160590258562
+94,Unregularized,Major_Axis_Length,-2.692339587649621
+94,Unregularized,Minor_Axis_Length,2.647623564381185
+94,Unregularized,Eccentricity,-0.37125578580121615
+94,Unregularized,Convex_Area,-17.707083832851026
+94,Unregularized,Extent,0.17971946421410426
+94,L2 (Ridge),Area,7.5015644131331305
+94,L2 (Ridge),Perimeter,3.6109266773936524
+94,L2 (Ridge),Major_Axis_Length,-2.1094583734831
+94,L2 (Ridge),Minor_Axis_Length,2.6843789392789157
+94,L2 (Ridge),Eccentricity,-0.43171981804098747
+94,L2 (Ridge),Convex_Area,-15.613926116397257
+94,L2 (Ridge),Extent,0.1692562127236451
+94,L1 (Lasso),Area,0.0
+94,L1 (Lasso),Perimeter,0.0
+94,L1 (Lasso),Major_Axis_Length,0.0
+94,L1 (Lasso),Minor_Axis_Length,1.8846584297114959
+94,L1 (Lasso),Eccentricity,-1.0627386537133636
+94,L1 (Lasso),Convex_Area,-5.6558339492979
+94,L1 (Lasso),Extent,0.1085713264364534
+95,Unregularized,Area,15.24792967146723
+95,Unregularized,Perimeter,2.916586858010602
+95,Unregularized,Major_Axis_Length,-2.0947031083502234
+95,Unregularized,Minor_Axis_Length,-1.0029850569157575
+95,Unregularized,Eccentricity,-2.4624812907390465
+95,Unregularized,Convex_Area,-18.59963235986464
+95,Unregularized,Extent,0.09687794404443506
+95,L2 (Ridge),Area,13.106982145431713
+95,L2 (Ridge),Perimeter,2.1347121806293825
+95,L2 (Ridge),Major_Axis_Length,-1.3973860205109085
+95,L2 (Ridge),Minor_Axis_Length,-0.7396715931109569
+95,L2 (Ridge),Eccentricity,-2.4193841517263537
+95,L2 (Ridge),Convex_Area,-16.529827709250284
+95,L2 (Ridge),Extent,0.08849620935451301
+95,L1 (Lasso),Area,5.1596751383109165
+95,L1 (Lasso),Perimeter,-0.22200618219960574
+95,L1 (Lasso),Major_Axis_Length,0.0
+95,L1 (Lasso),Minor_Axis_Length,0.0
+95,L1 (Lasso),Eccentricity,-1.9714351212575811
+95,L1 (Lasso),Convex_Area,-8.226081335726384
+95,L1 (Lasso),Extent,0.06548154322680233
+96,Unregularized,Area,14.425328385494751
+96,Unregularized,Perimeter,4.475886566800422
+96,Unregularized,Major_Axis_Length,-3.1805857143716616
+96,Unregularized,Minor_Axis_Length,-2.2465486079060915
+96,Unregularized,Eccentricity,-3.338252061724853
+96,Unregularized,Convex_Area,-17.203885789256834
+96,Unregularized,Extent,0.13981329353927202
+96,L2 (Ridge),Area,12.310012419364892
+96,L2 (Ridge),Perimeter,3.7182645950644733
+96,L2 (Ridge),Major_Axis_Length,-2.4693716813802378
+96,L2 (Ridge),Minor_Axis_Length,-1.882284064651768
+96,L2 (Ridge),Eccentricity,-3.224852404144508
+96,L2 (Ridge),Convex_Area,-15.303382953116037
+96,L2 (Ridge),Extent,0.13060377555595767
+96,L1 (Lasso),Area,1.4951820195427408
+96,L1 (Lasso),Perimeter,0.0
+96,L1 (Lasso),Major_Axis_Length,0.0
+96,L1 (Lasso),Minor_Axis_Length,0.0
+96,L1 (Lasso),Eccentricity,-2.1151316741554274
+96,L1 (Lasso),Convex_Area,-4.95139684079771
+96,L1 (Lasso),Extent,0.08630207014116507
+97,Unregularized,Area,14.49365628551642
+97,Unregularized,Perimeter,4.942271355842331
+97,Unregularized,Major_Axis_Length,-3.602225908138738
+97,Unregularized,Minor_Axis_Length,1.6356034761257503
+97,Unregularized,Eccentricity,-0.49982460544901475
+97,Unregularized,Convex_Area,-21.298532403038205
+97,Unregularized,Extent,0.20166449916691903
+97,L2 (Ridge),Area,12.151277942268916
+97,L2 (Ridge),Perimeter,4.035759244089883
+97,L2 (Ridge),Major_Axis_Length,-2.828307089116238
+97,L2 (Ridge),Minor_Axis_Length,1.8205520580869687
+97,L2 (Ridge),Eccentricity,-0.5010904006491588
+97,L2 (Ridge),Convex_Area,-18.891619891162865
+97,L2 (Ridge),Extent,0.19290791595785692
+97,L1 (Lasso),Area,1.5775413694543192
+97,L1 (Lasso),Perimeter,0.0
+97,L1 (Lasso),Major_Axis_Length,0.0
+97,L1 (Lasso),Minor_Axis_Length,2.662263249759217
+97,L1 (Lasso),Eccentricity,-0.2172733630481152
+97,L1 (Lasso),Convex_Area,-7.659579566933998
+97,L1 (Lasso),Extent,0.15454914809388037
+98,Unregularized,Area,11.929835054489795
+98,Unregularized,Perimeter,3.736646969478839
+98,Unregularized,Major_Axis_Length,-6.94786389255586
+98,Unregularized,Minor_Axis_Length,-0.7832988469123865
+98,Unregularized,Eccentricity,-0.3939767809104739
+98,Unregularized,Convex_Area,-12.819060592645837
+98,Unregularized,Extent,0.09364690594488893
+98,L2 (Ridge),Area,9.891420211214665
+98,L2 (Ridge),Perimeter,2.9976252818659885
+98,L2 (Ridge),Major_Axis_Length,-6.021503649533262
+98,L2 (Ridge),Minor_Axis_Length,-0.4627552339734627
+98,L2 (Ridge),Eccentricity,-0.4415684960138574
+98,L2 (Ridge),Convex_Area,-11.128200261185857
+98,L2 (Ridge),Extent,0.08251689882894331
+98,L1 (Lasso),Area,0.0
+98,L1 (Lasso),Perimeter,-0.17875680457230697
+98,L1 (Lasso),Major_Axis_Length,-1.8764299196971477
+98,L1 (Lasso),Minor_Axis_Length,0.0
+98,L1 (Lasso),Eccentricity,-1.3508388332233863
+98,L1 (Lasso),Convex_Area,-1.959197853764629
+98,L1 (Lasso),Extent,0.03463862338609385
+99,Unregularized,Area,14.675764376341162
+99,Unregularized,Perimeter,5.201010803958643
+99,Unregularized,Major_Axis_Length,-4.693289798419825
+99,Unregularized,Minor_Axis_Length,1.8202215668508495
+99,Unregularized,Eccentricity,-0.15458370509189767
+99,Unregularized,Convex_Area,-21.41074795734834
+99,Unregularized,Extent,0.07369812299492574
+99,L2 (Ridge),Area,12.189735526504963
+99,L2 (Ridge),Perimeter,4.224079034439429
+99,L2 (Ridge),Major_Axis_Length,-3.80914841652054
+99,L2 (Ridge),Minor_Axis_Length,1.9921875788364933
+99,L2 (Ridge),Eccentricity,-0.2135931216190905
+99,L2 (Ridge),Convex_Area,-18.854925492467068
+99,L2 (Ridge),Extent,0.06427022911631629
+99,L1 (Lasso),Area,0.8615940226635745
+99,L1 (Lasso),Perimeter,0.0
+99,L1 (Lasso),Major_Axis_Length,0.0
+99,L1 (Lasso),Minor_Axis_Length,2.748888424716527
+99,L1 (Lasso),Eccentricity,-0.4867634018239704
+99,L1 (Lasso),Convex_Area,-7.292211377008322
+99,L1 (Lasso),Extent,0.02061760357485619
+100,Unregularized,Area,6.251318027802835
+100,Unregularized,Perimeter,2.242793929921936
+100,Unregularized,Major_Axis_Length,-1.8398970843318232
+100,Unregularized,Minor_Axis_Length,3.3373580329980346
+100,Unregularized,Eccentricity,0.7243471414964772
+100,Unregularized,Convex_Area,-13.94927955286659
+100,Unregularized,Extent,0.053985192872073776
+100,L2 (Ridge),Area,5.107127318839528
+100,L2 (Ridge),Perimeter,1.772103740450173
+100,L2 (Ridge),Major_Axis_Length,-1.4862818058410647
+100,L2 (Ridge),Minor_Axis_Length,3.334408882049012
+100,L2 (Ridge),Eccentricity,0.6715415405461821
+100,L2 (Ridge),Convex_Area,-12.639996056489098
+100,L2 (Ridge),Extent,0.048166228687863646
+100,L1 (Lasso),Area,0.0
+100,L1 (Lasso),Perimeter,0.0
+100,L1 (Lasso),Major_Axis_Length,0.0
+100,L1 (Lasso),Minor_Axis_Length,2.7260263535162665
+100,L1 (Lasso),Eccentricity,-0.00621576626872331
+100,L1 (Lasso),Convex_Area,-6.403337473144168
+100,L1 (Lasso),Extent,0.026450098360513614
+101,Unregularized,Area,12.48882546042277
+101,Unregularized,Perimeter,3.5513682739238606
+101,Unregularized,Major_Axis_Length,-3.5771846347768417
+101,Unregularized,Minor_Axis_Length,1.4200828328265966
+101,Unregularized,Eccentricity,-0.19951422379026784
+101,Unregularized,Convex_Area,-17.910319587083567
+101,Unregularized,Extent,0.054120799939900426
+101,L2 (Ridge),Area,10.779874654637393
+101,L2 (Ridge),Perimeter,2.9018514666954047
+101,L2 (Ridge),Major_Axis_Length,-3.033096895026028
+101,L2 (Ridge),Minor_Axis_Length,1.5396540798578546
+101,L2 (Ridge),Eccentricity,-0.20712103238353005
+101,L2 (Ridge),Convex_Area,-16.137576522946347
+101,L2 (Ridge),Extent,0.04670031212585819
+101,L1 (Lasso),Area,1.872162843140167
+101,L1 (Lasso),Perimeter,0.0
+101,L1 (Lasso),Major_Axis_Length,0.0
+101,L1 (Lasso),Minor_Axis_Length,2.14502371662582
+101,L1 (Lasso),Eccentricity,-0.4951661669486641
+101,L1 (Lasso),Convex_Area,-7.480767967666685
+101,L1 (Lasso),Extent,0.015484572487933945
+102,Unregularized,Area,10.739252197852831
+102,Unregularized,Perimeter,3.3414058983367814
+102,Unregularized,Major_Axis_Length,-5.526403124148611
+102,Unregularized,Minor_Axis_Length,-0.058971003149545516
+102,Unregularized,Eccentricity,-0.31363596454604703
+102,Unregularized,Convex_Area,-13.40394296146798
+102,Unregularized,Extent,0.11394615134661037
+102,L2 (Ridge),Area,8.817589049017784
+102,L2 (Ridge),Perimeter,2.640520512677461
+102,L2 (Ridge),Major_Axis_Length,-4.769614608318931
+102,L2 (Ridge),Minor_Axis_Length,0.2725374410186234
+102,L2 (Ridge),Eccentricity,-0.2780021338993491
+102,L2 (Ridge),Convex_Area,-11.744908113053715
+102,L2 (Ridge),Extent,0.10008610951601898
+102,L1 (Lasso),Area,0.0
+102,L1 (Lasso),Perimeter,-0.19966117801256353
+102,L1 (Lasso),Major_Axis_Length,-1.566010628140418
+102,L1 (Lasso),Minor_Axis_Length,0.4549816957816839
+102,L1 (Lasso),Eccentricity,-1.0006207601737396
+102,L1 (Lasso),Convex_Area,-2.9247419381102495
+102,L1 (Lasso),Extent,0.03611978039575194
+103,Unregularized,Area,15.727816025615935
+103,Unregularized,Perimeter,4.526957148653412
+103,Unregularized,Major_Axis_Length,-4.121016649776191
+103,Unregularized,Minor_Axis_Length,0.6880776368584719
+103,Unregularized,Eccentricity,-0.8564185208721594
+103,Unregularized,Convex_Area,-20.97745114572488
+103,Unregularized,Extent,0.02179391908186791
+103,L2 (Ridge),Area,13.02118928822958
+103,L2 (Ridge),Perimeter,3.5868864494982082
+103,L2 (Ridge),Major_Axis_Length,-3.267476089857461
+103,L2 (Ridge),Minor_Axis_Length,0.9355432399017248
+103,L2 (Ridge),Eccentricity,-0.8425803351091627
+103,L2 (Ridge),Convex_Area,-18.296949064559396
+103,L2 (Ridge),Extent,0.007990092036565486
+103,L1 (Lasso),Area,1.5953055556406068
+103,L1 (Lasso),Perimeter,0.0
+103,L1 (Lasso),Major_Axis_Length,0.0
+103,L1 (Lasso),Minor_Axis_Length,1.6217339412070046
+103,L1 (Lasso),Eccentricity,-0.98602987409237
+103,L1 (Lasso),Convex_Area,-6.7562256692246265
+103,L1 (Lasso),Extent,-0.03378807405447984
+104,Unregularized,Area,10.910809957072466
+104,Unregularized,Perimeter,3.82723969764355
+104,Unregularized,Major_Axis_Length,-2.376307756745303
+104,Unregularized,Minor_Axis_Length,4.5660700996348575
+104,Unregularized,Eccentricity,1.0884832748639004
+104,Unregularized,Convex_Area,-20.555772340629385
+104,Unregularized,Extent,0.10057562208679237
+104,L2 (Ridge),Area,9.19562280613894
+104,L2 (Ridge),Perimeter,3.1794488779745866
+104,L2 (Ridge),Major_Axis_Length,-2.035705823543676
+104,L2 (Ridge),Minor_Axis_Length,4.451801638323323
+104,L2 (Ridge),Eccentricity,1.0240584449394825
+104,L2 (Ridge),Convex_Area,-18.384984756227155
+104,L2 (Ridge),Extent,0.09162294126716283
+104,L1 (Lasso),Area,0.5441833345743377
+104,L1 (Lasso),Perimeter,0.0
+104,L1 (Lasso),Major_Axis_Length,0.0
+104,L1 (Lasso),Minor_Axis_Length,3.1316577620863786
+104,L1 (Lasso),Eccentricity,0.0
+104,L1 (Lasso),Convex_Area,-7.046401194955129
+104,L1 (Lasso),Extent,0.04334855208441877
+105,Unregularized,Area,13.684234807580266
+105,Unregularized,Perimeter,4.889092444228022
+105,Unregularized,Major_Axis_Length,-5.338978249105333
+105,Unregularized,Minor_Axis_Length,-0.7201555720053936
+105,Unregularized,Eccentricity,-1.2889336157257534
+105,Unregularized,Convex_Area,-16.77767546150902
+105,Unregularized,Extent,0.057069589828983386
+105,L2 (Ridge),Area,11.429874133517583
+105,L2 (Ridge),Perimeter,4.034001352587662
+105,L2 (Ridge),Major_Axis_Length,-4.4801932552270065
+105,L2 (Ridge),Minor_Axis_Length,-0.42932023937732855
+105,L2 (Ridge),Eccentricity,-1.280097640960018
+105,L2 (Ridge),Convex_Area,-14.691460725015324
+105,L2 (Ridge),Extent,0.048704397277231054
+105,L1 (Lasso),Area,0.0
+105,L1 (Lasso),Perimeter,0.0
+105,L1 (Lasso),Major_Axis_Length,0.0
+105,L1 (Lasso),Minor_Axis_Length,0.33886453555707235
+105,L1 (Lasso),Eccentricity,-1.9010360974458702
+105,L1 (Lasso),Convex_Area,-3.790819057174919
+105,L1 (Lasso),Extent,0.008693206238772675
+106,Unregularized,Area,12.063048807398172
+106,Unregularized,Perimeter,3.2409397145794414
+106,Unregularized,Major_Axis_Length,-4.44930129251143
+106,Unregularized,Minor_Axis_Length,1.6601923070232592
+106,Unregularized,Eccentricity,0.22680919288674106
+106,Unregularized,Convex_Area,-17.04701555739161
+106,Unregularized,Extent,-0.10053745535545136
+106,L2 (Ridge),Area,10.159214184430994
+106,L2 (Ridge),Perimeter,2.5237225231016414
+106,L2 (Ridge),Major_Axis_Length,-3.7029660450981363
+106,L2 (Ridge),Minor_Axis_Length,1.7826124685843618
+106,L2 (Ridge),Eccentricity,0.14114662720059593
+106,L2 (Ridge),Convex_Area,-15.166399896446704
+106,L2 (Ridge),Extent,-0.10889421495717005
+106,L1 (Lasso),Area,0.17436264582264704
+106,L1 (Lasso),Perimeter,-0.5090603609430604
+106,L1 (Lasso),Major_Axis_Length,0.0
+106,L1 (Lasso),Minor_Axis_Length,2.353884012698046
+106,L1 (Lasso),Eccentricity,-0.4565392680830594
+106,L1 (Lasso),Convex_Area,-5.753501478469351
+106,L1 (Lasso),Extent,-0.12467564584484228
+107,Unregularized,Area,13.477731971228417
+107,Unregularized,Perimeter,4.605462809469723
+107,Unregularized,Major_Axis_Length,-6.980725000881061
+107,Unregularized,Minor_Axis_Length,1.3039764659455533
+107,Unregularized,Eccentricity,1.0808765560438052
+107,Unregularized,Convex_Area,-17.454036755004267
+107,Unregularized,Extent,0.18389182714902488
+107,L2 (Ridge),Area,11.23236090968404
+107,L2 (Ridge),Perimeter,3.757149493841998
+107,L2 (Ridge),Major_Axis_Length,-6.13427772061873
+107,L2 (Ridge),Minor_Axis_Length,1.564984756624172
+107,L2 (Ridge),Eccentricity,1.071847386570076
+107,L2 (Ridge),Convex_Area,-15.326105782003927
+107,L2 (Ridge),Extent,0.17091889732398888
+107,L1 (Lasso),Area,0.06372303253420333
+107,L1 (Lasso),Perimeter,0.0
+107,L1 (Lasso),Major_Axis_Length,-1.243737077761144
+107,L1 (Lasso),Minor_Axis_Length,2.047951961681071
+107,L1 (Lasso),Eccentricity,0.0
+107,L1 (Lasso),Convex_Area,-4.857607893472699
+107,L1 (Lasso),Extent,0.11542405399215439
+108,Unregularized,Area,11.735385738191495
+108,Unregularized,Perimeter,3.2403999322892663
+108,Unregularized,Major_Axis_Length,-2.363474902291854
+108,Unregularized,Minor_Axis_Length,1.136200489616687
+108,Unregularized,Eccentricity,-0.9431588394516272
+108,Unregularized,Convex_Area,-17.55299044825379
+108,Unregularized,Extent,0.0917438001680554
+108,L2 (Ridge),Area,9.901557584715187
+108,L2 (Ridge),Perimeter,2.56973466094566
+108,L2 (Ridge),Major_Axis_Length,-1.7663429528223251
+108,L2 (Ridge),Minor_Axis_Length,1.3049143658301845
+108,L2 (Ridge),Eccentricity,-0.9441807213943547
+108,L2 (Ridge),Convex_Area,-15.728859173700283
+108,L2 (Ridge),Extent,0.08049021408328876
+108,L1 (Lasso),Area,1.3232018828435121
+108,L1 (Lasso),Perimeter,0.0
+108,L1 (Lasso),Major_Axis_Length,0.0
+108,L1 (Lasso),Minor_Axis_Length,1.6223183162520611
+108,L1 (Lasso),Eccentricity,-0.9295870866636223
+108,L1 (Lasso),Convex_Area,-6.49523538676001
+108,L1 (Lasso),Extent,0.03917034275318325
+109,Unregularized,Area,14.658383113872953
+109,Unregularized,Perimeter,3.8727803638837583
+109,Unregularized,Major_Axis_Length,-6.098489740017092
+109,Unregularized,Minor_Axis_Length,2.846011751683817
+109,Unregularized,Eccentricity,1.4907765889731701
+109,Unregularized,Convex_Area,-20.358222948577385
+109,Unregularized,Extent,0.006374981286347173
+109,L2 (Ridge),Area,12.098777993620907
+109,L2 (Ridge),Perimeter,2.8827157551248246
+109,L2 (Ridge),Major_Axis_Length,-5.06602870895876
+109,L2 (Ridge),Minor_Axis_Length,2.8897862553953026
+109,L2 (Ridge),Eccentricity,1.2978018113060021
+109,L2 (Ridge),Convex_Area,-17.708547450267805
+109,L2 (Ridge),Extent,-0.006943052888201473
+109,L1 (Lasso),Area,0.6447000448482348
+109,L1 (Lasso),Perimeter,-0.8052646374981678
+109,L1 (Lasso),Major_Axis_Length,0.0
+109,L1 (Lasso),Minor_Axis_Length,3.097673574345747
+109,L1 (Lasso),Eccentricity,0.0
+109,L1 (Lasso),Convex_Area,-6.898736106797579
+109,L1 (Lasso),Extent,-0.03712016204106521
+110,Unregularized,Area,14.949969178814495
+110,Unregularized,Perimeter,4.4502478000291275
+110,Unregularized,Major_Axis_Length,-5.423743977274964
+110,Unregularized,Minor_Axis_Length,0.08834229423215295
+110,Unregularized,Eccentricity,-0.6268993221609717
+110,Unregularized,Convex_Area,-18.536902663232414
+110,Unregularized,Extent,-0.03615255561801055
+110,L2 (Ridge),Area,12.625886666780682
+110,L2 (Ridge),Perimeter,3.6242435508484316
+110,L2 (Ridge),Major_Axis_Length,-4.588810467350455
+110,L2 (Ridge),Minor_Axis_Length,0.4015810983187578
+110,L2 (Ridge),Eccentricity,-0.5953165826627221
+110,L2 (Ridge),Convex_Area,-16.396306712367846
+110,L2 (Ridge),Extent,-0.04564031070404488
+110,L1 (Lasso),Area,1.329048688801272
+110,L1 (Lasso),Perimeter,0.0
+110,L1 (Lasso),Major_Axis_Length,-0.10390962399645307
+110,L1 (Lasso),Minor_Axis_Length,1.6802199640468416
+110,L1 (Lasso),Eccentricity,-0.9527559377068181
+110,L1 (Lasso),Convex_Area,-6.450008726634172
+110,L1 (Lasso),Extent,-0.0771987207939746
+111,Unregularized,Area,16.990078183515884
+111,Unregularized,Perimeter,4.1561076276082725
+111,Unregularized,Major_Axis_Length,-3.5494465247062124
+111,Unregularized,Minor_Axis_Length,-2.0496099400282675
+111,Unregularized,Eccentricity,-2.9054790532590946
+111,Unregularized,Convex_Area,-19.639582455183817
+111,Unregularized,Extent,0.07870731238613346
+111,L2 (Ridge),Area,14.1854267113498
+111,L2 (Ridge),Perimeter,3.1322317348622044
+111,L2 (Ridge),Major_Axis_Length,-2.5591373932903063
+111,L2 (Ridge),Minor_Axis_Length,-1.5995562743611638
+111,L2 (Ridge),Eccentricity,-2.7978351668145245
+111,L2 (Ridge),Convex_Area,-17.100135543895917
+111,L2 (Ridge),Extent,0.06792687567475586
+111,L1 (Lasso),Area,3.779504723073377
+111,L1 (Lasso),Perimeter,0.0
+111,L1 (Lasso),Major_Axis_Length,0.0
+111,L1 (Lasso),Minor_Axis_Length,0.0
+111,L1 (Lasso),Eccentricity,-2.08178237784476
+111,L1 (Lasso),Convex_Area,-7.415704247560011
+111,L1 (Lasso),Extent,0.040431849314443366
+112,Unregularized,Area,10.997827434465314
+112,Unregularized,Perimeter,3.505467617226531
+112,Unregularized,Major_Axis_Length,-2.9549382212124633
+112,Unregularized,Minor_Axis_Length,3.0138280226552583
+112,Unregularized,Eccentricity,0.3724907061157936
+112,Unregularized,Convex_Area,-18.7801176661708
+112,Unregularized,Extent,-0.010557489173890235
+112,L2 (Ridge),Area,9.06146198231851
+112,L2 (Ridge),Perimeter,2.757574635134242
+112,L2 (Ridge),Major_Axis_Length,-2.352807910714227
+112,L2 (Ridge),Minor_Axis_Length,3.0521720277693554
+112,L2 (Ridge),Eccentricity,0.30370993426447207
+112,L2 (Ridge),Convex_Area,-16.648520948059605
+112,L2 (Ridge),Extent,-0.024609352256647343
+112,L1 (Lasso),Area,0.0
+112,L1 (Lasso),Perimeter,-0.030441919451526304
+112,L1 (Lasso),Major_Axis_Length,0.0
+112,L1 (Lasso),Minor_Axis_Length,3.2058136314393746
+112,L1 (Lasso),Eccentricity,0.0
+112,L1 (Lasso),Convex_Area,-6.969506472724879
+112,L1 (Lasso),Extent,-0.06832576420953432
+113,Unregularized,Area,16.79274364245129
+113,Unregularized,Perimeter,4.419788690288884
+113,Unregularized,Major_Axis_Length,-5.399885616621098
+113,Unregularized,Minor_Axis_Length,-1.1871504354341726
+113,Unregularized,Eccentricity,-1.5829714314208736
+113,Unregularized,Convex_Area,-19.05027528955576
+113,Unregularized,Extent,0.09287765486699792
+113,L2 (Ridge),Area,13.885287842195295
+113,L2 (Ridge),Perimeter,3.375775069463334
+113,L2 (Ridge),Major_Axis_Length,-4.279576207997633
+113,L2 (Ridge),Minor_Axis_Length,-0.8141884269922336
+113,L2 (Ridge),Eccentricity,-1.5788022957713959
+113,L2 (Ridge),Convex_Area,-16.41110957907749
+113,L2 (Ridge),Extent,0.08107240740319228
+113,L1 (Lasso),Area,2.2758122676344246
+113,L1 (Lasso),Perimeter,-0.23263456203773467
+113,L1 (Lasso),Major_Axis_Length,0.0
+113,L1 (Lasso),Minor_Axis_Length,0.0
+113,L1 (Lasso),Eccentricity,-2.1109839875346283
+113,L1 (Lasso),Convex_Area,-5.566478846717947
+113,L1 (Lasso),Extent,0.04404477467592961
+114,Unregularized,Area,9.120343641873122
+114,Unregularized,Perimeter,2.0737642369990654
+114,Unregularized,Major_Axis_Length,0.42351408501471643
+114,Unregularized,Minor_Axis_Length,1.192152889100361
+114,Unregularized,Eccentricity,-2.1469494087723024
+114,Unregularized,Convex_Area,-16.36221478664929
+114,Unregularized,Extent,0.01770572345521882
+114,L2 (Ridge),Area,7.55793349994284
+114,L2 (Ridge),Perimeter,1.4868081873342363
+114,L2 (Ridge),Major_Axis_Length,0.791816795705803
+114,L2 (Ridge),Minor_Axis_Length,1.2839672780352103
+114,L2 (Ridge),Eccentricity,-2.10924844663117
+114,L2 (Ridge),Convex_Area,-14.634351508185635
+114,L2 (Ridge),Extent,0.006648342582670254
+114,L1 (Lasso),Area,0.8168244671522481
+114,L1 (Lasso),Perimeter,-0.3860372084715916
+114,L1 (Lasso),Major_Axis_Length,0.0
+114,L1 (Lasso),Minor_Axis_Length,0.5967217075739523
+114,L1 (Lasso),Eccentricity,-1.6811536309480655
+114,L1 (Lasso),Convex_Area,-4.949041061046972
+114,L1 (Lasso),Extent,-0.015940428924982406
+115,Unregularized,Area,10.8304205320463
+115,Unregularized,Perimeter,3.1773217476289015
+115,Unregularized,Major_Axis_Length,-0.8552710523828283
+115,Unregularized,Minor_Axis_Length,0.6140152457602033
+115,Unregularized,Eccentricity,-2.246303885269399
+115,Unregularized,Convex_Area,-17.3681694960977
+115,Unregularized,Extent,0.03213112072250015
+115,L2 (Ridge),Area,9.164745062446373
+115,L2 (Ridge),Perimeter,2.4973091118260915
+115,L2 (Ridge),Major_Axis_Length,-0.4109071644543026
+115,L2 (Ridge),Minor_Axis_Length,0.6790243210346834
+115,L2 (Ridge),Eccentricity,-2.2328697597148612
+115,L2 (Ridge),Convex_Area,-15.487752711739917
+115,L2 (Ridge),Extent,0.02303673640812433
+115,L1 (Lasso),Area,1.6532968305984046
+115,L1 (Lasso),Perimeter,0.0
+115,L1 (Lasso),Major_Axis_Length,0.0
+115,L1 (Lasso),Minor_Axis_Length,0.13411121885319519
+115,L1 (Lasso),Eccentricity,-2.13450744148096
+115,L1 (Lasso),Convex_Area,-5.493971145235027
+115,L1 (Lasso),Extent,-0.0003377080964311473
+116,Unregularized,Area,12.690608068659172
+116,Unregularized,Perimeter,4.901146889597782
+116,Unregularized,Major_Axis_Length,-3.2410283973978675
+116,Unregularized,Minor_Axis_Length,-0.1256209085092619
+116,Unregularized,Eccentricity,-2.0782800598806705
+116,Unregularized,Convex_Area,-18.304800127963386
+116,Unregularized,Extent,0.1957668301923722
+116,L2 (Ridge),Area,10.196548014330412
+116,L2 (Ridge),Perimeter,3.9936715339337243
+116,L2 (Ridge),Major_Axis_Length,-2.347411598438949
+116,L2 (Ridge),Minor_Axis_Length,0.17612122154684573
+116,L2 (Ridge),Eccentricity,-2.055632360959397
+116,L2 (Ridge),Convex_Area,-15.966770194943448
+116,L2 (Ridge),Extent,0.18184660264931402
+116,L1 (Lasso),Area,0.0
+116,L1 (Lasso),Perimeter,0.0
+116,L1 (Lasso),Major_Axis_Length,0.0
+116,L1 (Lasso),Minor_Axis_Length,0.43671015500982574
+116,L1 (Lasso),Eccentricity,-1.9714775068871275
+116,L1 (Lasso),Convex_Area,-4.245877836372117
+116,L1 (Lasso),Extent,0.11478256724350192
+117,Unregularized,Area,9.048075245147231
+117,Unregularized,Perimeter,1.4915336844475888
+117,Unregularized,Major_Axis_Length,-5.392628304531698
+117,Unregularized,Minor_Axis_Length,2.8769058613040235
+117,Unregularized,Eccentricity,1.80817224894738
+117,Unregularized,Convex_Area,-13.393428379027284
+117,Unregularized,Extent,0.1810653671835615
+117,L2 (Ridge),Area,7.510783590330214
+117,L2 (Ridge),Perimeter,0.9517934176217033
+117,L2 (Ridge),Major_Axis_Length,-4.775964977628183
+117,L2 (Ridge),Minor_Axis_Length,2.904196659146807
+117,L2 (Ridge),Eccentricity,1.6684997192250106
+117,L2 (Ridge),Convex_Area,-11.851559565036995
+117,L2 (Ridge),Extent,0.1735697784235852
+117,L1 (Lasso),Area,0.0
+117,L1 (Lasso),Perimeter,-1.3165472241323894
+117,L1 (Lasso),Major_Axis_Length,-1.597678264364477
+117,L1 (Lasso),Minor_Axis_Length,1.889187667454405
+117,L1 (Lasso),Eccentricity,0.0
+117,L1 (Lasso),Convex_Area,-3.5951203643016894
+117,L1 (Lasso),Extent,0.1373818773059749
+118,Unregularized,Area,11.134277425358647
+118,Unregularized,Perimeter,3.128268585414597
+118,Unregularized,Major_Axis_Length,-4.002426083001856
+118,Unregularized,Minor_Axis_Length,-1.8334334443815
+118,Unregularized,Eccentricity,-2.327621651622867
+118,Unregularized,Convex_Area,-12.570085940943516
+118,Unregularized,Extent,0.04137713588762035
+118,L2 (Ridge),Area,9.512062263563145
+118,L2 (Ridge),Perimeter,2.5535373170831988
+118,L2 (Ridge),Major_Axis_Length,-3.3845773228314524
+118,L2 (Ridge),Minor_Axis_Length,-1.5316173600642702
+118,L2 (Ridge),Eccentricity,-2.270196395778889
+118,L2 (Ridge),Convex_Area,-11.196397093684212
+118,L2 (Ridge),Extent,0.03248658066805764
+118,L1 (Lasso),Area,0.0
+118,L1 (Lasso),Perimeter,-0.1688186853119325
+118,L1 (Lasso),Major_Axis_Length,0.0
+118,L1 (Lasso),Minor_Axis_Length,0.0
+118,L1 (Lasso),Eccentricity,-2.162830311951156
+118,L1 (Lasso),Convex_Area,-3.3290234701673107
+118,L1 (Lasso),Extent,0.0
+119,Unregularized,Area,9.657941445864328
+119,Unregularized,Perimeter,2.9448033377869285
+119,Unregularized,Major_Axis_Length,-3.6320602054884583
+119,Unregularized,Minor_Axis_Length,3.44972892209999
+119,Unregularized,Eccentricity,1.1705478066394344
+119,Unregularized,Convex_Area,-16.70974687671129
+119,Unregularized,Extent,0.05843416809882419
+119,L2 (Ridge),Area,8.184762464465887
+119,L2 (Ridge),Perimeter,2.374209004672074
+119,L2 (Ridge),Major_Axis_Length,-3.1840810486512936
+119,L2 (Ridge),Minor_Axis_Length,3.3927051085710724
+119,L2 (Ridge),Eccentricity,1.06779245659208
+119,L2 (Ridge),Convex_Area,-14.993055324892712
+119,L2 (Ridge),Extent,0.04978261578493566
+119,L1 (Lasso),Area,0.0
+119,L1 (Lasso),Perimeter,-0.13354260513017222
+119,L1 (Lasso),Major_Axis_Length,0.0
+119,L1 (Lasso),Minor_Axis_Length,3.1111031197390364
+119,L1 (Lasso),Eccentricity,0.0
+119,L1 (Lasso),Convex_Area,-6.616411965369603
+119,L1 (Lasso),Extent,0.009068499831949826
+120,Unregularized,Area,11.158595741000116
+120,Unregularized,Perimeter,3.415351738273887
+120,Unregularized,Major_Axis_Length,-6.272976438184331
+120,Unregularized,Minor_Axis_Length,1.7910354455209745
+120,Unregularized,Eccentricity,1.281612811247425
+120,Unregularized,Convex_Area,-14.968673469135998
+120,Unregularized,Extent,0.07536937689446781
+120,L2 (Ridge),Area,9.285016227234397
+120,L2 (Ridge),Perimeter,2.644304296139418
+120,L2 (Ridge),Major_Axis_Length,-5.446839068919886
+120,L2 (Ridge),Minor_Axis_Length,1.9395968675857327
+120,L2 (Ridge),Eccentricity,1.1807475374312875
+120,L2 (Ridge),Convex_Area,-13.163875661768119
+120,L2 (Ridge),Extent,0.06337783558616128
+120,L1 (Lasso),Area,0.0
+120,L1 (Lasso),Perimeter,-0.7638608371553514
+120,L1 (Lasso),Major_Axis_Length,-1.1998003565059765
+120,L1 (Lasso),Minor_Axis_Length,1.9439042451241146
+120,L1 (Lasso),Eccentricity,0.0
+120,L1 (Lasso),Convex_Area,-3.979245678563893
+120,L1 (Lasso),Extent,0.007217984085097238
+121,Unregularized,Area,17.35529648016188
+121,Unregularized,Perimeter,5.023573382107025
+121,Unregularized,Major_Axis_Length,-3.551780121812467
+121,Unregularized,Minor_Axis_Length,-2.229228607779631
+121,Unregularized,Eccentricity,-3.6796202466802552
+121,Unregularized,Convex_Area,-20.67111055685679
+121,Unregularized,Extent,0.08909015697363606
+121,L2 (Ridge),Area,14.60847828305467
+121,L2 (Ridge),Perimeter,3.994814906442139
+121,L2 (Ridge),Major_Axis_Length,-2.653499162453945
+121,L2 (Ridge),Minor_Axis_Length,-1.8672994928535342
+121,L2 (Ridge),Eccentricity,-3.579700490312402
+121,L2 (Ridge),Convex_Area,-18.017921601047675
+121,L2 (Ridge),Extent,0.0743552240704339
+121,L1 (Lasso),Area,3.2515133468334336
+121,L1 (Lasso),Perimeter,0.0
+121,L1 (Lasso),Major_Axis_Length,0.0
+121,L1 (Lasso),Minor_Axis_Length,0.0
+121,L1 (Lasso),Eccentricity,-2.474866305665907
+121,L1 (Lasso),Convex_Area,-6.955633065634676
+121,L1 (Lasso),Extent,0.014188582306366371
+122,Unregularized,Area,9.001116353837725
+122,Unregularized,Perimeter,3.379114268419039
+122,Unregularized,Major_Axis_Length,-0.5408567388802616
+122,Unregularized,Minor_Axis_Length,1.5959819902347128
+122,Unregularized,Eccentricity,-1.5616254657226536
+122,Unregularized,Convex_Area,-16.675338257611315
+122,Unregularized,Extent,0.147751239766516
+122,L2 (Ridge),Area,7.524062135504133
+122,L2 (Ridge),Perimeter,2.784332495827032
+122,L2 (Ridge),Major_Axis_Length,-0.14644427319793965
+122,L2 (Ridge),Minor_Axis_Length,1.6226670870174125
+122,L2 (Ridge),Eccentricity,-1.5836574065102944
+122,L2 (Ridge),Convex_Area,-14.977056718753802
+122,L2 (Ridge),Extent,0.13897388919512968
+122,L1 (Lasso),Area,0.0
+122,L1 (Lasso),Perimeter,0.0
+122,L1 (Lasso),Major_Axis_Length,0.0
+122,L1 (Lasso),Minor_Axis_Length,1.1421180654922483
+122,L1 (Lasso),Eccentricity,-1.2644021853448488
+122,L1 (Lasso),Convex_Area,-4.591352763706743
+122,L1 (Lasso),Extent,0.09670794688093853
+123,Unregularized,Area,9.158306536783192
+123,Unregularized,Perimeter,2.11939239324482
+123,Unregularized,Major_Axis_Length,1.4265470709484624
+123,Unregularized,Minor_Axis_Length,1.1482328768878163
+123,Unregularized,Eccentricity,-2.477536282503071
+123,Unregularized,Convex_Area,-16.832416203180177
+123,Unregularized,Extent,0.04634261822812244
+123,L2 (Ridge),Area,7.810436119600835
+123,L2 (Ridge),Perimeter,1.6378622865900925
+123,L2 (Ridge),Major_Axis_Length,1.6638597543645903
+123,L2 (Ridge),Minor_Axis_Length,1.2016789678346251
+123,L2 (Ridge),Eccentricity,-2.4270346135888308
+123,L2 (Ridge),Convex_Area,-15.277775548286273
+123,L2 (Ridge),Extent,0.04170198818007868
+123,L1 (Lasso),Area,1.9572184670730666
+123,L1 (Lasso),Perimeter,0.0
+123,L1 (Lasso),Major_Axis_Length,0.0
+123,L1 (Lasso),Minor_Axis_Length,0.4142178988199764
+123,L1 (Lasso),Eccentricity,-1.6949467013302641
+123,L1 (Lasso),Convex_Area,-5.929466374524586
+123,L1 (Lasso),Extent,0.02962575575956136
+124,Unregularized,Area,8.952541225810865
+124,Unregularized,Perimeter,3.641014934754555
+124,Unregularized,Major_Axis_Length,-1.6817049958623858
+124,Unregularized,Minor_Axis_Length,2.817588042323464
+124,Unregularized,Eccentricity,-0.27525036786137924
+124,Unregularized,Convex_Area,-17.811182379951717
+124,Unregularized,Extent,0.25099436055635715
+124,L2 (Ridge),Area,7.429330553712646
+124,L2 (Ridge),Perimeter,3.056616931149249
+124,L2 (Ridge),Major_Axis_Length,-1.3458026693598515
+124,L2 (Ridge),Minor_Axis_Length,2.7929854751831997
+124,L2 (Ridge),Eccentricity,-0.2992760625547456
+124,L2 (Ridge),Convex_Area,-15.978535162945034
+124,L2 (Ridge),Extent,0.23947857972610348
+124,L1 (Lasso),Area,0.0
+124,L1 (Lasso),Perimeter,0.0
+124,L1 (Lasso),Major_Axis_Length,0.0
+124,L1 (Lasso),Minor_Axis_Length,2.2751005711464503
+124,L1 (Lasso),Eccentricity,-0.5053509323974956
+124,L1 (Lasso),Convex_Area,-6.273031383165999
+124,L1 (Lasso),Extent,0.16851628780329808
+125,Unregularized,Area,12.899888713500232
+125,Unregularized,Perimeter,4.941321045818382
+125,Unregularized,Major_Axis_Length,-5.803332025055901
+125,Unregularized,Minor_Axis_Length,1.4584367555336675
+125,Unregularized,Eccentricity,0.23067424399084854
+125,Unregularized,Convex_Area,-17.911492535257327
+125,Unregularized,Extent,0.17993300189640957
+125,L2 (Ridge),Area,10.537064302890352
+125,L2 (Ridge),Perimeter,4.018866647139219
+125,L2 (Ridge),Major_Axis_Length,-4.878178048454419
+125,L2 (Ridge),Minor_Axis_Length,1.6706739898057525
+125,L2 (Ridge),Eccentricity,0.1742914165738091
+125,L2 (Ridge),Convex_Area,-15.612043004189019
+125,L2 (Ridge),Extent,0.16461592569244185
+125,L1 (Lasso),Area,0.0
+125,L1 (Lasso),Perimeter,0.0
+125,L1 (Lasso),Major_Axis_Length,-0.32447087308129285
+125,L1 (Lasso),Minor_Axis_Length,2.194085695765393
+125,L1 (Lasso),Eccentricity,-0.6318897714282933
+125,L1 (Lasso),Convex_Area,-5.373373292408818
+125,L1 (Lasso),Extent,0.09225153967113417
+126,Unregularized,Area,15.081280807418256
+126,Unregularized,Perimeter,4.4148918405006405
+126,Unregularized,Major_Axis_Length,-3.7051416109123188
+126,Unregularized,Minor_Axis_Length,-0.06510986436002804
+126,Unregularized,Eccentricity,-1.6982829223408507
+126,Unregularized,Convex_Area,-19.857112515688613
+126,Unregularized,Extent,0.0569053378606072
+126,L2 (Ridge),Area,12.451600788641995
+126,L2 (Ridge),Perimeter,3.387694722640504
+126,L2 (Ridge),Major_Axis_Length,-2.781797843011259
+126,L2 (Ridge),Minor_Axis_Length,0.19157437657329948
+126,L2 (Ridge),Eccentricity,-1.6858536090677385
+126,L2 (Ridge),Convex_Area,-17.24469609044308
+126,L2 (Ridge),Extent,0.04846396367960624
+126,L1 (Lasso),Area,2.1865092628725704
+126,L1 (Lasso),Perimeter,0.0
+126,L1 (Lasso),Major_Axis_Length,0.0
+126,L1 (Lasso),Minor_Axis_Length,0.5707761133060546
+126,L1 (Lasso),Eccentricity,-1.8582715438046893
+126,L1 (Lasso),Convex_Area,-6.398939239405413
+126,L1 (Lasso),Extent,0.02654068407545483
+127,Unregularized,Area,9.280455869751178
+127,Unregularized,Perimeter,2.2269127437299083
+127,Unregularized,Major_Axis_Length,-3.7455523022065873
+127,Unregularized,Minor_Axis_Length,2.0450996784171105
+127,Unregularized,Eccentricity,0.4037168696134529
+127,Unregularized,Convex_Area,-14.195550991777404
+127,Unregularized,Extent,-0.03613730118078348
+127,L2 (Ridge),Area,7.564373257225928
+127,L2 (Ridge),Perimeter,1.5491894612510517
+127,L2 (Ridge),Major_Axis_Length,-3.1201214413143736
+127,L2 (Ridge),Minor_Axis_Length,2.1313332039420976
+127,L2 (Ridge),Eccentricity,0.34226316516987454
+127,L2 (Ridge),Convex_Area,-12.42708219771783
+127,L2 (Ridge),Extent,-0.04496418680247721
+127,L1 (Lasso),Area,0.0
+127,L1 (Lasso),Perimeter,-1.0727201034338716
+127,L1 (Lasso),Major_Axis_Length,-0.26633437186608155
+127,L1 (Lasso),Minor_Axis_Length,1.6885351167450573
+127,L1 (Lasso),Eccentricity,-0.637342810432532
+127,L1 (Lasso),Convex_Area,-4.1695657400638675
+127,L1 (Lasso),Extent,-0.06910420643384232
+128,Unregularized,Area,7.332304200398838
+128,Unregularized,Perimeter,3.6482864668981048
+128,Unregularized,Major_Axis_Length,-1.402050442194226
+128,Unregularized,Minor_Axis_Length,4.417331051821868
+128,Unregularized,Eccentricity,0.5621682446060534
+128,Unregularized,Convex_Area,-17.786742284493634
+128,Unregularized,Extent,-0.016083123655972777
+128,L2 (Ridge),Area,5.635450295644287
+128,L2 (Ridge),Perimeter,2.927409143718266
+128,L2 (Ridge),Major_Axis_Length,-0.88413324686502
+128,L2 (Ridge),Minor_Axis_Length,4.339120359654489
+128,L2 (Ridge),Eccentricity,0.4453160570105623
+128,L2 (Ridge),Convex_Area,-15.744229023052993
+128,L2 (Ridge),Extent,-0.02550184345893702
+128,L1 (Lasso),Area,0.0
+128,L1 (Lasso),Perimeter,0.0
+128,L1 (Lasso),Major_Axis_Length,0.0
+128,L1 (Lasso),Minor_Axis_Length,2.9778973071297874
+128,L1 (Lasso),Eccentricity,-0.15792468907502338
+128,L1 (Lasso),Convex_Area,-6.739753393209242
+128,L1 (Lasso),Extent,-0.05781688933957474
+129,Unregularized,Area,11.51578808427462
+129,Unregularized,Perimeter,3.014368423776323
+129,Unregularized,Major_Axis_Length,-4.173518243261671
+129,Unregularized,Minor_Axis_Length,0.5334468538621904
+129,Unregularized,Eccentricity,-0.49289193437287987
+129,Unregularized,Convex_Area,-15.077271276661058
+129,Unregularized,Extent,0.1430120216741235
+129,L2 (Ridge),Area,9.74064822235183
+129,L2 (Ridge),Perimeter,2.3872456711246546
+129,L2 (Ridge),Major_Axis_Length,-3.540464891550154
+129,L2 (Ridge),Minor_Axis_Length,0.7301488198325772
+129,L2 (Ridge),Eccentricity,-0.5025163294623983
+129,L2 (Ridge),Convex_Area,-13.409794027070236
+129,L2 (Ridge),Extent,0.1322425585798957
+129,L1 (Lasso),Area,0.0
+129,L1 (Lasso),Perimeter,-0.41097135443446237
+129,L1 (Lasso),Major_Axis_Length,0.0
+129,L1 (Lasso),Minor_Axis_Length,1.3556215212823028
+129,L1 (Lasso),Eccentricity,-1.0717068356005783
+129,L1 (Lasso),Convex_Area,-4.441107229534543
+129,L1 (Lasso),Extent,0.0834336477545092
+130,Unregularized,Area,5.235475734872138
+130,Unregularized,Perimeter,3.84414404899373
+130,Unregularized,Major_Axis_Length,-2.0537218617048616
+130,Unregularized,Minor_Axis_Length,4.890553292016185
+130,Unregularized,Eccentricity,1.027145662009689
+130,Unregularized,Convex_Area,-15.950989750864245
+130,Unregularized,Extent,0.23466364895574615
+130,L2 (Ridge),Area,3.884678126150751
+130,L2 (Ridge),Perimeter,3.2522125341725463
+130,L2 (Ridge),Major_Axis_Length,-1.6465186917445211
+130,L2 (Ridge),Minor_Axis_Length,4.715857321050157
+130,L2 (Ridge),Eccentricity,0.8645569111691083
+130,L2 (Ridge),Convex_Area,-14.188238851133072
+130,L2 (Ridge),Extent,0.2238879762013378
+130,L1 (Lasso),Area,0.0
+130,L1 (Lasso),Perimeter,0.0
+130,L1 (Lasso),Major_Axis_Length,0.0
+130,L1 (Lasso),Minor_Axis_Length,2.430949852714315
+130,L1 (Lasso),Eccentricity,-0.6540825046209384
+130,L1 (Lasso),Convex_Area,-6.233470870707204
+130,L1 (Lasso),Extent,0.14841539242731316
+131,Unregularized,Area,10.273348379507945
+131,Unregularized,Perimeter,3.7304683306149724
+131,Unregularized,Major_Axis_Length,-1.3194024626621632
+131,Unregularized,Minor_Axis_Length,2.1664221779165547
+131,Unregularized,Eccentricity,-0.9589539355387858
+131,Unregularized,Convex_Area,-18.331613617537286
+131,Unregularized,Extent,0.06701876028435556
+131,L2 (Ridge),Area,8.553034143146558
+131,L2 (Ridge),Perimeter,3.100249572877897
+131,L2 (Ridge),Major_Axis_Length,-0.8592938378414482
+131,L2 (Ridge),Minor_Axis_Length,2.1987883940693163
+131,L2 (Ridge),Eccentricity,-0.9902513544753639
+131,L2 (Ridge),Convex_Area,-16.413284355111728
+131,L2 (Ridge),Extent,0.06201467242982941
+131,L1 (Lasso),Area,0.0
+131,L1 (Lasso),Perimeter,0.0
+131,L1 (Lasso),Major_Axis_Length,0.0
+131,L1 (Lasso),Minor_Axis_Length,1.9392784676361932
+131,L1 (Lasso),Eccentricity,-0.7682924147177209
+131,L1 (Lasso),Convex_Area,-5.463022923357941
+131,L1 (Lasso),Extent,0.03246453965777545
+132,Unregularized,Area,13.706643183035975
+132,Unregularized,Perimeter,5.521698573382347
+132,Unregularized,Major_Axis_Length,-3.5004177744424205
+132,Unregularized,Minor_Axis_Length,2.926852475172748
+132,Unregularized,Eccentricity,0.15052099949416506
+132,Unregularized,Convex_Area,-22.610223737939588
+132,Unregularized,Extent,0.16987234613715885
+132,L2 (Ridge),Area,11.221371289007344
+132,L2 (Ridge),Perimeter,4.563054208864716
+132,L2 (Ridge),Major_Axis_Length,-2.724111244298846
+132,L2 (Ridge),Minor_Axis_Length,3.0282469995717487
+132,L2 (Ridge),Eccentricity,0.0959714957671285
+132,L2 (Ridge),Convex_Area,-19.92957276982469
+132,L2 (Ridge),Extent,0.1528922138384879
+132,L1 (Lasso),Area,0.0
+132,L1 (Lasso),Perimeter,0.13192471506685843
+132,L1 (Lasso),Major_Axis_Length,0.0
+132,L1 (Lasso),Minor_Axis_Length,3.156300336991816
+132,L1 (Lasso),Eccentricity,0.0
+132,L1 (Lasso),Convex_Area,-6.889824064027359
+132,L1 (Lasso),Extent,0.06730951896273106
+133,Unregularized,Area,9.007331555072502
+133,Unregularized,Perimeter,3.340346305256612
+133,Unregularized,Major_Axis_Length,0.6911208800125559
+133,Unregularized,Minor_Axis_Length,1.131496613165644
+133,Unregularized,Eccentricity,-2.514468019856088
+133,Unregularized,Convex_Area,-17.375367214539274
+133,Unregularized,Extent,0.10206030006945517
+133,L2 (Ridge),Area,7.585958323357409
+133,L2 (Ridge),Perimeter,2.8416142056629274
+133,L2 (Ridge),Major_Axis_Length,0.9006708511648766
+133,L2 (Ridge),Minor_Axis_Length,1.1035757209483605
+133,L2 (Ridge),Eccentricity,-2.506282775964779
+133,L2 (Ridge),Convex_Area,-15.630125032911671
+133,L2 (Ridge),Extent,0.09440198880673342
+133,L1 (Lasso),Area,0.0
+133,L1 (Lasso),Perimeter,0.0
+133,L1 (Lasso),Major_Axis_Length,0.0
+133,L1 (Lasso),Minor_Axis_Length,0.13758038350680427
+133,L1 (Lasso),Eccentricity,-2.0235994547601046
+133,L1 (Lasso),Convex_Area,-3.862535717677765
+133,L1 (Lasso),Extent,0.044555526294957785
+134,Unregularized,Area,14.111799529281344
+134,Unregularized,Perimeter,4.868850623861432
+134,Unregularized,Major_Axis_Length,-4.701806934145144
+134,Unregularized,Minor_Axis_Length,0.33042139385634656
+134,Unregularized,Eccentricity,-0.9717880576484889
+134,Unregularized,Convex_Area,-18.823167646743148
+134,Unregularized,Extent,0.26904735261445945
+134,L2 (Ridge),Area,11.593185885565124
+134,L2 (Ridge),Perimeter,3.88836218399099
+134,L2 (Ridge),Major_Axis_Length,-3.7214812864570943
+134,L2 (Ridge),Minor_Axis_Length,0.5885283954598229
+134,L2 (Ridge),Eccentricity,-1.006087423751862
+134,L2 (Ridge),Convex_Area,-16.40819239621773
+134,L2 (Ridge),Extent,0.25461188309759536
+134,L1 (Lasso),Area,0.478583184141487
+134,L1 (Lasso),Perimeter,0.0
+134,L1 (Lasso),Major_Axis_Length,0.0
+134,L1 (Lasso),Minor_Axis_Length,1.186153589368015
+134,L1 (Lasso),Eccentricity,-1.3793394785019861
+134,L1 (Lasso),Convex_Area,-5.181243379469634
+134,L1 (Lasso),Extent,0.19854886683641795
+135,Unregularized,Area,14.169921094380165
+135,Unregularized,Perimeter,4.252978165688471
+135,Unregularized,Major_Axis_Length,-4.929372514887392
+135,Unregularized,Minor_Axis_Length,0.8880553110251559
+135,Unregularized,Eccentricity,-0.2280777530836104
+135,Unregularized,Convex_Area,-18.819369461550846
+135,Unregularized,Extent,0.07365333988554576
+135,L2 (Ridge),Area,12.010427967033571
+135,L2 (Ridge),Perimeter,3.4993088845391167
+135,L2 (Ridge),Major_Axis_Length,-4.218653173030074
+135,L2 (Ridge),Minor_Axis_Length,1.089817907786619
+135,L2 (Ridge),Eccentricity,-0.23503358532034702
+135,L2 (Ridge),Convex_Area,-16.71031969803579
+135,L2 (Ridge),Extent,0.06415101549738288
+135,L1 (Lasso),Area,0.9438138886368892
+135,L1 (Lasso),Perimeter,0.0
+135,L1 (Lasso),Major_Axis_Length,0.0
+135,L1 (Lasso),Minor_Axis_Length,2.039613074912236
+135,L1 (Lasso),Eccentricity,-0.7242647295606942
+135,L1 (Lasso),Convex_Area,-6.6119950360953705
+135,L1 (Lasso),Extent,0.017185298652181723
+136,Unregularized,Area,13.491078295675216
+136,Unregularized,Perimeter,4.0379355970663955
+136,Unregularized,Major_Axis_Length,-4.331576094761405
+136,Unregularized,Minor_Axis_Length,-0.8445315625222328
+136,Unregularized,Eccentricity,-1.5656590670586694
+136,Unregularized,Convex_Area,-16.411134961114175
+136,Unregularized,Extent,0.16944017325324218
+136,L2 (Ridge),Area,11.623994772796838
+136,L2 (Ridge),Perimeter,3.3663526466021496
+136,L2 (Ridge),Major_Axis_Length,-3.653248312387616
+136,L2 (Ridge),Minor_Axis_Length,-0.6075870926888498
+136,L2 (Ridge),Eccentricity,-1.553479874098704
+136,L2 (Ridge),Convex_Area,-14.675085048153024
+136,L2 (Ridge),Extent,0.15835009059519925
+136,L1 (Lasso),Area,1.6815932531237792
+136,L1 (Lasso),Perimeter,0.0
+136,L1 (Lasso),Major_Axis_Length,0.0
+136,L1 (Lasso),Minor_Axis_Length,0.12427974340076567
+136,L1 (Lasso),Eccentricity,-1.9676068608282067
+136,L1 (Lasso),Convex_Area,-5.143796986925958
+136,L1 (Lasso),Extent,0.09528608876535341
+137,Unregularized,Area,8.231346041833016
+137,Unregularized,Perimeter,3.538210955714027
+137,Unregularized,Major_Axis_Length,-2.8303046837370616
+137,Unregularized,Minor_Axis_Length,4.397595271371077
+137,Unregularized,Eccentricity,1.3106743505969611
+137,Unregularized,Convex_Area,-17.304720344222076
+137,Unregularized,Extent,0.1035284679775675
+137,L2 (Ridge),Area,6.590028614901811
+137,L2 (Ridge),Perimeter,2.9059399891144064
+137,L2 (Ridge),Major_Axis_Length,-2.3133611727599166
+137,L2 (Ridge),Minor_Axis_Length,4.373460918329955
+137,L2 (Ridge),Eccentricity,1.2068158714915904
+137,L2 (Ridge),Convex_Area,-15.450604370336439
+137,L2 (Ridge),Extent,0.09465794382744933
+137,L1 (Lasso),Area,0.0
+137,L1 (Lasso),Perimeter,0.0
+137,L1 (Lasso),Major_Axis_Length,0.0
+137,L1 (Lasso),Minor_Axis_Length,3.175537374162515
+137,L1 (Lasso),Eccentricity,0.0
+137,L1 (Lasso),Convex_Area,-6.754478913388815
+137,L1 (Lasso),Extent,0.04337595654582866
+138,Unregularized,Area,11.246961455873565
+138,Unregularized,Perimeter,1.3395455214671932
+138,Unregularized,Major_Axis_Length,-4.686395105618497
+138,Unregularized,Minor_Axis_Length,-0.12007308853046496
+138,Unregularized,Eccentricity,-0.2935856405723585
+138,Unregularized,Convex_Area,-12.35375491643313
+138,Unregularized,Extent,0.021897280087327164
+138,L2 (Ridge),Area,9.678967248899081
+138,L2 (Ridge),Perimeter,0.805297323132991
+138,L2 (Ridge),Major_Axis_Length,-4.056801658441355
+138,L2 (Ridge),Minor_Axis_Length,0.14328589531239547
+138,L2 (Ridge),Eccentricity,-0.27986016558639454
+138,L2 (Ridge),Convex_Area,-11.039141353583316
+138,L2 (Ridge),Extent,0.01676743294211951
+138,L1 (Lasso),Area,0.0
+138,L1 (Lasso),Perimeter,-2.1489969000447418
+138,L1 (Lasso),Major_Axis_Length,-0.12932791703665913
+138,L1 (Lasso),Minor_Axis_Length,1.0005162822167442
+138,L1 (Lasso),Eccentricity,-0.8321673083342495
+138,L1 (Lasso),Convex_Area,-2.4962654399901205
+138,L1 (Lasso),Extent,0.0
+139,Unregularized,Area,12.662773260354944
+139,Unregularized,Perimeter,4.569270461656895
+139,Unregularized,Major_Axis_Length,-1.7339886589538676
+139,Unregularized,Minor_Axis_Length,0.16513938685430837
+139,Unregularized,Eccentricity,-2.459865335737263
+139,Unregularized,Convex_Area,-19.056328501766668
+139,Unregularized,Extent,0.22137637283441305
+139,L2 (Ridge),Area,10.655704875766347
+139,L2 (Ridge),Perimeter,3.853731158763633
+139,L2 (Ridge),Major_Axis_Length,-1.2144625172246293
+139,L2 (Ridge),Minor_Axis_Length,0.3002362233658266
+139,L2 (Ridge),Eccentricity,-2.427026010904571
+139,L2 (Ridge),Convex_Area,-16.920663884596646
+139,L2 (Ridge),Extent,0.21242646568915494
+139,L1 (Lasso),Area,0.47342401216482166
+139,L1 (Lasso),Perimeter,0.0
+139,L1 (Lasso),Major_Axis_Length,0.0
+139,L1 (Lasso),Minor_Axis_Length,0.3921784984508539
+139,L1 (Lasso),Eccentricity,-1.9319272037751853
+139,L1 (Lasso),Convex_Area,-4.290756053497718
+139,L1 (Lasso),Extent,0.1609270213883454
+140,Unregularized,Area,11.207622638898664
+140,Unregularized,Perimeter,3.6280701793497703
+140,Unregularized,Major_Axis_Length,-0.8830503237634176
+140,Unregularized,Minor_Axis_Length,-0.622128141582525
+140,Unregularized,Eccentricity,-3.174052191606661
+140,Unregularized,Convex_Area,-16.775875438116007
+140,Unregularized,Extent,0.2118452667791014
+140,L2 (Ridge),Area,9.338648205754554
+140,L2 (Ridge),Perimeter,2.8921692975184543
+140,L2 (Ridge),Major_Axis_Length,-0.3339872812748976
+140,L2 (Ridge),Minor_Axis_Length,-0.38710645658705295
+140,L2 (Ridge),Eccentricity,-3.082554537659344
+140,L2 (Ridge),Convex_Area,-14.89445234833733
+140,L2 (Ridge),Extent,0.1983459194107085
+140,L1 (Lasso),Area,0.8176245156721571
+140,L1 (Lasso),Perimeter,0.0
+140,L1 (Lasso),Major_Axis_Length,0.0
+140,L1 (Lasso),Minor_Axis_Length,0.0
+140,L1 (Lasso),Eccentricity,-2.2254092261240714
+140,L1 (Lasso),Convex_Area,-4.459559431553328
+140,L1 (Lasso),Extent,0.1397205879145238
+141,Unregularized,Area,6.209714130638445
+141,Unregularized,Perimeter,2.32137047151393
+141,Unregularized,Major_Axis_Length,-0.07182640055136237
+141,Unregularized,Minor_Axis_Length,2.9903846850350706
+141,Unregularized,Eccentricity,-0.5629069980557403
+141,Unregularized,Convex_Area,-14.72548222488899
+141,Unregularized,Extent,-0.14340392734940022
+141,L2 (Ridge),Area,5.083193764165423
+141,L2 (Ridge),Perimeter,1.8907852561000411
+141,L2 (Ridge),Major_Axis_Length,0.17507017573007427
+141,L2 (Ridge),Minor_Axis_Length,2.929615774008949
+141,L2 (Ridge),Eccentricity,-0.609404719511023
+141,L2 (Ridge),Convex_Area,-13.33138272676399
+141,L2 (Ridge),Extent,-0.14674391876607806
+141,L1 (Lasso),Area,0.0
+141,L1 (Lasso),Perimeter,0.0
+141,L1 (Lasso),Major_Axis_Length,0.0
+141,L1 (Lasso),Minor_Axis_Length,1.7852981657412323
+141,L1 (Lasso),Eccentricity,-0.7954198901180854
+141,L1 (Lasso),Convex_Area,-5.258037123450922
+141,L1 (Lasso),Extent,-0.15088520236846442
+142,Unregularized,Area,14.55124583780564
+142,Unregularized,Perimeter,4.993766225944951
+142,Unregularized,Major_Axis_Length,-4.017881008474875
+142,Unregularized,Minor_Axis_Length,1.073753178898972
+142,Unregularized,Eccentricity,-0.7806700988492435
+142,Unregularized,Convex_Area,-20.73145414877027
+142,Unregularized,Extent,-0.0004221050117869289
+142,L2 (Ridge),Area,11.960249589891621
+142,L2 (Ridge),Perimeter,3.9983771037656077
+142,L2 (Ridge),Major_Axis_Length,-3.162037971242087
+142,L2 (Ridge),Minor_Axis_Length,1.2355979357795774
+142,L2 (Ridge),Eccentricity,-0.8220570601338915
+142,L2 (Ridge),Convex_Area,-18.03905574971565
+142,L2 (Ridge),Extent,-0.01142728114007199
+142,L1 (Lasso),Area,0.678524683751935
+142,L1 (Lasso),Perimeter,0.0
+142,L1 (Lasso),Major_Axis_Length,0.0
+142,L1 (Lasso),Minor_Axis_Length,1.6106219097204348
+142,L1 (Lasso),Eccentricity,-1.0714319340482854
+142,L1 (Lasso),Convex_Area,-5.916717698427313
+142,L1 (Lasso),Extent,-0.04658982558642707
+143,Unregularized,Area,11.678503156557603
+143,Unregularized,Perimeter,3.5449528400367933
+143,Unregularized,Major_Axis_Length,-4.9141100309832595
+143,Unregularized,Minor_Axis_Length,0.6540917242024452
+143,Unregularized,Eccentricity,-0.06842191129921109
+143,Unregularized,Convex_Area,-15.23063757856052
+143,Unregularized,Extent,0.18913506582053072
+143,L2 (Ridge),Area,10.068985014656045
+143,L2 (Ridge),Perimeter,2.9846216906067573
+143,L2 (Ridge),Major_Axis_Length,-4.31889466564358
+143,L2 (Ridge),Minor_Axis_Length,0.8544101643073312
+143,L2 (Ridge),Eccentricity,-0.07585647506023593
+143,L2 (Ridge),Convex_Area,-13.760727912663352
+143,L2 (Ridge),Extent,0.17950997955005757
+143,L1 (Lasso),Area,0.07367339596675981
+143,L1 (Lasso),Perimeter,0.0
+143,L1 (Lasso),Major_Axis_Length,-0.32495684171920075
+143,L1 (Lasso),Minor_Axis_Length,1.9118522962917506
+143,L1 (Lasso),Eccentricity,-0.5254081706834496
+143,L1 (Lasso),Convex_Area,-5.139215800357986
+143,L1 (Lasso),Extent,0.12626562187526516
+144,Unregularized,Area,15.28134931422602
+144,Unregularized,Perimeter,4.546776861740576
+144,Unregularized,Major_Axis_Length,-4.645908401983526
+144,Unregularized,Minor_Axis_Length,-0.5148409957206072
+144,Unregularized,Eccentricity,-1.5856387787539317
+144,Unregularized,Convex_Area,-19.037375165407873
+144,Unregularized,Extent,0.15955383866435485
+144,L2 (Ridge),Area,12.790963098268913
+144,L2 (Ridge),Perimeter,3.5664235659127956
+144,L2 (Ridge),Major_Axis_Length,-3.665523034719464
+144,L2 (Ridge),Minor_Axis_Length,-0.2400742512488353
+144,L2 (Ridge),Eccentricity,-1.6156166735164765
+144,L2 (Ridge),Convex_Area,-16.670029831047202
+144,L2 (Ridge),Extent,0.14311774669419794
+144,L1 (Lasso),Area,2.490802282996267
+144,L1 (Lasso),Perimeter,0.0
+144,L1 (Lasso),Major_Axis_Length,0.0
+144,L1 (Lasso),Minor_Axis_Length,0.0
+144,L1 (Lasso),Eccentricity,-2.3249271190947502
+144,L1 (Lasso),Convex_Area,-6.147301494210367
+144,L1 (Lasso),Extent,0.0762051784846324
+145,Unregularized,Area,7.00415489074064
+145,Unregularized,Perimeter,2.715681318987382
+145,Unregularized,Major_Axis_Length,-0.1902612445200192
+145,Unregularized,Minor_Axis_Length,3.1129302905899654
+145,Unregularized,Eccentricity,-0.5350307128559278
+145,Unregularized,Convex_Area,-15.834175342223588
+145,Unregularized,Extent,-0.05712045802862643
+145,L2 (Ridge),Area,5.845272215236367
+145,L2 (Ridge),Perimeter,2.2849814183705814
+145,L2 (Ridge),Major_Axis_Length,0.04831094891162404
+145,L2 (Ridge),Minor_Axis_Length,3.043268278919396
+145,L2 (Ridge),Eccentricity,-0.5850565783389313
+145,L2 (Ridge),Convex_Area,-14.3927010235772
+145,L2 (Ridge),Extent,-0.061001083626995446
+145,L1 (Lasso),Area,0.0
+145,L1 (Lasso),Perimeter,0.0
+145,L1 (Lasso),Major_Axis_Length,0.0
+145,L1 (Lasso),Minor_Axis_Length,2.208806744826
+145,L1 (Lasso),Eccentricity,-0.5377018335915282
+145,L1 (Lasso),Convex_Area,-5.634683451650164
+145,L1 (Lasso),Extent,-0.07253299817107522
+146,Unregularized,Area,7.359692495781203
+146,Unregularized,Perimeter,1.329894737724638
+146,Unregularized,Major_Axis_Length,-2.4621063410785524
+146,Unregularized,Minor_Axis_Length,2.8598247908916616
+146,Unregularized,Eccentricity,0.7291938843093345
+146,Unregularized,Convex_Area,-13.21294932230989
+146,Unregularized,Extent,0.15462736533860846
+146,L2 (Ridge),Area,6.1165203911304244
+146,L2 (Ridge),Perimeter,0.8533713096668091
+146,L2 (Ridge),Major_Axis_Length,-2.0607215660800073
+146,L2 (Ridge),Minor_Axis_Length,2.894846192033543
+146,L2 (Ridge),Eccentricity,0.6808425247019956
+146,L2 (Ridge),Convex_Area,-11.875904349937871
+146,L2 (Ridge),Extent,0.14779521382054694
+146,L1 (Lasso),Area,0.0
+146,L1 (Lasso),Perimeter,-1.1608723456179058
+146,L1 (Lasso),Major_Axis_Length,0.0
+146,L1 (Lasso),Minor_Axis_Length,2.432626472665009
+146,L1 (Lasso),Eccentricity,-0.10037533331589696
+146,L1 (Lasso),Convex_Area,-5.00564437295075
+146,L1 (Lasso),Extent,0.11742487303258126
+147,Unregularized,Area,6.412778300653902
+147,Unregularized,Perimeter,2.788225960831027
+147,Unregularized,Major_Axis_Length,-2.413922169460932
+147,Unregularized,Minor_Axis_Length,3.527278110021713
+147,Unregularized,Eccentricity,0.9218486886663056
+147,Unregularized,Convex_Area,-14.293259255077633
+147,Unregularized,Extent,0.12980886697065278
+147,L2 (Ridge),Area,5.189667844930837
+147,L2 (Ridge),Perimeter,2.3066422633980097
+147,L2 (Ridge),Major_Axis_Length,-2.0073924345235157
+147,L2 (Ridge),Minor_Axis_Length,3.525394690710689
+147,L2 (Ridge),Eccentricity,0.8512138928480543
+147,L2 (Ridge),Convex_Area,-12.934437796035295
+147,L2 (Ridge),Extent,0.12096546305373028
+147,L1 (Lasso),Area,0.0
+147,L1 (Lasso),Perimeter,0.0
+147,L1 (Lasso),Major_Axis_Length,0.0
+147,L1 (Lasso),Minor_Axis_Length,2.800570519496316
+147,L1 (Lasso),Eccentricity,-0.019045312293785716
+147,L1 (Lasso),Convex_Area,-6.391072517018671
+147,L1 (Lasso),Extent,0.074003954653985
+148,Unregularized,Area,13.913685815397479
+148,Unregularized,Perimeter,3.3231075962156957
+148,Unregularized,Major_Axis_Length,-6.125989018264826
+148,Unregularized,Minor_Axis_Length,2.194791040065481
+148,Unregularized,Eccentricity,1.3325763071616026
+148,Unregularized,Convex_Area,-18.18072366855044
+148,Unregularized,Extent,0.03062459564738146
+148,L2 (Ridge),Area,11.752414684381097
+148,L2 (Ridge),Perimeter,2.538767666057994
+148,L2 (Ridge),Major_Axis_Length,-5.301577054424397
+148,L2 (Ridge),Minor_Axis_Length,2.3202337929506007
+148,L2 (Ridge),Eccentricity,1.2268695699266026
+148,L2 (Ridge),Convex_Area,-16.039375851257986
+148,L2 (Ridge),Extent,0.021022628092517655
+148,L1 (Lasso),Area,1.3182930475082058
+148,L1 (Lasso),Perimeter,-0.5997501464342271
+148,L1 (Lasso),Major_Axis_Length,-0.7391811822752917
+148,L1 (Lasso),Minor_Axis_Length,2.5769508845969678
+148,L1 (Lasso),Eccentricity,0.0
+148,L1 (Lasso),Convex_Area,-6.376932226511151
+148,L1 (Lasso),Extent,-0.004189430309445257
+149,Unregularized,Area,13.837143886141513
+149,Unregularized,Perimeter,4.486422716124541
+149,Unregularized,Major_Axis_Length,-3.763636567925932
+149,Unregularized,Minor_Axis_Length,0.6252105146760142
+149,Unregularized,Eccentricity,-1.1510827918920967
+149,Unregularized,Convex_Area,-19.18719029440797
+149,Unregularized,Extent,0.06265382966202739
+149,L2 (Ridge),Area,11.632238286065775
+149,L2 (Ridge),Perimeter,3.7050360308547505
+149,L2 (Ridge),Major_Axis_Length,-3.0108159043654763
+149,L2 (Ridge),Minor_Axis_Length,0.8247732127413147
+149,L2 (Ridge),Eccentricity,-1.1716119354237444
+149,L2 (Ridge),Convex_Area,-17.038242502256924
+149,L2 (Ridge),Extent,0.05344616081677846
+149,L1 (Lasso),Area,0.9644073037249007
+149,L1 (Lasso),Perimeter,0.0
+149,L1 (Lasso),Major_Axis_Length,0.0
+149,L1 (Lasso),Minor_Axis_Length,1.4150840683841268
+149,L1 (Lasso),Eccentricity,-1.264882820020073
+149,L1 (Lasso),Convex_Area,-5.909795761993234
+149,L1 (Lasso),Extent,0.0031699543759908908
+150,Unregularized,Area,11.84312036571625
+150,Unregularized,Perimeter,4.57012530010892
+150,Unregularized,Major_Axis_Length,-2.9091678587714855
+150,Unregularized,Minor_Axis_Length,-0.27133137304287885
+150,Unregularized,Eccentricity,-2.161218939373961
+150,Unregularized,Convex_Area,-17.037382554543996
+150,Unregularized,Extent,0.03986864658882629
+150,L2 (Ridge),Area,9.885830309458438
+150,L2 (Ridge),Perimeter,3.81037086570511
+150,L2 (Ridge),Major_Axis_Length,-2.2132971379799478
+150,L2 (Ridge),Minor_Axis_Length,-0.009048426295160537
+150,L2 (Ridge),Eccentricity,-2.1245085564091446
+150,L2 (Ridge),Convex_Area,-15.169101133506
+150,L2 (Ridge),Extent,0.025693419216487302
+150,L1 (Lasso),Area,0.0
+150,L1 (Lasso),Perimeter,0.0
+150,L1 (Lasso),Major_Axis_Length,0.0
+150,L1 (Lasso),Minor_Axis_Length,0.5303998523588511
+150,L1 (Lasso),Eccentricity,-1.8627199126361997
+150,L1 (Lasso),Convex_Area,-4.061322841577988
+150,L1 (Lasso),Extent,-0.038682770389675034
+151,Unregularized,Area,7.878182990398873
+151,Unregularized,Perimeter,1.660320259590202
+151,Unregularized,Major_Axis_Length,-1.9555338776927575
+151,Unregularized,Minor_Axis_Length,1.7292036429017332
+151,Unregularized,Eccentricity,-0.5762547404084515
+151,Unregularized,Convex_Area,-13.235023816274419
+151,Unregularized,Extent,0.09661554423238805
+151,L2 (Ridge),Area,6.4694205807355
+151,L2 (Ridge),Perimeter,1.1398749924653684
+151,L2 (Ridge),Major_Axis_Length,-1.5188158613623646
+151,L2 (Ridge),Minor_Axis_Length,1.769312320841275
+151,L2 (Ridge),Eccentricity,-0.6301005293785968
+151,L2 (Ridge),Convex_Area,-11.726581833567655
+151,L2 (Ridge),Extent,0.08906116929127528
+151,L1 (Lasso),Area,0.0
+151,L1 (Lasso),Perimeter,-0.9616878254267902
+151,L1 (Lasso),Major_Axis_Length,0.0
+151,L1 (Lasso),Minor_Axis_Length,0.6722510924682624
+151,L1 (Lasso),Eccentricity,-1.573026797295902
+151,L1 (Lasso),Convex_Area,-3.3968291395529517
+151,L1 (Lasso),Extent,0.05838992132712602
+152,Unregularized,Area,9.585206673557677
+152,Unregularized,Perimeter,4.421229111923177
+152,Unregularized,Major_Axis_Length,-2.5996415549279233
+152,Unregularized,Minor_Axis_Length,2.388013601819822
+152,Unregularized,Eccentricity,-0.2428197520211227
+152,Unregularized,Convex_Area,-17.561941338072604
+152,Unregularized,Extent,0.16238737938051548
+152,L2 (Ridge),Area,7.863375191761907
+152,L2 (Ridge),Perimeter,3.784772164959393
+152,L2 (Ridge),Major_Axis_Length,-2.076534266882857
+152,L2 (Ridge),Minor_Axis_Length,2.4753300907426974
+152,L2 (Ridge),Eccentricity,-0.27316689702908825
+152,L2 (Ridge),Convex_Area,-15.738865675308103
+152,L2 (Ridge),Extent,0.15113886460508258
+152,L1 (Lasso),Area,0.0
+152,L1 (Lasso),Perimeter,0.272934982152136
+152,L1 (Lasso),Major_Axis_Length,0.0
+152,L1 (Lasso),Minor_Axis_Length,2.291076411748727
+152,L1 (Lasso),Eccentricity,-0.5160457739354821
+152,L1 (Lasso),Convex_Area,-6.088505037889952
+152,L1 (Lasso),Extent,0.08354320771269341
+153,Unregularized,Area,11.837705856428517
+153,Unregularized,Perimeter,4.3654579950054115
+153,Unregularized,Major_Axis_Length,-2.6030631205909844
+153,Unregularized,Minor_Axis_Length,2.518186443844292
+153,Unregularized,Eccentricity,-0.41505867110134137
+153,Unregularized,Convex_Area,-20.151264818916545
+153,Unregularized,Extent,0.11317520130414352
+153,L2 (Ridge),Area,9.746001048788454
+153,L2 (Ridge),Perimeter,3.554135660911137
+153,L2 (Ridge),Major_Axis_Length,-1.9558852642134428
+153,L2 (Ridge),Minor_Axis_Length,2.599537325952994
+153,L2 (Ridge),Eccentricity,-0.46020762740403337
+153,L2 (Ridge),Convex_Area,-17.88245267673837
+153,L2 (Ridge),Extent,0.10110095589908354
+153,L1 (Lasso),Area,0.0
+153,L1 (Lasso),Perimeter,0.0
+153,L1 (Lasso),Major_Axis_Length,0.0
+153,L1 (Lasso),Minor_Axis_Length,3.009329946916694
+153,L1 (Lasso),Eccentricity,-0.21206654195434405
+153,L1 (Lasso),Convex_Area,-6.818122303157695
+153,L1 (Lasso),Extent,0.045482176032952494
+154,Unregularized,Area,11.185793164384986
+154,Unregularized,Perimeter,3.0867868265129217
+154,Unregularized,Major_Axis_Length,-2.095055075096424
+154,Unregularized,Minor_Axis_Length,0.9425470532801299
+154,Unregularized,Eccentricity,-1.322937391894011
+154,Unregularized,Convex_Area,-17.090743834445895
+154,Unregularized,Extent,-0.04655020776789832
+154,L2 (Ridge),Area,9.409861244800934
+154,L2 (Ridge),Perimeter,2.4452685146131397
+154,L2 (Ridge),Major_Axis_Length,-1.5973235144266855
+154,L2 (Ridge),Minor_Axis_Length,1.0703512370740718
+154,L2 (Ridge),Eccentricity,-1.3121836480151539
+154,L2 (Ridge),Convex_Area,-15.232851691282818
+154,L2 (Ridge),Extent,-0.05505500369578736
+154,L1 (Lasso),Area,0.6565382332417994
+154,L1 (Lasso),Perimeter,0.0
+154,L1 (Lasso),Major_Axis_Length,0.0
+154,L1 (Lasso),Minor_Axis_Length,1.2413161121573657
+154,L1 (Lasso),Eccentricity,-1.3440561691487525
+154,L1 (Lasso),Convex_Area,-5.639353591571333
+154,L1 (Lasso),Extent,-0.07481259717141171
+155,Unregularized,Area,12.286995153168224
+155,Unregularized,Perimeter,4.613452027024538
+155,Unregularized,Major_Axis_Length,-5.156671811546497
+155,Unregularized,Minor_Axis_Length,-0.3345625454413716
+155,Unregularized,Eccentricity,-0.8974554152945001
+155,Unregularized,Convex_Area,-15.829202468701078
+155,Unregularized,Extent,0.10289074112339464
+155,L2 (Ridge),Area,10.32768851755223
+155,L2 (Ridge),Perimeter,3.8634162015843425
+155,L2 (Ridge),Major_Axis_Length,-4.42167539819957
+155,L2 (Ridge),Minor_Axis_Length,-0.10424824235120844
+155,L2 (Ridge),Eccentricity,-0.9025792137188183
+155,L2 (Ridge),Convex_Area,-13.972618811590644
+155,L2 (Ridge),Extent,0.09342181250407436
+155,L1 (Lasso),Area,0.0
+155,L1 (Lasso),Perimeter,0.0
+155,L1 (Lasso),Major_Axis_Length,-0.15978747971619905
+155,L1 (Lasso),Minor_Axis_Length,0.4860596399223196
+155,L1 (Lasso),Eccentricity,-1.588040249982344
+155,L1 (Lasso),Convex_Area,-3.9590454419663597
+155,L1 (Lasso),Extent,0.03954667557970177
+156,Unregularized,Area,8.456431510607759
+156,Unregularized,Perimeter,2.045259801023735
+156,Unregularized,Major_Axis_Length,0.5902687274533241
+156,Unregularized,Minor_Axis_Length,3.063345738447808
+156,Unregularized,Eccentricity,-0.8844848852631954
+156,Unregularized,Convex_Area,-17.79159287454583
+156,Unregularized,Extent,0.049040578601041
+156,L2 (Ridge),Area,6.931869809313638
+156,L2 (Ridge),Perimeter,1.4514988802487043
+156,L2 (Ridge),Major_Axis_Length,0.8800590923466993
+156,L2 (Ridge),Minor_Axis_Length,2.9648928893992155
+156,L2 (Ridge),Eccentricity,-0.934700531016458
+156,L2 (Ridge),Convex_Area,-15.844287821450214
+156,L2 (Ridge),Extent,0.03994302127135195
+156,L1 (Lasso),Area,0.0
+156,L1 (Lasso),Perimeter,-0.5498007709116572
+156,L1 (Lasso),Major_Axis_Length,0.0
+156,L1 (Lasso),Minor_Axis_Length,1.947308529988679
+156,L1 (Lasso),Eccentricity,-0.6666322819131076
+156,L1 (Lasso),Convex_Area,-5.438352131506603
+156,L1 (Lasso),Extent,0.008833109827650665
+157,Unregularized,Area,12.107112378820103
+157,Unregularized,Perimeter,3.994007411177954
+157,Unregularized,Major_Axis_Length,-0.015323154715953049
+157,Unregularized,Minor_Axis_Length,1.293734299537373
+157,Unregularized,Eccentricity,-2.391149658850452
+157,Unregularized,Convex_Area,-20.513018798789627
+157,Unregularized,Extent,0.2209353967165837
+157,L2 (Ridge),Area,10.258945694182389
+157,L2 (Ridge),Perimeter,3.3144183070361164
+157,L2 (Ridge),Major_Axis_Length,0.4216773740782913
+157,L2 (Ridge),Minor_Axis_Length,1.341827714701016
+157,L2 (Ridge),Eccentricity,-2.3852749936181423
+157,L2 (Ridge),Convex_Area,-18.419842824611404
+157,L2 (Ridge),Extent,0.20788153399546963
+157,L1 (Lasso),Area,2.1456929352857577
+157,L1 (Lasso),Perimeter,0.07059292080763063
+157,L1 (Lasso),Major_Axis_Length,0.0
+157,L1 (Lasso),Minor_Axis_Length,0.7439956124469014
+157,L1 (Lasso),Eccentricity,-1.6895717278936369
+157,L1 (Lasso),Convex_Area,-6.5037086146825605
+157,L1 (Lasso),Extent,0.1397583708136235
+158,Unregularized,Area,11.489134623880691
+158,Unregularized,Perimeter,3.641377329376194
+158,Unregularized,Major_Axis_Length,-3.883200510406279
+158,Unregularized,Minor_Axis_Length,2.527843010616685
+158,Unregularized,Eccentricity,0.5635403867507004
+158,Unregularized,Convex_Area,-18.132211568779557
+158,Unregularized,Extent,0.14943570122277092
+158,L2 (Ridge),Area,9.5922485056067
+158,L2 (Ridge),Perimeter,2.943027711807663
+158,L2 (Ridge),Major_Axis_Length,-3.2626816473883715
+158,L2 (Ridge),Minor_Axis_Length,2.6181446090748075
+158,L2 (Ridge),Eccentricity,0.5080832632382037
+158,L2 (Ridge),Convex_Area,-16.1564726664481
+158,L2 (Ridge),Extent,0.14021119074974153
+158,L1 (Lasso),Area,0.0
+158,L1 (Lasso),Perimeter,0.0
+158,L1 (Lasso),Major_Axis_Length,0.0
+158,L1 (Lasso),Minor_Axis_Length,3.064647893871932
+158,L1 (Lasso),Eccentricity,0.0
+158,L1 (Lasso),Convex_Area,-6.8099056681617895
+158,L1 (Lasso),Extent,0.09953870304475361
+159,Unregularized,Area,10.221184402135583
+159,Unregularized,Perimeter,2.5826135222751563
+159,Unregularized,Major_Axis_Length,-1.1670629911913277
+159,Unregularized,Minor_Axis_Length,0.555157974948038
+159,Unregularized,Eccentricity,-1.7969571807075828
+159,Unregularized,Convex_Area,-15.633885882383023
+159,Unregularized,Extent,-0.02244997010056875
+159,L2 (Ridge),Area,8.696408696270087
+159,L2 (Ridge),Perimeter,2.0177133088155856
+159,L2 (Ridge),Major_Axis_Length,-0.7201204653812074
+159,L2 (Ridge),Minor_Axis_Length,0.6922433167110337
+159,L2 (Ridge),Eccentricity,-1.774122503726066
+159,L2 (Ridge),Convex_Area,-14.069268007497286
+159,L2 (Ridge),Extent,-0.03027466227626365
+159,L1 (Lasso),Area,1.4565215966383847
+159,L1 (Lasso),Perimeter,-0.09949262472605339
+159,L1 (Lasso),Major_Axis_Length,0.0
+159,L1 (Lasso),Minor_Axis_Length,0.44822044819303564
+159,L1 (Lasso),Eccentricity,-1.724014063735983
+159,L1 (Lasso),Convex_Area,-5.228547200736811
+159,L1 (Lasso),Extent,-0.05192528674232008
+160,Unregularized,Area,11.556720799369405
+160,Unregularized,Perimeter,3.0736643178268777
+160,Unregularized,Major_Axis_Length,-4.805331689366505
+160,Unregularized,Minor_Axis_Length,0.28779113038178583
+160,Unregularized,Eccentricity,-0.397035477965796
+160,Unregularized,Convex_Area,-14.656644803508195
+160,Unregularized,Extent,0.09837303048464115
+160,L2 (Ridge),Area,9.781789270121577
+160,L2 (Ridge),Perimeter,2.4524574374577495
+160,L2 (Ridge),Major_Axis_Length,-4.1598253713327695
+160,L2 (Ridge),Minor_Axis_Length,0.5056825946162953
+160,L2 (Ridge),Eccentricity,-0.3998245593222273
+160,L2 (Ridge),Convex_Area,-13.018073847605896
+160,L2 (Ridge),Extent,0.08788737000834171
+160,L1 (Lasso),Area,0.0
+160,L1 (Lasso),Perimeter,-0.44014826888680864
+160,L1 (Lasso),Major_Axis_Length,-0.4886695009198978
+160,L1 (Lasso),Minor_Axis_Length,1.1673030329857905
+160,L1 (Lasso),Eccentricity,-0.98603138987821
+160,L1 (Lasso),Convex_Area,-4.027646496367616
+160,L1 (Lasso),Extent,0.042249260946040555
+161,Unregularized,Area,11.654967464512497
+161,Unregularized,Perimeter,2.7614926153424446
+161,Unregularized,Major_Axis_Length,-2.2014299136285254
+161,Unregularized,Minor_Axis_Length,-0.28203761291185353
+161,Unregularized,Eccentricity,-2.070759240797025
+161,Unregularized,Convex_Area,-15.702046922001553
+161,Unregularized,Extent,0.06038529017614731
+161,L2 (Ridge),Area,9.674490294558595
+161,L2 (Ridge),Perimeter,2.0724479842726775
+161,L2 (Ridge),Major_Axis_Length,-1.5489690949399442
+161,L2 (Ridge),Minor_Axis_Length,-0.02289227560049216
+161,L2 (Ridge),Eccentricity,-2.0263719826365922
+161,L2 (Ridge),Convex_Area,-13.852065021720854
+161,L2 (Ridge),Extent,0.05382891604460951
+161,L1 (Lasso),Area,0.5356412380524106
+161,L1 (Lasso),Perimeter,-0.5110371399893271
+161,L1 (Lasso),Major_Axis_Length,0.0
+161,L1 (Lasso),Minor_Axis_Length,0.13372905741352883
+161,L1 (Lasso),Eccentricity,-1.9999751903477359
+161,L1 (Lasso),Convex_Area,-3.7166049580231015
+161,L1 (Lasso),Extent,0.036620364304806946
+162,Unregularized,Area,9.542900609534716
+162,Unregularized,Perimeter,4.798466802665038
+162,Unregularized,Major_Axis_Length,-5.890517984184346
+162,Unregularized,Minor_Axis_Length,-0.9769177444595324
+162,Unregularized,Eccentricity,-1.1866362977774598
+162,Unregularized,Convex_Area,-12.096178218660626
+162,Unregularized,Extent,0.09395831741946277
+162,L2 (Ridge),Area,7.696966340294124
+162,L2 (Ridge),Perimeter,4.09359754901145
+162,L2 (Ridge),Major_Axis_Length,-5.111968709708099
+162,L2 (Ridge),Minor_Axis_Length,-0.6493556278772967
+162,L2 (Ridge),Eccentricity,-1.1639139775440466
+162,L2 (Ridge),Convex_Area,-10.528770379811098
+162,L2 (Ridge),Extent,0.08202664511856092
+162,L1 (Lasso),Area,0.0
+162,L1 (Lasso),Perimeter,0.0
+162,L1 (Lasso),Major_Axis_Length,-1.6307977623323089
+162,L1 (Lasso),Minor_Axis_Length,0.0
+162,L1 (Lasso),Eccentricity,-1.3848016026598315
+162,L1 (Lasso),Convex_Area,-2.4193090608849945
+162,L1 (Lasso),Extent,0.0
+163,Unregularized,Area,11.65861227935442
+163,Unregularized,Perimeter,3.1660540185882717
+163,Unregularized,Major_Axis_Length,-7.229156589805962
+163,Unregularized,Minor_Axis_Length,1.684462832695853
+163,Unregularized,Eccentricity,1.6430623909288773
+163,Unregularized,Convex_Area,-14.282589773378156
+163,Unregularized,Extent,-0.0029632203104330893
+163,L2 (Ridge),Area,9.742806848491977
+163,L2 (Ridge),Perimeter,2.475211602269315
+163,L2 (Ridge),Major_Axis_Length,-6.392262192322987
+163,L2 (Ridge),Minor_Axis_Length,1.9168641396564805
+163,L2 (Ridge),Eccentricity,1.5764585271592242
+163,L2 (Ridge),Convex_Area,-12.598024295504912
+163,L2 (Ridge),Extent,-0.012778661916203407
+163,L1 (Lasso),Area,0.0
+163,L1 (Lasso),Perimeter,-0.6169364819666435
+163,L1 (Lasso),Major_Axis_Length,-1.7239075411494282
+163,L1 (Lasso),Minor_Axis_Length,1.7416486598981955
+163,L1 (Lasso),Eccentricity,0.0
+163,L1 (Lasso),Convex_Area,-3.3373547326453843
+163,L1 (Lasso),Extent,-0.04357617179407687
+164,Unregularized,Area,9.608042360948344
+164,Unregularized,Perimeter,3.787378908144193
+164,Unregularized,Major_Axis_Length,-2.991928201973938
+164,Unregularized,Minor_Axis_Length,0.4916536908873638
+164,Unregularized,Eccentricity,-1.5673415533505168
+164,Unregularized,Convex_Area,-14.746330324048838
+164,Unregularized,Extent,-0.06215996714529419
+164,L2 (Ridge),Area,7.932523220550512
+164,L2 (Ridge),Perimeter,3.1338973888734194
+164,L2 (Ridge),Major_Axis_Length,-2.464656387274625
+164,L2 (Ridge),Minor_Axis_Length,0.6476948101418518
+164,L2 (Ridge),Eccentricity,-1.5496515328712368
+164,L2 (Ridge),Convex_Area,-13.031554002262768
+164,L2 (Ridge),Extent,-0.07127177589252554
+164,L1 (Lasso),Area,0.0
+164,L1 (Lasso),Perimeter,0.0
+164,L1 (Lasso),Major_Axis_Length,0.0
+164,L1 (Lasso),Minor_Axis_Length,0.15370704567498938
+164,L1 (Lasso),Eccentricity,-2.2787546857096412
+164,L1 (Lasso),Convex_Area,-3.634392547903074
+164,L1 (Lasso),Extent,-0.10644909169675404
+165,Unregularized,Area,9.451482520314306
+165,Unregularized,Perimeter,3.027014187861145
+165,Unregularized,Major_Axis_Length,-1.23173475173172
+165,Unregularized,Minor_Axis_Length,4.689659955094827
+165,Unregularized,Eccentricity,0.8215944835065614
+165,Unregularized,Convex_Area,-19.645361696888294
+165,Unregularized,Extent,0.058722059819885625
+165,L2 (Ridge),Area,7.965653286588924
+165,L2 (Ridge),Perimeter,2.4786161728190272
+165,L2 (Ridge),Major_Axis_Length,-0.9803430704400315
+165,L2 (Ridge),Minor_Axis_Length,4.579381961114557
+165,L2 (Ridge),Eccentricity,0.7744285339206621
+165,L2 (Ridge),Convex_Area,-17.734105295018477
+165,L2 (Ridge),Extent,0.050051279176600724
+165,L1 (Lasso),Area,0.3843682779318851
+165,L1 (Lasso),Perimeter,0.0
+165,L1 (Lasso),Major_Axis_Length,0.0
+165,L1 (Lasso),Minor_Axis_Length,3.1451810605638353
+165,L1 (Lasso),Eccentricity,0.0
+165,L1 (Lasso),Convex_Area,-7.199631457383232
+165,L1 (Lasso),Extent,0.006489089477701049
+166,Unregularized,Area,12.25322152714568
+166,Unregularized,Perimeter,3.7599178277158525
+166,Unregularized,Major_Axis_Length,-4.524950363121344
+166,Unregularized,Minor_Axis_Length,0.7297738782066094
+166,Unregularized,Eccentricity,-0.4860419190077811
+166,Unregularized,Convex_Area,-16.71644524151813
+166,Unregularized,Extent,-0.029942814174285865
+166,L2 (Ridge),Area,9.948923517622205
+166,L2 (Ridge),Perimeter,2.9807200015124775
+166,L2 (Ridge),Major_Axis_Length,-3.7468310968972616
+166,L2 (Ridge),Minor_Axis_Length,1.0707738704896714
+166,L2 (Ridge),Eccentricity,-0.42670562010501806
+166,L2 (Ridge),Convex_Area,-14.637117234078204
+166,L2 (Ridge),Extent,-0.03623215993950145
+166,L1 (Lasso),Area,0.0
+166,L1 (Lasso),Perimeter,0.0
+166,L1 (Lasso),Major_Axis_Length,-0.09239285572350231
+166,L1 (Lasso),Minor_Axis_Length,1.7538613550701632
+166,L1 (Lasso),Eccentricity,-0.9443426087582626
+166,L1 (Lasso),Convex_Area,-5.436732899811073
+166,L1 (Lasso),Extent,-0.047549966465583245
+167,Unregularized,Area,14.182960488158232
+167,Unregularized,Perimeter,5.047960815680432
+167,Unregularized,Major_Axis_Length,-5.921154014508545
+167,Unregularized,Minor_Axis_Length,0.5587177885494147
+167,Unregularized,Eccentricity,-0.16189742307572386
+167,Unregularized,Convex_Area,-18.250670860631008
+167,Unregularized,Extent,0.18858826849254687
+167,L2 (Ridge),Area,11.718453793737638
+167,L2 (Ridge),Perimeter,4.122465445717141
+167,L2 (Ridge),Major_Axis_Length,-4.961271078468219
+167,L2 (Ridge),Minor_Axis_Length,0.8221246149592467
+167,L2 (Ridge),Eccentricity,-0.19789069863442643
+167,L2 (Ridge),Convex_Area,-15.932227300303587
+167,L2 (Ridge),Extent,0.1751981459748308
+167,L1 (Lasso),Area,0.0
+167,L1 (Lasso),Perimeter,0.0
+167,L1 (Lasso),Major_Axis_Length,0.0
+167,L1 (Lasso),Minor_Axis_Length,1.639769011077442
+167,L1 (Lasso),Eccentricity,-0.9627608090270403
+167,L1 (Lasso),Convex_Area,-5.042183379563117
+167,L1 (Lasso),Extent,0.11762594624954667
+168,Unregularized,Area,14.879088241272603
+168,Unregularized,Perimeter,4.0062849831409135
+168,Unregularized,Major_Axis_Length,-4.52041627654381
+168,Unregularized,Minor_Axis_Length,1.5068898784368148
+168,Unregularized,Eccentricity,-0.01594026494754338
+168,Unregularized,Convex_Area,-20.26786979106966
+168,Unregularized,Extent,0.08312719162476873
+168,L2 (Ridge),Area,12.428809019338102
+168,L2 (Ridge),Perimeter,3.139958441903044
+168,L2 (Ridge),Major_Axis_Length,-3.7028341326659655
+168,L2 (Ridge),Minor_Axis_Length,1.6291191123218087
+168,L2 (Ridge),Eccentricity,-0.09283296265557196
+168,L2 (Ridge),Convex_Area,-17.761492328120767
+168,L2 (Ridge),Extent,0.07035290559343657
+168,L1 (Lasso),Area,1.8626499261576608
+168,L1 (Lasso),Perimeter,0.0
+168,L1 (Lasso),Major_Axis_Length,0.0
+168,L1 (Lasso),Minor_Axis_Length,2.0484292937062754
+168,L1 (Lasso),Eccentricity,-0.7556165979745586
+168,L1 (Lasso),Convex_Area,-7.545357194075161
+168,L1 (Lasso),Extent,0.025062474143869404
+169,Unregularized,Area,7.235583907392843
+169,Unregularized,Perimeter,2.4568375401818816
+169,Unregularized,Major_Axis_Length,1.8809930180864463
+169,Unregularized,Minor_Axis_Length,0.5958839867723174
+169,Unregularized,Eccentricity,-3.3534284957489584
+169,Unregularized,Convex_Area,-14.814690196734782
+169,Unregularized,Extent,0.12688740499961787
+169,L2 (Ridge),Area,6.0135938417817165
+169,L2 (Ridge),Perimeter,2.0272560780833078
+169,L2 (Ridge),Major_Axis_Length,2.1069616072748896
+169,L2 (Ridge),Minor_Axis_Length,0.6616112040659682
+169,L2 (Ridge),Eccentricity,-3.299146826226184
+169,L2 (Ridge),Convex_Area,-13.444004058972755
+169,L2 (Ridge),Extent,0.1223220450627968
+169,L1 (Lasso),Area,0.0
+169,L1 (Lasso),Perimeter,0.0
+169,L1 (Lasso),Major_Axis_Length,0.0
+169,L1 (Lasso),Minor_Axis_Length,0.0
+169,L1 (Lasso),Eccentricity,-2.1433970722962283
+169,L1 (Lasso),Convex_Area,-3.4137872188662834
+169,L1 (Lasso),Extent,0.09647685754392252
+170,Unregularized,Area,12.500803167038278
+170,Unregularized,Perimeter,5.336589958174751
+170,Unregularized,Major_Axis_Length,-3.008334704318396
+170,Unregularized,Minor_Axis_Length,-0.9650301630362664
+170,Unregularized,Eccentricity,-2.610943202502419
+170,Unregularized,Convex_Area,-17.584178479198137
+170,Unregularized,Extent,0.34084419211653894
+170,L2 (Ridge),Area,10.34320190966598
+170,L2 (Ridge),Perimeter,4.551407344693059
+170,L2 (Ridge),Major_Axis_Length,-2.305971553797317
+170,L2 (Ridge),Minor_Axis_Length,-0.6497694420401322
+170,L2 (Ridge),Eccentricity,-2.5395479508725294
+170,L2 (Ridge),Convex_Area,-15.554939593697712
+170,L2 (Ridge),Extent,0.32673583729852107
+170,L1 (Lasso),Area,0.0
+170,L1 (Lasso),Perimeter,0.262476092603112
+170,L1 (Lasso),Major_Axis_Length,0.0
+170,L1 (Lasso),Minor_Axis_Length,0.0
+170,L1 (Lasso),Eccentricity,-2.146849521476774
+170,L1 (Lasso),Convex_Area,-3.7507780811905014
+170,L1 (Lasso),Extent,0.24699786991699266
+171,Unregularized,Area,12.684956187731911
+171,Unregularized,Perimeter,4.9247623748918254
+171,Unregularized,Major_Axis_Length,-3.3394786989504115
+171,Unregularized,Minor_Axis_Length,0.2729079281279826
+171,Unregularized,Eccentricity,-1.6631793646683681
+171,Unregularized,Convex_Area,-18.468411149086407
+171,Unregularized,Extent,0.07699686199711357
+171,L2 (Ridge),Area,10.593248922196693
+171,L2 (Ridge),Perimeter,4.160811850567989
+171,L2 (Ridge),Major_Axis_Length,-2.597995370006988
+171,L2 (Ridge),Minor_Axis_Length,0.4408672853053983
+171,L2 (Ridge),Eccentricity,-1.7097396459976493
+171,L2 (Ridge),Convex_Area,-16.39666002481798
+171,L2 (Ridge),Extent,0.06649048305006974
+171,L1 (Lasso),Area,0.0
+171,L1 (Lasso),Perimeter,0.18947647283157243
+171,L1 (Lasso),Major_Axis_Length,0.0
+171,L1 (Lasso),Minor_Axis_Length,0.6821671862476812
+171,L1 (Lasso),Eccentricity,-1.7937161214744954
+171,L1 (Lasso),Convex_Area,-4.412825883375681
+171,L1 (Lasso),Extent,0.0033408567463712826
+172,Unregularized,Area,14.149875236312099
+172,Unregularized,Perimeter,4.8556395072159395
+172,Unregularized,Major_Axis_Length,-7.509238198972489
+172,Unregularized,Minor_Axis_Length,0.18655550065795395
+172,Unregularized,Eccentricity,0.38018944755576295
+172,Unregularized,Convex_Area,-16.529947383669843
+172,Unregularized,Extent,0.0821598802752437
+172,L2 (Ridge),Area,11.867302920600864
+172,L2 (Ridge),Perimeter,4.036596561227816
+172,L2 (Ridge),Major_Axis_Length,-6.557165492876211
+172,L2 (Ridge),Minor_Axis_Length,0.4909227510177001
+172,L2 (Ridge),Eccentricity,0.34181191303967917
+172,L2 (Ridge),Convex_Area,-14.519561601279706
+172,L2 (Ridge),Extent,0.06910896754301013
+172,L1 (Lasso),Area,0.0
+172,L1 (Lasso),Perimeter,0.0
+172,L1 (Lasso),Major_Axis_Length,-1.5760462311503685
+172,L1 (Lasso),Minor_Axis_Length,1.6748489056070903
+172,L1 (Lasso),Eccentricity,-0.23183970021662978
+172,L1 (Lasso),Convex_Area,-3.9379373761779193
+172,L1 (Lasso),Extent,0.0
+173,Unregularized,Area,15.53419787190036
+173,Unregularized,Perimeter,3.8857620748662325
+173,Unregularized,Major_Axis_Length,-4.056849012702653
+173,Unregularized,Minor_Axis_Length,-2.059809273488851
+173,Unregularized,Eccentricity,-2.7501556064493657
+173,Unregularized,Convex_Area,-17.29750130519781
+173,Unregularized,Extent,0.017452228333948758
+173,L2 (Ridge),Area,13.52086224250257
+173,L2 (Ridge),Perimeter,3.146718753152457
+173,L2 (Ridge),Major_Axis_Length,-3.3266484524356152
+173,L2 (Ridge),Minor_Axis_Length,-1.7557946023034554
+173,L2 (Ridge),Eccentricity,-2.6920294003199086
+173,L2 (Ridge),Convex_Area,-15.457581518132734
+173,L2 (Ridge),Extent,0.006565815982282199
+173,L1 (Lasso),Area,3.747993277806694
+173,L1 (Lasso),Perimeter,0.0
+173,L1 (Lasso),Major_Axis_Length,0.0
+173,L1 (Lasso),Minor_Axis_Length,0.0
+173,L1 (Lasso),Eccentricity,-2.226417428418438
+173,L1 (Lasso),Convex_Area,-7.073634104521245
+173,L1 (Lasso),Extent,-0.029986337943673072
+174,Unregularized,Area,12.905798759942797
+174,Unregularized,Perimeter,4.894595868277338
+174,Unregularized,Major_Axis_Length,-1.356787549808717
+174,Unregularized,Minor_Axis_Length,0.6763378462230879
+174,Unregularized,Eccentricity,-2.405391314362762
+174,Unregularized,Convex_Area,-20.810290108822944
+174,Unregularized,Extent,0.06288428151992562
+174,L2 (Ridge),Area,10.358370682413726
+174,L2 (Ridge),Perimeter,3.9025170927480257
+174,L2 (Ridge),Major_Axis_Length,-0.5901091937288474
+174,L2 (Ridge),Minor_Axis_Length,0.8792980205734288
+174,L2 (Ridge),Eccentricity,-2.3777273881678056
+174,L2 (Ridge),Convex_Area,-18.136987869204695
+174,L2 (Ridge),Extent,0.04852879841488477
+174,L1 (Lasso),Area,0.17305628368669282
+174,L1 (Lasso),Perimeter,0.0
+174,L1 (Lasso),Major_Axis_Length,0.0
+174,L1 (Lasso),Minor_Axis_Length,0.7199186100139119
+174,L1 (Lasso),Eccentricity,-1.753685378693283
+174,L1 (Lasso),Convex_Area,-4.750048487628504
+174,L1 (Lasso),Extent,-0.0010177792000775018
+175,Unregularized,Area,8.086716689494738
+175,Unregularized,Perimeter,2.567114734304746
+175,Unregularized,Major_Axis_Length,-0.14006839320311332
+175,Unregularized,Minor_Axis_Length,2.097284717169821
+175,Unregularized,Eccentricity,-1.2739354252459314
+175,Unregularized,Convex_Area,-15.85225286588535
+175,Unregularized,Extent,0.13896208622917341
+175,L2 (Ridge),Area,6.74929568921889
+175,L2 (Ridge),Perimeter,2.055658702341637
+175,L2 (Ridge),Major_Axis_Length,0.15511700462275674
+175,L2 (Ridge),Minor_Axis_Length,2.1002762061410727
+175,L2 (Ridge),Eccentricity,-1.2803958294517883
+175,L2 (Ridge),Convex_Area,-14.271500654088946
+175,L2 (Ridge),Extent,0.13237495861117177
+175,L1 (Lasso),Area,0.0
+175,L1 (Lasso),Perimeter,0.0
+175,L1 (Lasso),Major_Axis_Length,0.0
+175,L1 (Lasso),Minor_Axis_Length,1.4916231009107355
+175,L1 (Lasso),Eccentricity,-1.0726874502117556
+175,L1 (Lasso),Convex_Area,-4.933564305804157
+175,L1 (Lasso),Extent,0.10794402109382706
+176,Unregularized,Area,12.956130818711163
+176,Unregularized,Perimeter,2.8097957353052294
+176,Unregularized,Major_Axis_Length,-2.5176152798526545
+176,Unregularized,Minor_Axis_Length,0.4811525190947636
+176,Unregularized,Eccentricity,-1.5541715411366321
+176,Unregularized,Convex_Area,-17.93156480677065
+176,Unregularized,Extent,-0.02404466530056339
+176,L2 (Ridge),Area,10.96705467230062
+176,L2 (Ridge),Perimeter,2.1234887615903006
+176,L2 (Ridge),Major_Axis_Length,-1.8987045150289907
+176,L2 (Ridge),Minor_Axis_Length,0.6323721227208534
+176,L2 (Ridge),Eccentricity,-1.5663552049849434
+176,L2 (Ridge),Convex_Area,-15.929477640914028
+176,L2 (Ridge),Extent,-0.03400926033338816
+176,L1 (Lasso),Area,2.253426395664222
+176,L1 (Lasso),Perimeter,-0.162094011038955
+176,L1 (Lasso),Major_Axis_Length,0.0
+176,L1 (Lasso),Minor_Axis_Length,0.44390891572152946
+176,L1 (Lasso),Eccentricity,-2.0006123289721263
+176,L1 (Lasso),Convex_Area,-6.3561849274794895
+176,L1 (Lasso),Extent,-0.052966639771683796
+177,Unregularized,Area,12.925700861261115
+177,Unregularized,Perimeter,4.739802471543496
+177,Unregularized,Major_Axis_Length,-3.2131522254716502
+177,Unregularized,Minor_Axis_Length,1.8178525062967752
+177,Unregularized,Eccentricity,-0.6599159072278685
+177,Unregularized,Convex_Area,-20.047818919554437
+177,Unregularized,Extent,0.19603092032956312
+177,L2 (Ridge),Area,10.649017774662505
+177,L2 (Ridge),Perimeter,3.8403303067882555
+177,L2 (Ridge),Major_Axis_Length,-2.402924501310173
+177,L2 (Ridge),Minor_Axis_Length,2.0127108937630864
+177,L2 (Ridge),Eccentricity,-0.6775671047994442
+177,L2 (Ridge),Convex_Area,-17.75751587370651
+177,L2 (Ridge),Extent,0.18380407224615772
+177,L1 (Lasso),Area,0.41991789069532565
+177,L1 (Lasso),Perimeter,0.0
+177,L1 (Lasso),Major_Axis_Length,0.0
+177,L1 (Lasso),Minor_Axis_Length,2.6023649799888022
+177,L1 (Lasso),Eccentricity,-0.41528643034528984
+177,L1 (Lasso),Convex_Area,-6.490454764692363
+177,L1 (Lasso),Extent,0.13434288682660145
+178,Unregularized,Area,13.056504430918155
+178,Unregularized,Perimeter,3.387367994066228
+178,Unregularized,Major_Axis_Length,-3.007140554691703
+178,Unregularized,Minor_Axis_Length,0.1080071543417259
+178,Unregularized,Eccentricity,-1.6128073866472181
+178,Unregularized,Convex_Area,-17.582237069943496
+178,Unregularized,Extent,0.04602198366592409
+178,L2 (Ridge),Area,11.054563683642076
+178,L2 (Ridge),Perimeter,2.582633040117121
+178,L2 (Ridge),Major_Axis_Length,-2.3108592325612567
+178,L2 (Ridge),Minor_Axis_Length,0.27282106950796625
+178,L2 (Ridge),Eccentricity,-1.6219718962456873
+178,L2 (Ridge),Convex_Area,-15.536237272748
+178,L2 (Ridge),Extent,0.03400155303417091
+178,L1 (Lasso),Area,2.3243755475561185
+178,L1 (Lasso),Perimeter,-0.271422921805009
+178,L1 (Lasso),Major_Axis_Length,0.0
+178,L1 (Lasso),Minor_Axis_Length,0.2309071565990819
+178,L1 (Lasso),Eccentricity,-2.0130140321203838
+178,L1 (Lasso),Convex_Area,-5.913121513960957
+178,L1 (Lasso),Extent,0.0
+179,Unregularized,Area,11.621146919703703
+179,Unregularized,Perimeter,3.8004598192967514
+179,Unregularized,Major_Axis_Length,-1.3932115132015876
+179,Unregularized,Minor_Axis_Length,3.229481740743326
+179,Unregularized,Eccentricity,-0.42401639944287267
+179,Unregularized,Convex_Area,-21.200978834981708
+179,Unregularized,Extent,-0.10015315216157149
+179,L2 (Ridge),Area,9.601036045060448
+179,L2 (Ridge),Perimeter,3.057455028493957
+179,L2 (Ridge),Major_Axis_Length,-0.9208345816667695
+179,L2 (Ridge),Minor_Axis_Length,3.1755088275866385
+179,L2 (Ridge),Eccentricity,-0.488349238259285
+179,L2 (Ridge),Convex_Area,-18.797584148753185
+179,L2 (Ridge),Extent,-0.1103353258970644
+179,L1 (Lasso),Area,0.005060441612594601
+179,L1 (Lasso),Perimeter,0.0
+179,L1 (Lasso),Major_Axis_Length,0.0
+179,L1 (Lasso),Minor_Axis_Length,3.0529037261307024
+179,L1 (Lasso),Eccentricity,-0.2056170927682221
+179,L1 (Lasso),Convex_Area,-7.023437502421953
+179,L1 (Lasso),Extent,-0.1409486228677918
+180,Unregularized,Area,7.445043519568275
+180,Unregularized,Perimeter,2.4220577032567707
+180,Unregularized,Major_Axis_Length,-2.98983369324984
+180,Unregularized,Minor_Axis_Length,3.030740189902286
+180,Unregularized,Eccentricity,0.965647363684857
+180,Unregularized,Convex_Area,-13.870414273288374
+180,Unregularized,Extent,0.11597344555658368
+180,L2 (Ridge),Area,6.218531835207743
+180,L2 (Ridge),Perimeter,1.9294923927454548
+180,L2 (Ridge),Major_Axis_Length,-2.5472489979352413
+180,L2 (Ridge),Minor_Axis_Length,3.027073924666011
+180,L2 (Ridge),Eccentricity,0.8772162058458777
+180,L2 (Ridge),Convex_Area,-12.5253750636518
+180,L2 (Ridge),Extent,0.10931855663300145
+180,L1 (Lasso),Area,0.0
+180,L1 (Lasso),Perimeter,-0.23447953044255318
+180,L1 (Lasso),Major_Axis_Length,-0.09654335891399868
+180,L1 (Lasso),Minor_Axis_Length,2.662895557788663
+180,L1 (Lasso),Eccentricity,0.0
+180,L1 (Lasso),Convex_Area,-5.803074197789801
+180,L1 (Lasso),Extent,0.08032680336061582
+181,Unregularized,Area,10.226207762181835
+181,Unregularized,Perimeter,4.7215604082669635
+181,Unregularized,Major_Axis_Length,-3.4933258490598647
+181,Unregularized,Minor_Axis_Length,1.0299143463463445
+181,Unregularized,Eccentricity,-0.8462898872441593
+181,Unregularized,Convex_Area,-16.248739406790605
+181,Unregularized,Extent,-0.06423158738930944
+181,L2 (Ridge),Area,8.531273421225121
+181,L2 (Ridge),Perimeter,4.07510078619222
+181,L2 (Ridge),Major_Axis_Length,-2.897933690088267
+181,L2 (Ridge),Minor_Axis_Length,1.1437419861484035
+181,L2 (Ridge),Eccentricity,-0.8858944605165168
+181,L2 (Ridge),Convex_Area,-14.525590802166139
+181,L2 (Ridge),Extent,-0.06944407906225276
+181,L1 (Lasso),Area,0.0
+181,L1 (Lasso),Perimeter,0.16289505604383805
+181,L1 (Lasso),Major_Axis_Length,0.0
+181,L1 (Lasso),Minor_Axis_Length,0.8791485447000966
+181,L1 (Lasso),Eccentricity,-1.4517542004847397
+181,L1 (Lasso),Convex_Area,-4.37867058354761
+181,L1 (Lasso),Extent,-0.10109121330601743
+182,Unregularized,Area,12.227205688409327
+182,Unregularized,Perimeter,3.3993407156607827
+182,Unregularized,Major_Axis_Length,-2.2669067522328996
+182,Unregularized,Minor_Axis_Length,0.6741034061565039
+182,Unregularized,Eccentricity,-1.364458190356654
+182,Unregularized,Convex_Area,-17.72606956888822
+182,Unregularized,Extent,0.007198421142777808
+182,L2 (Ridge),Area,10.184376295291317
+182,L2 (Ridge),Perimeter,2.641184453243149
+182,L2 (Ridge),Major_Axis_Length,-1.5810733289967616
+182,L2 (Ridge),Minor_Axis_Length,0.8773235470232735
+182,L2 (Ridge),Eccentricity,-1.359288010259321
+182,L2 (Ridge),Convex_Area,-15.713459730517215
+182,L2 (Ridge),Extent,-0.003944042553192662
+182,L1 (Lasso),Area,1.337761467408178
+182,L1 (Lasso),Perimeter,0.0
+182,L1 (Lasso),Major_Axis_Length,0.0
+182,L1 (Lasso),Minor_Axis_Length,1.0403445129816773
+182,L1 (Lasso),Eccentricity,-1.3281708887623538
+182,L1 (Lasso),Convex_Area,-5.850578931922063
+182,L1 (Lasso),Extent,-0.03412883224028251
+183,Unregularized,Area,12.636453312995645
+183,Unregularized,Perimeter,4.496692831656642
+183,Unregularized,Major_Axis_Length,-3.145613708433344
+183,Unregularized,Minor_Axis_Length,1.2659105997464162
+183,Unregularized,Eccentricity,-0.8153973476733943
+183,Unregularized,Convex_Area,-19.204966468114094
+183,Unregularized,Extent,0.13629971825789924
+183,L2 (Ridge),Area,10.432362942232185
+183,L2 (Ridge),Perimeter,3.643231490380742
+183,L2 (Ridge),Major_Axis_Length,-2.480807021595769
+183,L2 (Ridge),Minor_Axis_Length,1.385696645767317
+183,L2 (Ridge),Eccentricity,-0.8285086342014242
+183,L2 (Ridge),Convex_Area,-16.842753304511398
+183,L2 (Ridge),Extent,0.12607387322124178
+183,L1 (Lasso),Area,0.0
+183,L1 (Lasso),Perimeter,0.0
+183,L1 (Lasso),Major_Axis_Length,0.0
+183,L1 (Lasso),Minor_Axis_Length,1.654294585947071
+183,L1 (Lasso),Eccentricity,-0.8947573579533215
+183,L1 (Lasso),Convex_Area,-5.2745011500516705
+183,L1 (Lasso),Extent,0.08055831101088223
+184,Unregularized,Area,12.439351738716628
+184,Unregularized,Perimeter,5.468605881250636
+184,Unregularized,Major_Axis_Length,-2.635030693702508
+184,Unregularized,Minor_Axis_Length,-0.3120231097144654
+184,Unregularized,Eccentricity,-2.4537673467361545
+184,Unregularized,Convex_Area,-18.902725358723583
+184,Unregularized,Extent,0.18832867293009284
+184,L2 (Ridge),Area,10.097346738977794
+184,L2 (Ridge),Perimeter,4.590125102804771
+184,L2 (Ridge),Major_Axis_Length,-1.871132247715095
+184,L2 (Ridge),Minor_Axis_Length,0.019586941701986063
+184,L2 (Ridge),Eccentricity,-2.3686274526697257
+184,L2 (Ridge),Convex_Area,-16.665354468462393
+184,L2 (Ridge),Extent,0.17593138697962996
+184,L1 (Lasso),Area,0.0
+184,L1 (Lasso),Perimeter,0.12535150285277968
+184,L1 (Lasso),Major_Axis_Length,0.0
+184,L1 (Lasso),Minor_Axis_Length,0.2687667286760727
+184,L1 (Lasso),Eccentricity,-1.9720128829437213
+184,L1 (Lasso),Convex_Area,-4.210449001766234
+184,L1 (Lasso),Extent,0.10566867855373059
+185,Unregularized,Area,18.61207289063974
+185,Unregularized,Perimeter,5.339549690979811
+185,Unregularized,Major_Axis_Length,-5.773439831054927
+185,Unregularized,Minor_Axis_Length,-1.1714106957582533
+185,Unregularized,Eccentricity,-1.6051153257427826
+185,Unregularized,Convex_Area,-21.44974939568291
+185,Unregularized,Extent,0.15453917151613836
+185,L2 (Ridge),Area,15.476560775591366
+185,L2 (Ridge),Perimeter,4.193771134127986
+185,L2 (Ridge),Major_Axis_Length,-4.649221760041243
+185,L2 (Ridge),Minor_Axis_Length,-0.7175741282941718
+185,L2 (Ridge),Eccentricity,-1.5326018022501988
+185,L2 (Ridge),Convex_Area,-18.570232697332788
+185,L2 (Ridge),Extent,0.13715709616679686
+185,L1 (Lasso),Area,3.228659731395495
+185,L1 (Lasso),Perimeter,0.0
+185,L1 (Lasso),Major_Axis_Length,0.0
+185,L1 (Lasso),Minor_Axis_Length,0.34517682289224483
+185,L1 (Lasso),Eccentricity,-1.967873687473525
+185,L1 (Lasso),Convex_Area,-7.092896231766273
+185,L1 (Lasso),Extent,0.07353901371697395
+186,Unregularized,Area,12.866596952078295
+186,Unregularized,Perimeter,4.477517433899045
+186,Unregularized,Major_Axis_Length,-4.439955947325671
+186,Unregularized,Minor_Axis_Length,1.740188190408522
+186,Unregularized,Eccentricity,0.06656480161688973
+186,Unregularized,Convex_Area,-19.01256913806361
+186,Unregularized,Extent,0.12073072442684131
+186,L2 (Ridge),Area,10.674516904882575
+186,L2 (Ridge),Perimeter,3.635928608630594
+186,L2 (Ridge),Major_Axis_Length,-3.6811434524125395
+186,L2 (Ridge),Minor_Axis_Length,1.9127350625028843
+186,L2 (Ridge),Eccentricity,0.04362913428078742
+186,L2 (Ridge),Convex_Area,-16.791564462309733
+186,L2 (Ridge),Extent,0.104174149509996
+186,L1 (Lasso),Area,0.0
+186,L1 (Lasso),Perimeter,0.0
+186,L1 (Lasso),Major_Axis_Length,0.0
+186,L1 (Lasso),Minor_Axis_Length,2.800271931474863
+186,L1 (Lasso),Eccentricity,-0.17373075858581172
+186,L1 (Lasso),Convex_Area,-6.4763584854140674
+186,L1 (Lasso),Extent,0.028181870154447095
+187,Unregularized,Area,12.496035592769301
+187,Unregularized,Perimeter,4.036699721100435
+187,Unregularized,Major_Axis_Length,-4.5480786204487496
+187,Unregularized,Minor_Axis_Length,0.81638057337016
+187,Unregularized,Eccentricity,-0.32855300640688306
+187,Unregularized,Convex_Area,-16.917799484341895
+187,Unregularized,Extent,-0.042345502059017374
+187,L2 (Ridge),Area,10.414978602309983
+187,L2 (Ridge),Perimeter,3.2325859079538426
+187,L2 (Ridge),Major_Axis_Length,-3.8170455230938676
+187,L2 (Ridge),Minor_Axis_Length,1.0289764316875256
+187,L2 (Ridge),Eccentricity,-0.32688351394753246
+187,L2 (Ridge),Convex_Area,-14.874590119964004
+187,L2 (Ridge),Extent,-0.05181836101550893
+187,L1 (Lasso),Area,0.0
+187,L1 (Lasso),Perimeter,-0.18567516392233707
+187,L1 (Lasso),Major_Axis_Length,0.0
+187,L1 (Lasso),Minor_Axis_Length,1.6065448169047682
+187,L1 (Lasso),Eccentricity,-0.8714163329320526
+187,L1 (Lasso),Convex_Area,-4.83346237319888
+187,L1 (Lasso),Extent,-0.07819920880642585
+188,Unregularized,Area,8.981910389753573
+188,Unregularized,Perimeter,1.9550442185073362
+188,Unregularized,Major_Axis_Length,-4.096633960690747
+188,Unregularized,Minor_Axis_Length,0.20103913552167246
+188,Unregularized,Eccentricity,-0.5530102761505626
+188,Unregularized,Convex_Area,-11.170533520009052
+188,Unregularized,Extent,-0.08204955879993085
+188,L2 (Ridge),Area,7.656704889774258
+188,L2 (Ridge),Perimeter,1.4518090566194264
+188,L2 (Ridge),Major_Axis_Length,-3.6015350575041802
+188,L2 (Ridge),Minor_Axis_Length,0.37740342818589506
+188,L2 (Ridge),Eccentricity,-0.5432166563792697
+188,L2 (Ridge),Convex_Area,-9.945002655416188
+188,L2 (Ridge),Extent,-0.08791707322185353
+188,L1 (Lasso),Area,0.0
+188,L1 (Lasso),Perimeter,-1.1014284895251922
+188,L1 (Lasso),Major_Axis_Length,-0.7623934539993809
+188,L1 (Lasso),Minor_Axis_Length,0.3352149704089193
+188,L1 (Lasso),Eccentricity,-1.2877458840723255
+188,L1 (Lasso),Convex_Area,-2.096086239761272
+188,L1 (Lasso),Extent,-0.10302410698807613
+189,Unregularized,Area,15.147854999991052
+189,Unregularized,Perimeter,3.7276062098956237
+189,Unregularized,Major_Axis_Length,-6.902661957720772
+189,Unregularized,Minor_Axis_Length,-0.6960173648833843
+189,Unregularized,Eccentricity,-0.18035697777673237
+189,Unregularized,Convex_Area,-16.623072766577117
+189,Unregularized,Extent,-0.029730799718736198
+189,L2 (Ridge),Area,12.832105202816464
+189,L2 (Ridge),Perimeter,2.8678466599227144
+189,L2 (Ridge),Major_Axis_Length,-5.931960424059568
+189,L2 (Ridge),Minor_Axis_Length,-0.38266493785802047
+189,L2 (Ridge),Eccentricity,-0.20923309135504428
+189,L2 (Ridge),Convex_Area,-14.566050558048591
+189,L2 (Ridge),Extent,-0.04206130970196796
+189,L1 (Lasso),Area,2.5275973512129375
+189,L1 (Lasso),Perimeter,-0.20352944977820617
+189,L1 (Lasso),Major_Axis_Length,-2.0413664517441394
+189,L1 (Lasso),Minor_Axis_Length,0.18534438994178656
+189,L1 (Lasso),Eccentricity,-0.8924792702455601
+189,L1 (Lasso),Convex_Area,-4.943730754297174
+189,L1 (Lasso),Extent,-0.07172328044685644
+190,Unregularized,Area,13.39915360816111
+190,Unregularized,Perimeter,2.984419483321458
+190,Unregularized,Major_Axis_Length,-1.3097707397534482
+190,Unregularized,Minor_Axis_Length,2.370083281413862
+190,Unregularized,Eccentricity,-0.7488057474789203
+190,Unregularized,Convex_Area,-21.132779205686667
+190,Unregularized,Extent,-0.04775413843993178
+190,L2 (Ridge),Area,11.213278089793427
+190,L2 (Ridge),Perimeter,2.263448365463236
+190,L2 (Ridge),Major_Axis_Length,-0.8243327082413417
+190,L2 (Ridge),Minor_Axis_Length,2.424443526434815
+190,L2 (Ridge),Eccentricity,-0.751645464725647
+190,L2 (Ridge),Convex_Area,-18.703784671529032
+190,L2 (Ridge),Extent,-0.05531590789407258
+190,L1 (Lasso),Area,2.6145876707009457
+190,L1 (Lasso),Perimeter,0.0
+190,L1 (Lasso),Major_Axis_Length,0.0
+190,L1 (Lasso),Minor_Axis_Length,2.3598088322765065
+190,L1 (Lasso),Eccentricity,-0.5729137086478919
+190,L1 (Lasso),Convex_Area,-8.603160814884765
+190,L1 (Lasso),Extent,-0.06309292841952846
+191,Unregularized,Area,14.647096221723428
+191,Unregularized,Perimeter,4.615827767328271
+191,Unregularized,Major_Axis_Length,-4.575696024205033
+191,Unregularized,Minor_Axis_Length,0.83716073919334
+191,Unregularized,Eccentricity,-0.4145809147355622
+191,Unregularized,Convex_Area,-19.609015764543663
+191,Unregularized,Extent,0.10496031879731522
+191,L2 (Ridge),Area,12.283061837063373
+191,L2 (Ridge),Perimeter,3.762069637768091
+191,L2 (Ridge),Major_Axis_Length,-3.696766224044036
+191,L2 (Ridge),Minor_Axis_Length,1.0962954320472433
+191,L2 (Ridge),Eccentricity,-0.4318729933339318
+191,L2 (Ridge),Convex_Area,-17.386534133705812
+191,L2 (Ridge),Extent,0.09344557496964208
+191,L1 (Lasso),Area,1.2924567313086464
+191,L1 (Lasso),Perimeter,0.0
+191,L1 (Lasso),Major_Axis_Length,0.0
+191,L1 (Lasso),Minor_Axis_Length,2.040483217120227
+191,L1 (Lasso),Eccentricity,-0.5887416426897146
+191,L1 (Lasso),Convex_Area,-6.736195139110948
+191,L1 (Lasso),Extent,0.039818622235839186
+192,Unregularized,Area,11.757030963089882
+192,Unregularized,Perimeter,4.21089045773635
+192,Unregularized,Major_Axis_Length,-2.359624120450875
+192,Unregularized,Minor_Axis_Length,3.796579368661403
+192,Unregularized,Eccentricity,0.6304228733880333
+192,Unregularized,Convex_Area,-21.13357481125221
+192,Unregularized,Extent,-0.0715952677572605
+192,L2 (Ridge),Area,9.701956778124051
+192,L2 (Ridge),Perimeter,3.4078939204161043
+192,L2 (Ridge),Major_Axis_Length,-1.738069587156575
+192,L2 (Ridge),Minor_Axis_Length,3.788139128548631
+192,L2 (Ridge),Eccentricity,0.5348591793464255
+192,L2 (Ridge),Convex_Area,-18.79723743071727
+192,L2 (Ridge),Extent,-0.07733315052161618
+192,L1 (Lasso),Area,0.6391834061633991
+192,L1 (Lasso),Perimeter,0.0
+192,L1 (Lasso),Major_Axis_Length,0.0
+192,L1 (Lasso),Minor_Axis_Length,2.9539899829903207
+192,L1 (Lasso),Eccentricity,0.0
+192,L1 (Lasso),Convex_Area,-7.112045713656786
+192,L1 (Lasso),Extent,-0.09669567096475282
+193,Unregularized,Area,11.099280052093818
+193,Unregularized,Perimeter,2.9760637394359075
+193,Unregularized,Major_Axis_Length,-1.917082496241686
+193,Unregularized,Minor_Axis_Length,1.501604107401817
+193,Unregularized,Eccentricity,-0.8055871084435609
+193,Unregularized,Convex_Area,-17.452651170869647
+193,Unregularized,Extent,-0.1024454553750018
+193,L2 (Ridge),Area,9.153051769072434
+193,L2 (Ridge),Perimeter,2.2317894541293577
+193,L2 (Ridge),Major_Axis_Length,-1.3368511623419506
+193,L2 (Ridge),Minor_Axis_Length,1.6441350091898326
+193,L2 (Ridge),Eccentricity,-0.7910889380677645
+193,L2 (Ridge),Convex_Area,-15.412334320717852
+193,L2 (Ridge),Extent,-0.11222035004617727
+193,L1 (Lasso),Area,0.26099585434690303
+193,L1 (Lasso),Perimeter,-0.45012420998073416
+193,L1 (Lasso),Major_Axis_Length,0.0
+193,L1 (Lasso),Minor_Axis_Length,1.8347788924555193
+193,L1 (Lasso),Eccentricity,-0.603375033355868
+193,L1 (Lasso),Convex_Area,-5.316457042044871
+193,L1 (Lasso),Extent,-0.13308053423016736
+194,Unregularized,Area,12.949325332422218
+194,Unregularized,Perimeter,4.425386634408254
+194,Unregularized,Major_Axis_Length,-3.277339676236518
+194,Unregularized,Minor_Axis_Length,1.777127071109616
+194,Unregularized,Eccentricity,-0.38034155983020673
+194,Unregularized,Convex_Area,-19.768780547577904
+194,Unregularized,Extent,0.12426802163598748
+194,L2 (Ridge),Area,10.685844729119804
+194,L2 (Ridge),Perimeter,3.5884371597775426
+194,L2 (Ridge),Major_Axis_Length,-2.5661115523181306
+194,L2 (Ridge),Minor_Axis_Length,1.9545367822797677
+194,L2 (Ridge),Eccentricity,-0.38397316848804003
+194,L2 (Ridge),Convex_Area,-17.455475957917276
+194,L2 (Ridge),Extent,0.10950774643143622
+194,L1 (Lasso),Area,0.03897907866853372
+194,L1 (Lasso),Perimeter,0.0
+194,L1 (Lasso),Major_Axis_Length,0.0
+194,L1 (Lasso),Minor_Axis_Length,2.6856580120803217
+194,L1 (Lasso),Eccentricity,-0.20662170174124972
+194,L1 (Lasso),Convex_Area,-6.254402938950446
+194,L1 (Lasso),Extent,0.047287775718313864
+195,Unregularized,Area,11.203958571004655
+195,Unregularized,Perimeter,4.437448867936444
+195,Unregularized,Major_Axis_Length,-0.7531153540788524
+195,Unregularized,Minor_Axis_Length,3.0934673175517533
+195,Unregularized,Eccentricity,-0.9354972581091404
+195,Unregularized,Convex_Area,-21.231744814668257
+195,Unregularized,Extent,0.14877214098978414
+195,L2 (Ridge),Area,9.31366793758793
+195,L2 (Ridge),Perimeter,3.695729450210323
+195,L2 (Ridge),Major_Axis_Length,-0.22583687951956183
+195,L2 (Ridge),Minor_Axis_Length,3.10264389863804
+195,L2 (Ridge),Eccentricity,-0.9820012147179988
+195,L2 (Ridge),Convex_Area,-19.06660016638981
+195,L2 (Ridge),Extent,0.13522009612563884
+195,L1 (Lasso),Area,0.19352657011152755
+195,L1 (Lasso),Perimeter,0.0
+195,L1 (Lasso),Major_Axis_Length,0.0
+195,L1 (Lasso),Minor_Axis_Length,3.2162963640637394
+195,L1 (Lasso),Eccentricity,-0.013292315122505486
+195,L1 (Lasso),Convex_Area,-6.94601953185159
+195,L1 (Lasso),Extent,0.0705757716643931
+196,Unregularized,Area,12.119605827802967
+196,Unregularized,Perimeter,3.78338368923521
+196,Unregularized,Major_Axis_Length,-5.02678467653626
+196,Unregularized,Minor_Axis_Length,1.1217889903062985
+196,Unregularized,Eccentricity,0.1998107508468918
+196,Unregularized,Convex_Area,-16.207516319283354
+196,Unregularized,Extent,-0.023926702168015845
+196,L2 (Ridge),Area,10.49265658530553
+196,L2 (Ridge),Perimeter,3.1748292942251797
+196,L2 (Ridge),Major_Axis_Length,-4.42063779439422
+196,L2 (Ridge),Minor_Axis_Length,1.3076645732156598
+196,L2 (Ridge),Eccentricity,0.19428956817047668
+196,L2 (Ridge),Convex_Area,-14.666339248242114
+196,L2 (Ridge),Extent,-0.030910526732079228
+196,L1 (Lasso),Area,0.8178378298241409
+196,L1 (Lasso),Perimeter,0.0
+196,L1 (Lasso),Major_Axis_Length,-0.514600974282165
+196,L1 (Lasso),Minor_Axis_Length,2.4531197079607834
+196,L1 (Lasso),Eccentricity,-0.09292377477201066
+196,L1 (Lasso),Convex_Area,-6.1905348826659194
+196,L1 (Lasso),Extent,-0.05760571022064324
+197,Unregularized,Area,12.547049547787202
+197,Unregularized,Perimeter,3.3170060421970087
+197,Unregularized,Major_Axis_Length,-3.6489115977442617
+197,Unregularized,Minor_Axis_Length,3.057131725448253
+197,Unregularized,Eccentricity,0.7778996934245722
+197,Unregularized,Convex_Area,-19.585876134388496
+197,Unregularized,Extent,0.10417112113241186
+197,L2 (Ridge),Area,10.589146922678022
+197,L2 (Ridge),Perimeter,2.5649802125419194
+197,L2 (Ridge),Major_Axis_Length,-3.0817245379493476
+197,L2 (Ridge),Minor_Axis_Length,3.06303564369662
+197,L2 (Ridge),Eccentricity,0.7130599380234074
+197,L2 (Ridge),Convex_Area,-17.371164736847714
+197,L2 (Ridge),Extent,0.09492463995743387
+197,L1 (Lasso),Area,1.3281546787029161
+197,L1 (Lasso),Perimeter,-0.19250973421018003
+197,L1 (Lasso),Major_Axis_Length,0.0
+197,L1 (Lasso),Minor_Axis_Length,3.0991505048832
+197,L1 (Lasso),Eccentricity,0.0
+197,L1 (Lasso),Convex_Area,-7.930628460797256
+197,L1 (Lasso),Extent,0.06114555045060608
+198,Unregularized,Area,12.342404394626339
+198,Unregularized,Perimeter,3.945085671697674
+198,Unregularized,Major_Axis_Length,-4.416531361276674
+198,Unregularized,Minor_Axis_Length,3.2034360722308013
+198,Unregularized,Eccentricity,1.1571292361299028
+198,Unregularized,Convex_Area,-19.63884618436968
+198,Unregularized,Extent,0.12570823998839736
+198,L2 (Ridge),Area,10.112333735009113
+198,L2 (Ridge),Perimeter,3.098821599130102
+198,L2 (Ridge),Major_Axis_Length,-3.638734921200577
+198,L2 (Ridge),Minor_Axis_Length,3.2884932084367926
+198,L2 (Ridge),Eccentricity,1.063934523689882
+198,L2 (Ridge),Convex_Area,-17.29444817323536
+198,L2 (Ridge),Extent,0.11288642270287609
+198,L1 (Lasso),Area,0.0
+198,L1 (Lasso),Perimeter,0.0
+198,L1 (Lasso),Major_Axis_Length,0.0
+198,L1 (Lasso),Minor_Axis_Length,3.1339164554954784
+198,L1 (Lasso),Eccentricity,0.0
+198,L1 (Lasso),Convex_Area,-6.8845868893048525
+198,L1 (Lasso),Extent,0.06653400310199381
+199,Unregularized,Area,14.697806767956239
+199,Unregularized,Perimeter,4.820440542019159
+199,Unregularized,Major_Axis_Length,-4.606939590941641
+199,Unregularized,Minor_Axis_Length,-0.31316570094655055
+199,Unregularized,Eccentricity,-1.500489182424431
+199,Unregularized,Convex_Area,-18.846190042125276
+199,Unregularized,Extent,0.10254086573519856
+199,L2 (Ridge),Area,12.268906227440352
+199,L2 (Ridge),Perimeter,3.911053388042228
+199,L2 (Ridge),Major_Axis_Length,-3.6435987501447222
+199,L2 (Ridge),Minor_Axis_Length,-0.005006942184606707
+199,L2 (Ridge),Eccentricity,-1.510388381064327
+199,L2 (Ridge),Convex_Area,-16.623541826820414
+199,L2 (Ridge),Extent,0.08883390064356289
+199,L1 (Lasso),Area,1.3582226930949213
+199,L1 (Lasso),Perimeter,0.0
+199,L1 (Lasso),Major_Axis_Length,0.0
+199,L1 (Lasso),Minor_Axis_Length,0.7764921307823269
+199,L1 (Lasso),Eccentricity,-1.720641839540571
+199,L1 (Lasso),Convex_Area,-5.719464149530991
+199,L1 (Lasso),Extent,0.02816597315075486
