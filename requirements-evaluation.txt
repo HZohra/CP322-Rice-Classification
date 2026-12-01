@@ -1,7 +1,4 @@
-numpy==2.3.5
-pandas==2.2.3
-scikit-learn==1.8.0
-matplotlib==3.10.8
-scipy
-seaborn
-jupyter
+# Nonlinear model evaluation dependencies.
+# Use the shared project requirements.
+
+-r requirements.txt
