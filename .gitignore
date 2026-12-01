@@ -1,16 +1,35 @@
-# Python virtual environment
+# Python virtual environments
 .venv/
+.venv-*/
 venv/
+env/
 
-# Python cache
+# Python cache and compiled files
 __pycache__/
 *.pyc
+*.pyo
 
-# Jupyter checkpoints
+# Jupyter Notebook checkpoints
 .ipynb_checkpoints/
 
 # Environment variables
 .env
+
+# IDE settings
+.vscode/
+.idea/
+
+# Testing and analysis cache
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Python build artifacts
+build/
+dist/
+*.egg-info/
 
 # Operating system files
 .DS_Store
