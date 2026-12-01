@@ -1,5 +1,4 @@
-numpy
-pandas
-scipy
-scikit-learn>=1.8
-matplotlib
+# Feature-removal and coefficient-stability dependencies.
+# Use the shared project requirements.
+
+-r ../requirements.txt
